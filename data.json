@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-11-28T22:29:29+09:00",
-    "nextScheduledUpdate": "2026-11-28T22:59:29+09:00",
+    "lastSuccessfulUpdate": "2026-11-29T06:13:51+09:00",
+    "nextScheduledUpdate": "2026-11-29T06:43:51+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-11-28T22:29:25+09:00",
-      "finishedAt": "2026-11-28T22:29:29+09:00",
+      "startedAt": "2026-11-29T06:13:47+09:00",
+      "finishedAt": "2026-11-29T06:13:51+09:00",
       "activeSources": 4,
-      "fetchedCandidates": 200,
-      "acceptedCandidates": 42,
-      "duplicates": 38,
-      "rejected": 154,
-      "rejectedByDate": 148,
-      "rejectedByRelevance": 6,
+      "fetchedCandidates": 185,
+      "acceptedCandidates": 40,
+      "duplicates": 41,
+      "rejected": 139,
+      "rejectedByDate": 125,
+      "rejectedByRelevance": 14,
       "rejectedAsCommentary": 0,
-      "newIssues": 6,
+      "newIssues": 3,
       "updatedIssues": 2,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -41,7 +41,7 @@
           "id": "reliable_domestic_news",
           "name": "국내 정치 주요 보도 검색 피드",
           "status": "success",
-          "count": 50,
+          "count": 35,
           "error": ""
         },
         {
@@ -64,6 +64,232 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261129-DP-87FE683C-3544",
+      "title": "정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "비즈니스포스트"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-11-29T06:00:00+09:00",
+      "publishedAt": "2026-11-29T06:00:00+09:00",
+      "firstCollectedAt": "2026-11-29T06:13:49+09:00",
+      "updatedAt": "2026-11-29T06:13:49+09:00",
+      "summary": "정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 비즈니스포스트",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "비즈니스포스트",
+          "title": "정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdnVUUF9XZENJV24xai1pZ2NaTzd6VVcyRlVRZjdab3V5dzM4S0JrRjVHeXRiYlBVbnFNY3B5U1ZERVlubVU4V25uYWFfVVZhd2FoYWdhSUNKZ3k1LTFzT3dpbFU1UE1GaG9LMXNVakVpcW8?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "87fe683c7809c9f819f33ca4df26c62ed582e266f9d402476b9ab21b0ee56e55"
+    },
+    {
+      "id": "20261128-FR-112401E1-3541",
+      "title": "유럽국장, 독일 방문 결과 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-28T07:22:26+09:00",
+      "publishedAt": "2026-11-28T07:22:26+09:00",
+      "firstCollectedAt": "2026-11-28T22:29:26+09:00",
+      "updatedAt": "2026-11-29T06:13:48+09:00",
+      "summary": "유럽국장, 독일 방문 결과 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "유럽국장, 독일 방문 결과 - 대한민국 정책브리핑",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOckFFQS1EQjZDZWJqRDdtSHlsUWRUMjNMZy1jY3FyVlF1SnFZZ1JZR3hsSFpkRV9WVmZtalBRZDVhNVJnTmZyRldMSFBuNzJiakMtZHhoRE5iWnhqbF9PQTdBa0xicjZaTlFfamh5clFkRzczZnhyN3kwdkVZa1VMYlhIUHdYMTRLODFEaEk0X2JqUQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "유럽국장, 독일 방문 결과 - 대한민국 정책브리핑",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yeXpvSlpDQm8yNUZDT1FpQW9OR0RjQm1vR2dqT0tySUpJb2ZtNXdVY1BVYmI2ZXVzSTJTWGdldjNmTGh5WVFXTDRuUXRJZjY0ZzFEUG1BQXEzeUZrdkJiOF8xM2lScFk2NEJQcUZIVVlfclJX?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-11-29T06:13:48+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "112401e1bebcc2a44c5f4af2dd00bd29c8dd44af2dbc4a83a13a03fa75002451"
+    },
+    {
+      "id": "20261127-DP-9489F2B0-3508",
+      "title": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-27T16:20:20+09:00",
+      "publishedAt": "2026-11-27T16:20:20+09:00",
+      "firstCollectedAt": "2026-11-27T22:42:12+09:00",
+      "updatedAt": "2026-11-29T06:13:48+09:00",
+      "summary": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 - 대한민국 정책브리핑",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYngxNHR4amdLRDFkc2JmR0ZodG5kUmZQdHFxLXk5dV9PUU14aVVraGZObWo5VnFTSGRlM0FzWXRGRkFET2xjSzB2dExGRi16X0NNTy01VkhCM3Z0QzZWOTE3bm05cHBFeWdwR1hnYXd2UjRLVGxDd1hUSWdmZlZSbzVjT3J3a0s2WlE?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 - 대한민국 정책브리핑",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSVhyUkJVQUlkVWxvcDFONFNVX01JZE9pWllBbFdhTlZ1UmZpWW9BdFY5VmZYU0lZSmx4YjVlOXE2d2hiUTJFUjYzUEw2aXBXQWsxZEZRN1Jkc1JBeXllQUVwalY4RU1wc3J6Tg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-11-29T06:13:48+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "9489f2b072d988d9394d2d5f310f52f6252d1a328cb04b96622bda08206402f1"
+    },
+    {
+      "id": "20261127-DP-3871FF7F-3542",
+      "title": "금융회사 검사·제재·인허가 전반의 공공성과 투명성을 제고합니다. - 「금융행정 쇄신방안」 마련 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-27T00:00:00+09:00",
+      "publishedAt": "2026-11-27T00:00:00+09:00",
+      "firstCollectedAt": "2026-11-29T06:13:48+09:00",
+      "updatedAt": "2026-11-29T06:13:48+09:00",
+      "summary": "금융회사 검사·제재·인허가 전반의 공공성과 투명성을 제고합니다. - 「금융행정 쇄신방안」 마련 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "금융회사 검사·제재·인허가 전반의 공공성과 투명성을 제고합니다. - 「금융행정 쇄신방안」 마련 - 대한민국 정책브리핑",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14WTZDTmdwMktOQTBkMG5FOVpKNnNpX2ptejlSa1Q2MGpQMEhCUk1YT2dNbmlOXzdYZzBZQ3dHckRuSkNDbzJLQS1maXJDRTJBYlV3dFlXX2NNWjNBd0laRVpxZjgyc2Q3LU5yQTBrbW9lTXpV?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "3871ff7ff311003a9ad69363a8cef34a730f29f43cb57765b85b4f36ddd65e4a"
+    },
+    {
+      "id": "20261128-DP-735DF3F7-3543",
+      "title": "국가 R&D 연구데이터 등록 의무화…2027년 6월 신규 과제부터 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-28T18:37:15+09:00",
+      "publishedAt": "2026-11-28T18:37:15+09:00",
+      "firstCollectedAt": "2026-11-29T06:13:48+09:00",
+      "updatedAt": "2026-11-29T06:13:48+09:00",
+      "summary": "국가 R&D 연구데이터 등록 의무화…2027년 6월 신규 과제부터 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국가 R&D 연구데이터 등록 의무화…2027년 6월 신규 과제부터 - 대한민국 정책브리핑",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wcmZoR1VEYWdEZG1ZejJKbS1icy1nNHUxRWxzYmhVTEhqeHJMc0pVREg3ZkpNUlpab01GVFpMc0Z4NUlSSzN2eDRsb255RmlneXRVa21jWXhKdWotc3VEQlgwRlFldU53Q2FYNw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "735df3f7058baab6dd3024a1dd8e193e12ffb2693b628dc748161adef08a4012"
+    },
     {
       "id": "20261127-FR-65D1F9DC-3514",
       "title": "프리랜서의 돈 관리, '청년 경제·금융 소통 강연회'에서 공부했어요 - 대한민국 정책브리핑",
@@ -369,46 +595,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "2a9ef428c4a5ab9a19ec7a0749525c0578b140fa654942250d5b100dafcff9b4"
-    },
-    {
-      "id": "20261128-FR-112401E1-3541",
-      "title": "유럽국장, 독일 방문 결과 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-28T07:22:26+09:00",
-      "publishedAt": "2026-11-28T07:22:26+09:00",
-      "firstCollectedAt": "2026-11-28T22:29:26+09:00",
-      "updatedAt": "2026-11-28T22:29:26+09:00",
-      "summary": "유럽국장, 독일 방문 결과 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "유럽국장, 독일 방문 결과 - 대한민국 정책브리핑",
-          "date": "2026-11-28",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOckFFQS1EQjZDZWJqRDdtSHlsUWRUMjNMZy1jY3FyVlF1SnFZZ1JZR3hsSFpkRV9WVmZtalBRZDVhNVJnTmZyRldMSFBuNzJiakMtZHhoRE5iWnhqbF9PQTdBa0xicjZaTlFfamh5clFkRzczZnhyN3kwdkVZa1VMYlhIUHdYMTRLODFEaEk0X2JqUQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "112401e1bebcc2a44c5f4af2dd00bd29c8dd44af2dbc4a83a13a03fa75002451"
     },
     {
       "id": "20261127-DP-BF69F5F6-3513",
@@ -1462,46 +1648,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "17a5b37d5ee78884694085de823d9976ae02e5e1bf5f1fb0453d1314eff1a0e1"
-    },
-    {
-      "id": "20261127-DP-9489F2B0-3508",
-      "title": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-27T16:20:20+09:00",
-      "publishedAt": "2026-11-27T16:20:20+09:00",
-      "firstCollectedAt": "2026-11-27T22:42:12+09:00",
-      "updatedAt": "2026-11-27T22:42:12+09:00",
-      "summary": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 - 대한민국 정책브리핑",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYngxNHR4amdLRDFkc2JmR0ZodG5kUmZQdHFxLXk5dV9PUU14aVVraGZObWo5VnFTSGRlM0FzWXRGRkFET2xjSzB2dExGRi16X0NNTy01VkhCM3Z0QzZWOTE3bm05cHBFeWdwR1hnYXd2UjRLVGxDd1hUSWdmZlZSbzVjT3J3a0s2WlE?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "9489f2b072d988d9394d2d5f310f52f6252d1a328cb04b96622bda08206402f1"
     },
     {
       "id": "20261127-DP-09B06BF0-3509",
