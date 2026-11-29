@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-11-29T11:33:08+09:00",
-    "nextScheduledUpdate": "2026-11-29T12:03:08+09:00",
+    "lastSuccessfulUpdate": "2026-11-29T19:54:20+09:00",
+    "nextScheduledUpdate": "2026-11-29T20:24:20+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-11-29T11:33:05+09:00",
-      "finishedAt": "2026-11-29T11:33:08+09:00",
+      "startedAt": "2026-11-29T19:54:15+09:00",
+      "finishedAt": "2026-11-29T19:54:20+09:00",
       "activeSources": 4,
-      "fetchedCandidates": 200,
-      "acceptedCandidates": 32,
-      "duplicates": 36,
-      "rejected": 162,
-      "rejectedByDate": 157,
-      "rejectedByRelevance": 5,
+      "fetchedCandidates": 184,
+      "acceptedCandidates": 30,
+      "duplicates": 25,
+      "rejected": 152,
+      "rejectedByDate": 143,
+      "rejectedByRelevance": 9,
       "rejectedAsCommentary": 0,
-      "newIssues": 2,
-      "updatedIssues": 0,
+      "newIssues": 6,
+      "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -41,7 +41,7 @@
           "id": "reliable_domestic_news",
           "name": "국내 정치 주요 보도 검색 피드",
           "status": "success",
-          "count": 50,
+          "count": 34,
           "error": ""
         },
         {
@@ -64,6 +64,311 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261123-FR-D4397071-3384",
+      "title": "㈜더캐리의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국제제재",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-23T12:00:00+09:00",
+      "publishedAt": "2026-11-23T12:00:00+09:00",
+      "firstCollectedAt": "2026-11-23T18:40:06+09:00",
+      "updatedAt": "2026-11-29T19:54:16+09:00",
+      "summary": "㈜더캐리의 불공정하도급거래행위 제재 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "㈜더캐리의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUtCMU1DZWFaSzkzOUxBVXNIcGxOMTE2OFVoRURsN1MwQzBhZUxRZHg3eURPWEZHMjVjc1ROem14N056bnZuX3oyLW9aNWl0dDlOWGtMRUkwaDZYWFRucjZTMGtQOHd1WkNZdVJlMXBWbXFJaTZpcmZfVENxWFlENVVjNlJHWUxkVnB4elNUb0ZMLXIx?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "㈜더캐리의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEtCSmpCTGUyUTNDbTJmdWNPR0xWZzJKeHQ0QjBGbWVmRi1yUU5ZSXJJMWNfZE9IQkVnTVZTcnB1aS1lbndXcXR2dzR4S19HSFBnQVlYVGltbXhSZUdrZExrQ083d1UzMWZQUGxPRlBJSGIyOFdmdHVuUkVfZzk2UmFicmNTTURBZHln?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "(주)리치빔의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVVpaQUU2VzJpX19qc1dOcExxUk8xblpvVFRYeVNKZll3MFc3TTBhT0x3NnV5SzhLYnZNSVNnT2RxSV9sSEVDWnI5dk55cVU3UEQ0T0hfOGxNMmx0aUhBQmRXM3F4TEtzaHlQd3pKUzlqaVV6X0JOd0ZMNUNpMWhlMjYtVmVONWlSNmNvdWlwVFZuT2lObkVIRGh6anB4MEo1ajBsTmZrd0RsZkFUX3BGSmFXSkg3UHB5c3E5bkIxekxPQ2V2M3pySzV0ZGtvOUNzazZ2bHFOMDRudjdjWUlGX1ExNVJwMXhBN2ZxZF9wSQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-11-25T19:21:07+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-11-29T19:54:16+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d43970719fc2676aea423d115140d18129e343309dd18ee116d4cbe75d770b75"
+    },
+    {
+      "id": "20261129-FR-D4E39B22-3547",
+      "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국제제재",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-29T16:09:01+09:00",
+      "publishedAt": "2026-11-29T16:09:01+09:00",
+      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
+      "updatedAt": "2026-11-29T19:54:16+09:00",
+      "summary": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYk9TS2FwdkpZVUQ5VWpTbnpJU1hHbjROdUhVdjd0OEJZNFRkMldqcldxQjBxQWRyU1pyYWo1eEdRZnRHYWp2ZV9sWEZhNjhTVzRWdjVYT1pxVkJPNzNiX1BRRlVfaXRIeURfbkx2bFdzODhFZmplV1N5N0plYVFncXZrR1MxMUNpZ1F1ZGR0QUYzVGF2?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d4e39b227f2eaf78ce54ad95cccf999f32469ed3848e12b7c447b502842ab920"
+    },
+    {
+      "id": "20261129-FR-EEF35481-3548",
+      "title": "노 사 정이 사회적대화를 통해 맺은 약속, 야간노동자 건강보호를 위한 현장의 실천으로 이어간다. - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-29T16:14:40+09:00",
+      "publishedAt": "2026-11-29T16:14:40+09:00",
+      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
+      "updatedAt": "2026-11-29T19:54:16+09:00",
+      "summary": "노 사 정이 사회적대화를 통해 맺은 약속, 야간노동자 건강보호를 위한 현장의 실천으로 이어간다.",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "노 사 정이 사회적대화를 통해 맺은 약속, 야간노동자 건강보호를 위한 현장의 실천으로 이어간다. - 대한민국 정책브리핑",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUwwUWhPcEZ6eHF4MUNSRkZ6NnFCQ096a3pRazBXeG9pUk04Y3NIVXJXNE5OYmJLSnNxODJsd0FpNTcwT0JrT25ORC1JZS1tZGdZWjhnblJoRFhoeXo5Z3hmcHNHNmVrZTByMmZONFh2TnJ3Q1lNSHZ1WEkxWndlVm41Z2pjek0zdWlF?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "eef3548174d974b34686718636137b0a23b59779cc7ad4cf64ac369b0ebc7ef9"
+    },
+    {
+      "id": "20261128-FR-319FEEB6-3549",
+      "title": "[보도설명자료][11.25.수 세계일보] \"당장 분유？기저귀 값 어쩌나\"부모급여 밀린 육아 가정 분통 관련 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-28T17:19:50+09:00",
+      "publishedAt": "2026-11-28T17:19:50+09:00",
+      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
+      "updatedAt": "2026-11-29T19:54:16+09:00",
+      "summary": "[보도설명자료][11.25.수 세계일보] \"당장 분유？기저귀 값 어쩌나\"부모급여 밀린 육아 가정 분통 관련 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[보도설명자료][11.25.수 세계일보] \"당장 분유？기저귀 값 어쩌나\"부모급여 밀린 육아 가정 분통 관련 - 대한민국 정책브리핑",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZZVBBUWF3azBOSV9DRUhBZk4tSUFFWnVXRnNaRXZBV2x4NENaQ1J4WjB0SHhuc0N3MWxYR0ZBeTlmUWJLWWZUSkM2azhFUk92MFg0TjhoS19aYU8xSURMOTZldkNkQnplOHJ3R3p5Zw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "319feeb673a5aa42672e38eaba95938bb68633f838213e5b3e32642b7974eee9"
+    },
+    {
+      "id": "20261129-FR-FBE94C3F-3550",
+      "title": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-29T19:00:00+09:00",
+      "publishedAt": "2026-11-29T19:00:00+09:00",
+      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
+      "updatedAt": "2026-11-29T19:54:16+09:00",
+      "summary": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화 - 대한민국 정책브리핑",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORF9YVUVoS3oxYlU1aFBpSVpzRFVZbjJtSmhUQll0UTBiMTB4OXNxNkRjZXdhNGZyTHlnaTJUUFJQSnIwOVFIb1RYaXkzb21HeVpjVkhpSjVqQ2FoNEJhVHZzZ1JGejVjNTZxUXpaN1BBRGYtTnJ1N2JycW9sdDlwRXBINGEwMm04emlSSWotdk4yZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "fbe94c3fcb913ebadf849f27e4563a5c7910327bd953c87d71ff3c22987b6946"
+    },
+    {
+      "id": "20261127-FR-C1E4C86D-3551",
+      "title": "K- 바이오 혁신을 이끄는 산업인 한 자리에 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-27T13:25:23+09:00",
+      "publishedAt": "2026-11-27T13:25:23+09:00",
+      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
+      "updatedAt": "2026-11-29T19:54:16+09:00",
+      "summary": "K- 바이오 혁신을 이끄는 산업인 한 자리에 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "K- 바이오 혁신을 이끄는 산업인 한 자리에 - 대한민국 정책브리핑",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmZ4T200SDlReUtHcV9RRUtRa2hxWDJlS0JkcUp3d0pvYmQ5M0RhOF9HbFBqblN3MUhHUDBpUGl5Tmw0UXpXckZNU1FSSXVrMURmOWFPd1JaRmZZWF9VTm5hUzBHS1ZxcnFocDRnLWJGZ1V0WUtEcmJuNGdQOG5rblNDM1pTU0pkcTF5ejNfQkcwQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c1e4c86d7bfb9135c3f5329d756337ba6d5d6d4829e138bf43fe4bdba42dbf9b"
+    },
+    {
+      "id": "20261129-DP-3085BAAF-3552",
+      "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\" : 정치 - 재경일보",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "재경일보"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-11-29T18:34:15+09:00",
+      "publishedAt": "2026-11-29T18:34:15+09:00",
+      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
+      "updatedAt": "2026-11-29T19:54:16+09:00",
+      "summary": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\" : 정치 재경일보",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\" : 정치 - 재경일보",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZUHhKUXhoZi14T3A4dHFiREpwdlE1WlMybVNzNl9fMWViRGVYQWcyX19hSnlnd3FkUTFpU3Y4dFg3eXhNNDlWZVY5SQ?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "3085baaf6eee9ad17f7b86dc0b680a7f8a66283f421c825236b0cc897927f783"
+    },
     {
       "id": "20261128-FR-A8249152-3545",
       "title": "스트레이 키즈(Stray Kids) 필릭스, 한복의 아름다움을 영상에 담다! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
@@ -5678,59 +5983,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "859afa690a089b234ec31546b48ab4be64938d20a340a8650818e4ac151f5ea1"
-    },
-    {
-      "id": "20261123-FR-D4397071-3384",
-      "title": "㈜더캐리의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "국제제재",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-23T12:00:00+09:00",
-      "publishedAt": "2026-11-23T12:00:00+09:00",
-      "firstCollectedAt": "2026-11-23T18:40:06+09:00",
-      "updatedAt": "2026-11-25T19:21:07+09:00",
-      "summary": "㈜더캐리의 불공정하도급거래행위 제재 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "㈜더캐리의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUtCMU1DZWFaSzkzOUxBVXNIcGxOMTE2OFVoRURsN1MwQzBhZUxRZHg3eURPWEZHMjVjc1ROem14N056bnZuX3oyLW9aNWl0dDlOWGtMRUkwaDZYWFRucjZTMGtQOHd1WkNZdVJlMXBWbXFJaTZpcmZfVENxWFlENVVjNlJHWUxkVnB4elNUb0ZMLXIx?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "㈜더캐리의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEtCSmpCTGUyUTNDbTJmdWNPR0xWZzJKeHQ0QjBGbWVmRi1yUU5ZSXJJMWNfZE9IQkVnTVZTcnB1aS1lbndXcXR2dzR4S19HSFBnQVlYVGltbXhSZUdrZExrQ083d1UzMWZQUGxPRlBJSGIyOFdmdHVuUkVfZzk2UmFicmNTTURBZHln?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-11-25T19:21:07+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "d43970719fc2676aea423d115140d18129e343309dd18ee116d4cbe75d770b75"
     },
     {
       "id": "20260729-DP-90BDBD99-001",
