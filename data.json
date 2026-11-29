@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-11-29T19:54:20+09:00",
-    "nextScheduledUpdate": "2026-11-29T20:24:20+09:00",
+    "lastSuccessfulUpdate": "2026-11-30T04:06:41+09:00",
+    "nextScheduledUpdate": "2026-11-30T04:36:41+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-11-29T19:54:15+09:00",
-      "finishedAt": "2026-11-29T19:54:20+09:00",
+      "startedAt": "2026-11-30T04:06:39+09:00",
+      "finishedAt": "2026-11-30T04:06:41+09:00",
       "activeSources": 4,
       "fetchedCandidates": 184,
-      "acceptedCandidates": 30,
-      "duplicates": 25,
-      "rejected": 152,
-      "rejectedByDate": 143,
-      "rejectedByRelevance": 9,
+      "acceptedCandidates": 22,
+      "duplicates": 21,
+      "rejected": 162,
+      "rejectedByDate": 154,
+      "rejectedByRelevance": 8,
       "rejectedAsCommentary": 0,
-      "newIssues": 6,
+      "newIssues": 0,
       "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -64,6 +64,59 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261129-FR-D4E39B22-3547",
+      "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국제제재",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-29T16:09:01+09:00",
+      "publishedAt": "2026-11-29T16:09:01+09:00",
+      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
+      "updatedAt": "2026-11-30T04:06:40+09:00",
+      "summary": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYk9TS2FwdkpZVUQ5VWpTbnpJU1hHbjROdUhVdjd0OEJZNFRkMldqcldxQjBxQWRyU1pyYWo1eEdRZnRHYWp2ZV9sWEZhNjhTVzRWdjVYT1pxVkJPNzNiX1BRRlVfaXRIeURfbkx2bFdzODhFZmplV1N5N0plYVFncXZrR1MxMUNpZ1F1ZGR0QUYzVGF2?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjlXNGstdU1vN0RuMXFzVlk3TzlZOTlydlRLSUh3Q3UyLTI1MmU3dlpUbmZJSHVVWkxBT1AzdnVLU2xFTURLRHd0cW93dS15N010M283QjYzM0xrOXF6V3F1REFUSkFIS3pDQmZEdGlhTDFUVm1sWEtGNWJnQS1wcTZzSEhYQVpSNUwtNk5VVkphUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-11-30T04:06:40+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d4e39b227f2eaf78ce54ad95cccf999f32469ed3848e12b7c447b502842ab920"
+    },
     {
       "id": "20261123-FR-D4397071-3384",
       "title": "㈜더캐리의 불공정하도급거래행위 제재 - 대한민국 정책브리핑",
@@ -128,46 +181,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "d43970719fc2676aea423d115140d18129e343309dd18ee116d4cbe75d770b75"
-    },
-    {
-      "id": "20261129-FR-D4E39B22-3547",
-      "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "국제제재",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-29T16:09:01+09:00",
-      "publishedAt": "2026-11-29T16:09:01+09:00",
-      "firstCollectedAt": "2026-11-29T19:54:16+09:00",
-      "updatedAt": "2026-11-29T19:54:16+09:00",
-      "summary": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYk9TS2FwdkpZVUQ5VWpTbnpJU1hHbjROdUhVdjd0OEJZNFRkMldqcldxQjBxQWRyU1pyYWo1eEdRZnRHYWp2ZV9sWEZhNjhTVzRWdjVYT1pxVkJPNzNiX1BRRlVfaXRIeURfbkx2bFdzODhFZmplV1N5N0plYVFncXZrR1MxMUNpZ1F1ZGR0QUYzVGF2?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "d4e39b227f2eaf78ce54ad95cccf999f32469ed3848e12b7c447b502842ab920"
     },
     {
       "id": "20261129-FR-EEF35481-3548",
