@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-11-29T06:13:51+09:00",
-    "nextScheduledUpdate": "2026-11-29T06:43:51+09:00",
+    "lastSuccessfulUpdate": "2026-11-29T11:33:08+09:00",
+    "nextScheduledUpdate": "2026-11-29T12:03:08+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-11-29T06:13:47+09:00",
-      "finishedAt": "2026-11-29T06:13:51+09:00",
+      "startedAt": "2026-11-29T11:33:05+09:00",
+      "finishedAt": "2026-11-29T11:33:08+09:00",
       "activeSources": 4,
-      "fetchedCandidates": 185,
-      "acceptedCandidates": 40,
-      "duplicates": 41,
-      "rejected": 139,
-      "rejectedByDate": 125,
-      "rejectedByRelevance": 14,
+      "fetchedCandidates": 200,
+      "acceptedCandidates": 32,
+      "duplicates": 36,
+      "rejected": 162,
+      "rejectedByDate": 157,
+      "rejectedByRelevance": 5,
       "rejectedAsCommentary": 0,
-      "newIssues": 3,
-      "updatedIssues": 2,
+      "newIssues": 2,
+      "updatedIssues": 0,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -41,7 +41,7 @@
           "id": "reliable_domestic_news",
           "name": "국내 정치 주요 보도 검색 피드",
           "status": "success",
-          "count": 35,
+          "count": 50,
           "error": ""
         },
         {
@@ -64,6 +64,86 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261128-FR-A8249152-3545",
+      "title": "스트레이 키즈(Stray Kids) 필릭스, 한복의 아름다움을 영상에 담다! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-28T10:36:10+09:00",
+      "publishedAt": "2026-11-28T10:36:10+09:00",
+      "firstCollectedAt": "2026-11-29T11:33:06+09:00",
+      "updatedAt": "2026-11-29T11:33:06+09:00",
+      "summary": "스트레이 키즈(Stray Kids) 필릭스, 한복의 아름다움을 영상에 담다! - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "스트레이 키즈(Stray Kids) 필릭스, 한복의 아름다움을 영상에 담다! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ajZCMmppeXNpSmZrRlpuNUVpVEpHM2ZrUlRVWGVmNUJfWnJxbFdobk81YWVkZldoTFFVWjBYS2xST1E0TVFSdW1keWtRcWNPTXhNVzM4eW53V1pTSUVrdm9BdUJ5NzBCQW5GLQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a8249152cb435c0dc5e15bfe14fc867c78b94c3877f7eaf446658c58a586aad0"
+    },
+    {
+      "id": "20261126-FR-2CA4C710-3546",
+      "title": "다섯 명의 디자이너, 다섯 가지 한복 이야기! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-26T14:07:28+09:00",
+      "publishedAt": "2026-11-26T14:07:28+09:00",
+      "firstCollectedAt": "2026-11-29T11:33:06+09:00",
+      "updatedAt": "2026-11-29T11:33:06+09:00",
+      "summary": "다섯 명의 디자이너, 다섯 가지 한복 이야기! - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "다섯 명의 디자이너, 다섯 가지 한복 이야기! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-26",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oaUtHbExRUkZ6ZjNZM2hRckJUa0FheDlOcHlyVnU3MXhja20zRzlZRXdGVWpieHozR0hMaGMza1hYcVg2THBKR2NRdU9XTDRaVjB5Q0syanM1RHJvMjJWbEIzYmY0Z29EelFMTg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "2ca4c7102ad906217062122f7bbdc4d297e08e8e958f1aed98efd1633705b1f4"
+    },
     {
       "id": "20261129-DP-87FE683C-3544",
       "title": "정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
