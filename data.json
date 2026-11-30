@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-11-30T19:29:51+09:00",
-    "nextScheduledUpdate": "2026-11-30T19:59:51+09:00",
+    "lastSuccessfulUpdate": "2026-12-01T08:36:52+09:00",
+    "nextScheduledUpdate": "2026-12-01T09:06:52+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-11-30T19:29:37+09:00",
-      "finishedAt": "2026-11-30T19:29:51+09:00",
+      "startedAt": "2026-12-01T08:36:42+09:00",
+      "finishedAt": "2026-12-01T08:36:52+09:00",
       "activeSources": 4,
-      "fetchedCandidates": 200,
-      "acceptedCandidates": 46,
-      "duplicates": 22,
-      "rejected": 142,
-      "rejectedByDate": 137,
-      "rejectedByRelevance": 4,
-      "rejectedAsCommentary": 1,
-      "newIssues": 28,
-      "updatedIssues": 8,
+      "fetchedCandidates": 177,
+      "acceptedCandidates": 42,
+      "duplicates": 36,
+      "rejected": 122,
+      "rejectedByDate": 115,
+      "rejectedByRelevance": 7,
+      "rejectedAsCommentary": 0,
+      "newIssues": 13,
+      "updatedIssues": 6,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -48,7 +48,7 @@
           "id": "reliable_foreign_news",
           "name": "외교·안보 주요 보도 검색 피드",
           "status": "success",
-          "count": 50,
+          "count": 27,
           "error": ""
         },
         {
@@ -64,6 +64,1061 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261130-FR-20EB4D44-3577",
+      "title": "\"어디에 신고하지?\" 디지털성범죄 피해 지원부터…AI대응까지 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T16:00:39+09:00",
+      "publishedAt": "2026-11-30T16:00:39+09:00",
+      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "\"어디에 신고하지?\" 디지털성범죄 피해 지원부터…AI대응까지 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "\"어디에 신고하지?\" 디지털성범죄 피해 지원부터…AI대응까지 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVJMZHlvb3FieGdBRXlON3E2ZzVmOGN1b3dPRVktcENEUTVESmI3bjhQaHU0aXNXWUZJU3lWYUJ3SFdIUGpXLXdVZDlLa2tMTmtmaXdlNEttWjdLY0sxWURGRzNaQjUtU1F2TldkQk5ZZXhNRUJmY3hYQW0zdE5QVm5zV1JSVHM?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "\"어디에 신고하지?\" 디지털성범죄 피해 지원부터…AI대응까지 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tZWpoMG0xajczNE1Ba3NvbGt0b0FtM0phaEZndEM3VGxCdjZXMGZnN00wMjg0OE03T2FnY3NTWDVaOFR6M1YwRk9VMWhCcnc0dVlGaTY5UEppSzU4RUMwUkFmMGR3ZEx3ZXc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-01T08:36:44+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "20eb4d44bcf3a08ccc6922bc7778253f7cf5c54b4190a2872b07c28b6af8d4b0"
+    },
+    {
+      "id": "20261130-FR-5B5D3EA1-3582",
+      "title": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T15:21:38+09:00",
+      "publishedAt": "2026-11-30T15:21:38+09:00",
+      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHVOZkp6WjFHdG9rSDVOaWpyUW05WmVGTjg5dlVxbTN2V0VZZW5Jc3NHVVp0NnpkMnJPbmFYY0JzaDM0YWQwVHVYekVKaVB4WTZfaDRYdFAxZ29DWXJPblFtZUxESHZwTFpZN0pXM1lBTlloNFFUNDFFdGpxbHZ2eGgxbGR6WU9wRlpvTENibnh0Zk1h?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdU9zemFzNHlyV0dpd0pva2RVbTZNSFNSZ09NaEp3c1N0Zm5ZT2oyQmstMFJUNnRUcnhZeUtHRVdEaUZtdmdnUUlDTnlDelBOTE1aOVZadVZvd21Uem9ObHNVQ2Z6WDdIQm9iOGxhSzRQNkZQZFYtWWh4MGVTSjJrbWZHWVhzTE5vX1FpczVXZEs5QQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-01T08:36:44+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5b5d3ea1e1f60b5ac0e418240b5247831967e2724fa6a094e099b11b36fbfbba"
+    },
+    {
+      "id": "20261130-FR-1413E8EF-3583",
+      "title": "100% 실제상황! 아버지와 아들 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T18:05:32+09:00",
+      "publishedAt": "2026-11-30T18:05:32+09:00",
+      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "아버지와 아들 - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "100% 실제상황! 아버지와 아들 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlhYOWdIaF9hclY3SVlSekZPU0tKY0RJMFhJVmhPd29ZWUV1T0sxQ1hRVm8tbEhHV3Ryc3g5cU1YWHdCeVlYZk1EOGpzdmdhQkwtbTlsTGJFRWFJTFJGLTU0bXZPMEdWYUd1eVNWYXlwZ0lYZmVfNGhLamZQR3lULTJGdmhKazZBbmc?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "100% 실제상황! 아버지와 아들 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwQ3pZV2JJZ212UlIwSEhQdXp1dHBjT0pJNjcyMWVjSHVCY0RXSFRBSjNyV2xiTUZPeFFHdnNzRkxEVDhOWXZZWE1lVU9XazFJNV9vZ09FVlVfU0lBWExhNTN0TVhHcG14LW8tZA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-01T08:36:44+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "1413e8efda4be62853e8283675c351cf60274b529ed66ae97310cdb579eeb8e6"
+    },
+    {
+      "id": "20261130-FR-DB2350B2-3557",
+      "title": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T08:37:30+09:00",
+      "publishedAt": "2026-11-30T08:37:30+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUFEZXFnOTh3M3l1YmxwdzBnMlpRT2Z5SzFxZENtdHdZWDVrcXhZN0w5ZGJZenFOSDVMV19IMnMzTWZTOFRQelIxbGlWdE5OVlhvNnRRbEhXLVhmekI3Z25CZkFxWElpeW5lV2V2WjY1eGxZS0JhaTVrb0xnUnk4RFotdHRFSkV2Wmc?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XRlZrakJrRkltSEUtV01WS28wZVRWVGR5X29fUGhMUlNQRFR2Y1RTcG1TTkk3YlZHbzdaa3lVQ1lBVzlvM3gxOG04eEg0bDdwWEF3RHFlM3NhSkpzTW84SHZ0SVVXOTc4MklDMw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-01T08:36:44+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "db2350b28bd43c965e760a651fc6c93c47849b349fb9c6ae8b4279e0a1586858"
+    },
+    {
+      "id": "20261130-FR-DCD955D4-3593",
+      "title": "출입기자단 오찬 및 기자간담회 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T13:53:23+09:00",
+      "publishedAt": "2026-11-30T13:53:23+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "출입기자단 오찬 및 기자간담회 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "출입기자단 오찬 및 기자간담회 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OVS1GQU01QVFfQ3VnTXM2SmpXZ201OGFSRUpPWTNpZmZGcTBXeVdMUndnci1mOWRLX0lNOTNQMmtGTkV6d0RiNVBpb21vV0VhRlFEeDc2Y3pyek1OamlfOVVLR2lrOGp3Q2lUWG9EVnhla2hXaVdKOHlR?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "dcd955d4baa7dc32721e47a819b580ef196947305f10c117baa3142d6adcb850"
+    },
+    {
+      "id": "20261130-FR-E6DD7E0D-3594",
+      "title": "｢제1차 아세안 공무원 통상아카데미｣ 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T10:48:00+09:00",
+      "publishedAt": "2026-11-30T10:48:00+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "｢제1차 아세안 공무원 통상아카데미｣ 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "｢제1차 아세안 공무원 통상아카데미｣ 개최 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLS1Oc2Yxb1RhbWxzRkJtYUM5Y3Znby05Q2wzVVNzcXQ1aVdJRjJxUEJHV0lvVXBDU0Z5Wk1NVVMyVXNPaUxBckdnYm1rMGJ1T05QQ2tEVTJibVBKTmp5ZHVHb003WDQ2U1ZCSDd6UHFCTUh1ZUc1aGpjTWRqWTdXWGpDa3lXN2RiRmFwamVvYW9IUzZBc0lhY0hoVmZpSUw0WlJzWXZfNWRDYzRFcWxjRzZzNnZEeTFzcWY3T3VrWHAxc3N2dG0wS3lndFpsa1MyTWdNMXVCdUkzYzY2eTJJSlVndFBqa1RBblBJX1BZUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e6dd7e0d40338e0202fb82d2cb201a36dc6b13aae05d466244d4b9bac16ae64a"
+    },
+    {
+      "id": "20261130-FR-517F5396-3595",
+      "title": "야간노동자 건강보호 첫 가이드라인 마련…0~4시 더 두텁게 보호 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T23:34:11+09:00",
+      "publishedAt": "2026-11-30T23:34:11+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "야간노동자 건강보호 첫 가이드라인 마련…0~4시 더 두텁게 보호 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "야간노동자 건강보호 첫 가이드라인 마련…0~4시 더 두텁게 보호 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YMVRhLTFDMlhKOUNIT3RhSzJPclF6WXpCYWpEX2Nxc293OFJBVlFXMTdoeXZsZlEyWEpPU3ZVZ09MaFc5ZzNfUHNvVVdIVkZZaU01T0V6R09EX0gyeFNaTDcxUTdfUU4tREM2MQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "517f5396762406fe9d127a088b9093d8384976317caf9399e068ce606ef52cf0"
+    },
+    {
+      "id": "20261130-FR-A438FC3A-3596",
+      "title": "방송광고 한 편에 매출이 묻고 더블로 가! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T22:03:46+09:00",
+      "publishedAt": "2026-11-30T22:03:46+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "방송광고 한 편에 매출이 묻고 더블로 가! - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "방송광고 한 편에 매출이 묻고 더블로 가! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XWmRyUEZzYmZSQjJFbHd0eVhFZzRHZVB0cFp5N1VJWGMxaFJoOWJubUpXT0JQdGx5RnJVUFBZZVVUdndETzBWQ3F3bThHbkxkYjI2d3o2U05abjJva29mOWptN0pZandKVjh1Yg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a438fc3a11494bd2a8ec3c4806349a38c00650302481c9259d8e92a5effeb54f"
+    },
+    {
+      "id": "20261201-FR-44A8860E-3597",
+      "title": "요즘 대세 이선민 X 예원이 떴다! K-방산의 미래 경쟁력을 키우는 비결 대공개 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-01T03:22:30+09:00",
+      "publishedAt": "2026-12-01T03:22:30+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "요즘 대세 이선민 X 예원이 떴다! K-방산의 미래 경쟁력을 키우는 비결 대공개 - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "요즘 대세 이선민 X 예원이 떴다! K-방산의 미래 경쟁력을 키우는 비결 대공개 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jOHc2dlZ6WmNkemg3aHZTaXA1a19wUkpoTFpLellmNE5jTEo5amhXWkJKR2VZZUV6UHE5am1VRVNqMXVzOEowckhnQ1ExNlBQNHhDZzNRWXA4eTBSNkpkdW5qUWczMUR3TkhKLQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "44a8860ec4fe3546ec3415d37acef038cba6a679176b7695ad816a6527ee30f6"
+    },
+    {
+      "id": "20261130-FR-41AC6EC5-3598",
+      "title": "겨울 광릉숲을 찾는 붉은빛 손님들 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T10:17:44+09:00",
+      "publishedAt": "2026-11-30T10:17:44+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "겨울 광릉숲을 찾는 붉은빛 손님들 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "겨울 광릉숲을 찾는 붉은빛 손님들 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOajdYOC16QlY4LTNqOXpVZkQ4aXdLM0p5aTlHX3RQUWoyNVNjYXpIS0I3UFF6Ym9FZWhyLXlYdjA0c1RRN2NEYlJLeUVSbmRyOXk3ZFlqZUFscVNvSDVKNjl5a0RSbkp1TllRSThUR3VJYlIwU1d0VFlJcTVnLWdacU5haC0wNm5TblhBVkRRblF2Zw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "41ac6ec575bab5e7c4cc5afe98cb490cd30197f1e62337d5e4d4c25aa25e6f53"
+    },
+    {
+      "id": "20261130-FR-51BEA316-3599",
+      "title": "한국 개발 '가뭄 저항성 콩', 남미 시장 진출 첫걸음 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T17:00:54+09:00",
+      "publishedAt": "2026-11-30T17:00:54+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "한국 개발 '가뭄 저항성 콩', 남미 시장 진출 첫걸음 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한국 개발 '가뭄 저항성 콩', 남미 시장 진출 첫걸음 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2RmXzBkTGI4MVVyUEZFeEFQZnBxSE5Nd1ZLUEdmcXBjYnl0Zjh5dGptbmM5VWE1T05vazBCaW5WdUtjSjhDT2hCalFkbEx4QnNTc3ZKMmNoTHNjdGpFWHJYZXMwVS1uWnowY3Uxb20wdE9VWTZKckxrMzdLNjNoS0NQWnNPaEsyZlFZQVdiWDZsUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "51bea3165dff4ac8710b23d14c9b6cd9227ba9dc745eabbdfcbd6f0955890dfc"
+    },
+    {
+      "id": "20261128-FR-0FABE68A-3600",
+      "title": "(설명자료)업계는 자율적으로 나프타분해시설 감축을 추진하고 있으며, 샤힌 설비의 에틸렌 생산량은 이미 설비감축 목표 산정시 반영되어 있음 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-28T17:19:17+09:00",
+      "publishedAt": "2026-11-28T17:19:17+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "(설명자료)업계는 자율적으로 나프타분해시설 감축을 추진하고 있으며, 샤힌 설비의 에틸렌 생산량은 이미 설비감축 목표 산정시 반영되어 있음 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "(설명자료)업계는 자율적으로 나프타분해시설 감축을 추진하고 있으며, 샤힌 설비의 에틸렌 생산량은 이미 설비감축 목표 산정시 반영되어 있음 - 대한민국 정책브리핑",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CVUVhNzZkdTNGa2kxT3RsY2lZNlJ1ZExBZjRndHlZcXRPMUJSWGx6cVhKaVNhcEl0aW5zMi00Rl9Db2FQUnNySGwtQ3hvLTAwYXhZYmJFV2NLalJmT3pNdVp1aWU3RkRYRXpicl9XZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0fabe68a31034d89830627ff87332d0c87031109eb0fa4ac33292dff952e236c"
+    },
+    {
+      "id": "20261130-DP-E79A576A-3601",
+      "title": "전기차 국내 생산하면 세액공제…국회 조세소위 의결 : 정치 - 재경일보",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "국회",
+      "countries": [],
+      "institutions": [
+        "대한민국 국회",
+        "재경일보"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-11-30T12:51:00+09:00",
+      "publishedAt": "2026-11-30T12:51:00+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:44+09:00",
+      "updatedAt": "2026-12-01T08:36:44+09:00",
+      "summary": "전기차 국내 생산하면 세액공제…국회 조세소위 의결 : 정치 재경일보",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "전기차 국내 생산하면 세액공제…국회 조세소위 의결 : 정치 - 재경일보",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BSGp1aWlUaTZTWnZRSTNZX3lyUzJUNzRpdld2QUt5cHk5MEdHRjZuV2NXOHhkNUlkSFdadEZMRFRXZk9RVkN5cDV3Zw?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e79a576ac5c73ca68073e4129ad956097a23e16b6ff0e0d3567cb36914b8fa7b"
+    },
+    {
+      "id": "20260820-DP-44D45057-481",
+      "title": "우리법원 주요판결 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-08-20T11:18:31+09:00",
+      "publishedAt": "2026-08-20T11:18:31+09:00",
+      "firstCollectedAt": "2026-08-20T12:13:19+09:00",
+      "updatedAt": "2026-12-01T08:36:43+09:00",
+      "summary": "우리법원 주요판결 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-08-20",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNblJFZXlLbEJmNlBpdi1qVjhYX1YyWTNLd3MtbU83YjNEcHFhMnRjYTd1ZGZ5VkUteFJrYWVsUjZRdVZjZ2dGR292a01OTUR1ZUlYcVBNZEMxbDRqS2ZOeWxBbHByeU5lYVdudjNHQkRJUGw0MkQtdHFsOHRvYkowelNEUjFndlZPUWdhMlFsc1N6bXhYSVZ1VEQwa2pwM1lnX3JzOFhEam9rYU4zbUZPd1dLWTZFUE0xYk1JMURabXAwejdZUWZqeHdxWENUMktVeGRKOG9GSVdTMnYyWEQ2YldIUkZMaWx6QmZxYXFvNmFJSHhNTGNKT29rcTVYMWdnX3J3d1Z3NGNPVWJlYy1MMU9Qbw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-08-21",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRF9COV9vS19kLVh4YUxmbmNwRFdPMUtDVllrVC1WZ1cwcWEwd3F0TnFXSWJ1WDhYd3RvU2ZqUWE0V2FLVE8xNWI2YUFoSVV3bzUxc2pyNEE2SVJxaEdselg0c3VWbW1OUkFiWXkzOWtTVmVEYXhocC1lLWNxMEdLOExYcEl1LVNWdUJtajh0ZFprai1zZU1FSWRObi1XZnJmNF84ZTA5cWRzemlQQ0Z0SHFVZ1p1OUdteTVkVlBzaGxkNGdCbDRXRTJ2U3pNOUIybWgzTm5LaDcwT0t3dGZQUTZhVjh6NVpNZGxNOGVOc3ppN2FWd3lYbGtYNUJBSjROU0V0NzZqZ2l3c21yU09LQ1Nn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-08-27",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNaHl6ZF8tWFBTUmY4UzFJdndFZjg0VlRfVnB2OVRFUGhpaWMwcFpLUFc2cnRXdFBBRFhRWk5ocDhYZXdkLWx4clpIS19BRk52SVNISG1tT3VvODVlV3pRRHQ1MDMzT2ZHTDFyaWlUQ2tCc1laOVFKOW1EbGpvZS1IenR6NmpkZUhwT2h5aHpWMnM5YzJvaDZvTFhQei1lM2pHaFR0eGQyVUdQekJ5Z20wVkdwdEo4RDNmLVRxcm9UT3EyUnU1aGliQ2Uyb1hwN2RPd0hfTHJwUnNfcGMwdlE1U3lVb2lhYXN1YTByS2RlYUFtd2lVcDZ4T1VJWXQ0eTBzQ3ZIdVJpYTFsV210djRJQlBn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-08-31",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPemJQb3NidFNjRF8ycFA5Qk1NTElkT2hpODBRRENod0tnWWI2S1ZDYklFak1GWF9PXzd2T0FoTTJwM0FGdXdMZzRNdUdQLW10cXkwT2RXRkFNWExuNFFDSVdURXhwMjVjRUV4T1FRMDFxNUotUzFTSGIxejNjalhUYkdLcnVnelJKUFFKS0pQaGt5c3A5eURZa0lnQjBqOVoyd2tIX3pIZnMwYWpWQ3JLcng3VWk2ZnBOR0RPMnhOc0J0WmFtWGRRUWM4dVRNajlBWXljVGl2WkU5dm0tUzE0UVVFY050ZGgzRDhOZ1NzbWpGUHhOTmtRWFRmb2duUjRpSU1mQ1VoQUZwRTlkd0NVeTZB?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-09-08",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUEpuVE0wMUR6RkdpRnF1QXVqNHpnclcyWmpGUG1DVW1zbV85blVGa2NZTXBvZDZLZktwQS0yQmE1NUdIWGN3ZG9zckExY2lQcXZzRVNvWFZiRFFwM2pqa3BtcHNkTi1TeHhIazEzYjlHMVFrdWZFME9DNWszQlJhRlV3Y3JQSkJuWXZwN1owVkwxMDZMeklMSHZPeG1hWFZHYklPSTZwcU1MUk82VEt4Q3FYMGhoUW1VbTFfdjJQU0VZcG1GcHFsMHJqaGVCWmN4YnNPYzR0cXNZZW80dk5GaGs3ZWNKV3dXcy1HNThWUzVKWVo0MW9fYXVPa2c3ekkzdk9xSWM3VFRMeU81LW9GYzN3?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-09-08",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOY1FuOV9jY1hYRjVabkZtYk5BcUdvN05ramlCMWNqbGtRSVNLZnhFeXpQV0dUbjNjcmNaT0IybUEyUWE4bS1NUmRhOFpEakVlOEFJZHFBOHRwMG53cDhFcG9URlRvUzBUamtmOWtYbkpSU2N2c1AwR3lBaHNrOHllUC00U0Q1dkhNS0pBUGxyTDl0ZFZ6eGlWa0d4VHZhRG8taWNyRlZnM0RBdFBHdVhwZi14LTVJS2pITTBsM0ZGMkVHamxOSmcyamFPeWNWSURwa0xvRGZUZmxleTRxY3NXY3NLMlB4QlBQN3o4S0Y1UVJSSkJzUXNOUGdUbXh6QkdadUgxbi1lN2VKSV9DbnVyUk5n?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-09-08",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNC16R1Z0NXVsdTc4QmxNbUZaVjQ2S0hnMU9Dd0pFU3BtMDg0TGJJdGJRMFotb3NaVkVvbmtSX0VTaUZpQUdBTV9NOGxJYjM4T2dQUkR2YjlHRk1sT0lac0pSN1JtUDJYVWhkcmtlWC1sQkJBX3VfTG5nT2JCdDR3YXgyOTBaZ3F3TUxlanBYM2xWaUEwZk1nX3Q0WlF2LXJKQTlkSGh4enl6V2JmSElEeXpEWUxtejdlZW1xaWc2UEpIUWRONUFMcUlXMDY1eFc2dTd2dEJTRTRBZTJLR3Q3aXgxSUEzNkFDSFo5TjR4VzJybzZUNjBCTHJaaXF3Q1QtRVZ6Y3J1cmIzVkJDMGlfOE9n?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-09-17",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZnpJN0NSUDI3Q2FFV1dPTmxRMDltYS1IRU9rbEg3UEtWOWUwQzJSTFV3MW9obG5JVHg5ZWxxZzUzZ1U0RzRxUkNjcEo5VjVCb25QclAzTDZLeEtPZDF5d1ZEaGNyOFJ1X0VTUGZDYUM1a1NRNWNWbmVjMDNSSzFIaWRXVzRybUp2WUNzMC01UGR3S3JCaTBZSTBDbHRoekRIZHl2Y1RCOWhoTjNrazNkeFd5YVpySUNZTFVsaV9nRUJUdDlSZkRYbDZ1MDZYcDZwOU4zc2FqcWg3ZHMtLXFqSFZoZGhRZmNzY21YODF2cjV6YkFETUp3bk9rMWszeFpIZ1FkdUtiMWsxSnNSZlF6ZTZ3?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-09-18",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQT3JoMlpqS1VjVHY2MDhnMXdVRG5ITlBja0VUbzFzZ3Y4eGRLYkN1U0QtSnRKcG9fN3RrWVNhOEJFbzUyNGRPaWdHNUVMNnFxVERidzl5S1RuNmlHdlZKenF2MkRhWkhycHZPN0k3WEF2bjEwM2ZkR3FnUmJtcVFpbHFGQzJTR1JEdWR2Mk9SWU1lNUgyM1ExbUhRRUZsSHdLQnZqb1ZadzhibE5WcW5yaWliUnNRNmZhRnBDMEZkSmVxQVAtV3pycVhRSEdmSTBRdzdZZ3ZMNkhwaE13dUxPMmlNaFIxdVVmU25xSUF3bVJnZkVBNWx5QVhhbE1wOHNLX2ZnNUlzYW9SaWJhRzZ3ZzhR?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-10-02",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOOWE3T041anNnV2FuaXdQWlJjOGdjOWJnY0UxbERJeXdYZS1lTjYtSWJlazhMMlpwWWpRbkRFMi1IUkltdDIxUmxPUm82eklpN3ViWktTSkhQb085b04yNU9HTTFzanhaRUNQNFlIbTZuQTJ6eS1EZ2FvaVhzZUx1aDRfZDRhRGZWcmdvYTBqbFFNRThDMDVRZXRfTm9jNjVxSlZKTnBvM3pkUlgtU2VvelZ6QjRPVWc3WUg3OXRaYU5xY2kwM28zOE5UWm5tU2Z5MzJrSkdYX2RTUTJrWV9wTFEzbzJEMi01M1czR3ktX19IUnQ4OEJYWHktdG5ZWEUza1VfOWgyRWtvbElQQW9ZSQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGJ5LWt0NUJQTjNBMWV3eHh2dF9VVVVSdmI5b3BIbHFqcm11c2tsb1BDZFRMWjN0eEFRbkZIWDNzNHQya3BJSGNtNGg4eUQzcmNDSm5veENNSlotUG1pa3hsSWMwYlFCRjdpOTFJYXpWOWVnRHpyUVpZQ1NERksxMVRBcDQxZGttQnZPMDhMaTJUZ2pEWXFremY5Q21SMTl3WGk3RlVjdWZVVHlPSllBRTlBbHlxdGpPTjFZU2JPdXhfQWVhN0RvQWMxWng2T002aEdSQXRMaHlSNEJ3ZVVEcGJ3UTQ4bWpXTl9LMGo4QlZObk0zT09KTTBVVXZFbkxHb05UamdoZXpYclVKX0N6Nw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOWRhSWVLWnVsbGRGU0tBMHNfc255X3oyc3A3U282ZzVqWGZqdVBzVmFLVE1qZ3FVbkh2LUl2ZXB4V3BISkkyTlh2T05JMHRyR1RIcXNjblVuUmJuM3AyT0U2dHZZYWZ3alZpS1ZHVFFJeUs0a0oyRXE4aUFsOXZfU1RSLUdaeVZveFhLdmJCdUtxSFJxaERyZGRsQlk5ZkxlemJBc0J6VW44ckVfS3hnSEdsM294Y01lNFNZWS0wSm41VnlpWDVjSHdmUTNIRmdPaFUtVWtPcnM0Y09TWTRJSnZWN0Q2RU5iVjA3QW1pamNNX0hCS0VvdjhucHFiLWVGOWZJaXBpbHNRRERxMERjdQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-10-20",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRzdpQmRIREYyRzFlMUR1Z285cEJ0RkFNdTVKclhvS1Z0RDBjbnRxbnpnNW9TcnhHcjhIN2doTEhIUTdtTTFkbzJDNmpHdWtXNVJBcDVLSTlrdGJxSjN2OE5WT2d5ZDNlQThPekpIWFVIcGFCeWxka0pfcTNWRE1OSlR6OWhTNHlHQnNJYmdBaXNFdXFKZkhQWXhISUt5blFBOVJrUm5kX3h6NnNmRDlwRTEwQWxYcnlVcUNrNzlhZlJPNzNvcXZfb2FoTTFhZHZmeXNIcFZ2Q3YwWm9tNE13dUdMdjJKVFBYeG04STRXaURZc2NPYXB5QVZSVm9uN2R4VUx3RmQyN0xTVGlxeU9RQlVn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-10-23",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOc3FxbElyVS1iNENlSGtMU2hMYm1CWFdVbE1VSkRyUjJQYkxZS2s0aVFuSkNjbkpaYVBCWVNvQllFX3J3eDhaR2dEMHBtVWplRGRKc3ZYbDgzUUNkWk9zaDN4TF80QnlESmRvU2lyclhQTE9pbk14OVdtRFpBTFNzQTE3dTJXLTdQQkdXcV93eUlxcXpPWXlTWnk2VWdpQUdlcWZwSHIzUHp4d0ludHA5aktIQjdoeDR2d3NXVTBzc2RndjVSVmh4QXdDb0RqTW5RaEloRHlTOEtrN2VBVjRNamljbTFkMWNoVjJnMTlQRlhXSTR2N0J1T01aWVZBLWFEQWhEWTNJYmhsd2RNVDgwUGlMdw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUkJmUXJtbDFyWnMtRy1VYVdEeVQ4TkhVN1djNHlBQ0ZhajY5Q1dERjRxN3d3cDBSMlc5Y3BiTXVOU3lxTjVSVVBSc3NqT3RXMm1mYXV1SmZhcmRKOTJlQ1VwTTVrRFVpX1B1YWFmNk5SdkF1V19OX2VOSXFzNWlpYUNzaXdUbmdlTzY0aVdoMC0wdkc5dS1RNUdRWHRjNEpwV0VYLS1IX2NQSVNKc0NValhSOGlibHNUSllvbXBPTHpiQWVleUh3WGhEdm8xcll5Ni1wX2dQSS05TmFzNHduSXMzT1FmZE0zVEl1dFl3bVZHVTZ5ZVZDcTdsSTBfQUh6RU1ITHR1VHg1SWJNXzdFUzJn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZW1GTzI1cDN1eWhCODliLXZSdUZzXzZRekpYME53R3NPSkF5NUd1WDFkWDdCcmpId1hEVTlnOW5Nd3hCMmx6aHJ4NEpMZDdsZ0xIZS15TTRFM2JuWW9HNUNNWU1LS1o1NzVkc2VRWDh5Vk5DWFVvMGgzR3A0MTRZYnFXVzczTlJ5LVZrOXcySE1lNTRJVlQteGZKY3dLdU5EVGN5YXh1VGs5aFpHc2pFZlRISkE2a1ZRLWVaZHdwVEl3NTFHTm5IT1FEN2xid2Ruak5oTlFMV0c4TmpwN3VRZDRLQ3dHZTUtWGJNblFwaEJBUUJPYi1jc0F3TFFCQkl1US1TQXA0LXNVN1RGTzljbjdn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSVVlb1NoZ09VaTg1cnRIM25xMHpRSjBuM0oxZnFlaUNtSEttX2pRWGpWcy1XNGpzMERiZURGMGxvNExYMEhQMTNOcXQtTGh1NzdZOTNjdTBoNUl2NlpwQlM3SG5RSGRQNjVUZVdEQlcyU3l6M25vRzRyZFRPTktJYkUtNV92Q2RQVHpLU2xSaHIzaVRsQW5tMDQzNW11ZWhzd1lqRXF4cWNna2M4dEtybnJibEtSbEJ1SnVSeHJDVzhfS1g4dUJrWkZHeEJZS1BiNnB6em80VzBNN0RaQ25MMnNubUdHQUszZDZPMXg5bmN5dEFxZjVHdU5yNWx6cTlxUzhPNjNDcC1ENlliemxJQUF3?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMlF4X3c4bDc0aVJhWGFDMkFfZnpyYUJDcUkwTWw5S1V1TlRYX3hsdkQ5cHFjSFRXTTZqUHB6emFNRHltNkx5bUhEd1NMb1hoVHBvaU5kYUtvajBHTkVnbGJuOElNc1ZaOGExNzZYZGlJS19USUppbnlDX1pMQWp2aDV1U3o2MTVKNzR6dGNiNEFOSFlVZXFraTZCUUlBWGVlTktBemc3MkJ4N2NqMURLVDkzWUNFMHVFZHRCbHJZd1pfVlExYUtGYnVjZDAzMUxXN05PbXE2NTNtdDNseHJtM2tjSURCNGctSDAxYTVFV0h0Y3F2ak0yTzA0LXg3RGNzTFpUV29vc0pQQW04eWlUaUNn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSTFfa0M3TWFHVUJVVmM3V3hURk92dWxWSEVUZkdlTVktQS1CQ3lpQUxmQzBaYnpXeURwOU1STmw1RDhOLTRaSkh1R1BBOG40enRLYlNjSTZiTXRBZ2RiV1JKS2FpQkJfZFB3RFRnMDBQRHoyOUV3SWduYmJ3RFN0WWNzaFRBYmo5UkxfbkZ4dWpzNTBWdmdNeHZyaGdtbEI0ODhhVEdkODByaHNMRmRZWUI5TGo5QXRSQ25TNkszMmZWVnh3X2ZWZjBDYnMzLWszcnQyV081RVVWQlVWSmdCZnZRdXY1ZDZKc3p6SDRGajd4bXBNdGUxUUt4QldDdGZhVEhkMmdkbDF5QU02VEJJOU53?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "우리법원 주요판결 - 대한민국 법원",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPY3BvX3RoUm5yYVpVTVhZZGtfVWNkNkxVWkpxa2pkUzh0Rk1qQ1Y4c2lBamVqZTVDcjJ5THpnU1FydXVFRnpLQXVMd3FnVTlMZE0wb3BvVXVwT0pGa0xUMURFV011dUlHVGVRT0RUMTV3X3J5NTRhZWVqSFNackpBSnk1SjJmTDFSbXdtcWZncFpTeUJocnRqU0JJVU5naDNIaDQ5YU41dmx6S3YtWFBOLW0wZ19UTWRjV0pCTVdRWUpGaHVwUWJSa3A0N2ttUjQyOXNiWDE2X3RFSFJkSUU1aUhuWTlocmFUcWx5YVZzM2kxTnRGdkRBZFlNa0N2c3FxVGloWjZ3WWo5RXVZWk9sMFJR?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-08-21T14:08:17+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-08-28T09:57:56+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        },
+        {
+          "updatedAt": "2026-08-31T22:29:47+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 3
+        },
+        {
+          "updatedAt": "2026-09-08T13:21:08+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 4
+        },
+        {
+          "updatedAt": "2026-09-08T18:01:11+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 5
+        },
+        {
+          "updatedAt": "2026-09-08T22:29:19+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 6
+        },
+        {
+          "updatedAt": "2026-09-17T21:00:07+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 7
+        },
+        {
+          "updatedAt": "2026-09-18T15:31:27+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 8
+        },
+        {
+          "updatedAt": "2026-10-02T20:16:42+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 9
+        },
+        {
+          "updatedAt": "2026-10-06T18:19:02+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 10
+        },
+        {
+          "updatedAt": "2026-10-07T01:13:28+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 11
+        },
+        {
+          "updatedAt": "2026-10-20T20:59:28+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 12
+        },
+        {
+          "updatedAt": "2026-10-23T20:57:58+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 13
+        },
+        {
+          "updatedAt": "2026-11-17T02:20:32+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 14
+        },
+        {
+          "updatedAt": "2026-11-17T17:59:39+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 15
+        },
+        {
+          "updatedAt": "2026-11-19T16:48:43+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 16
+        },
+        {
+          "updatedAt": "2026-11-20T02:15:24+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 17
+        },
+        {
+          "updatedAt": "2026-11-30T19:29:38+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 18
+        },
+        {
+          "updatedAt": "2026-12-01T08:36:43+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 19
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "44d450578e14261071708d8626772c62ea0b6b3df4694d4946134d067180240d"
+    },
+    {
+      "id": "20261130-DP-2215B188-3563",
+      "title": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T15:47:00+09:00",
+      "publishedAt": "2026-11-30T15:47:00+09:00",
+      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
+      "updatedAt": "2026-12-01T08:36:43+09:00",
+      "summary": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUhwNllMY2xFTHRjdWhvei0tRER0UUFJeGZfMFZOcE9YenhpTG1Zc2NHNzVaZ2tDc3V1ZkVVS0RKLUxXenNhU1kwM3d1Q0Q1UDRSV2tyNXlkQjd6NXNpNlp0VVFoVWhpMHY1bGlBdHRuTEx1ODFzLWhLVUZfRXJtRW4xcWJ3dTFGOXAxMHpoVjd0QU81?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPODFIUWJxdG5lTWZ2RlZDNmZDbVRUUlBpcUdvTkZ5aWM5QWVVVVpWeWpveGhEVEg3QTNtYnNTX0V3cWJHUXA2Z0EyVC1udmZpb1hvQ095MDJEd2NwUmh2dGtORmhnTk5wUXladUlNaEVKb3lpdDd3WDVhZzhjUEpwYlFFWmkyQmw0b3Uxa205UHBnUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-01T08:36:43+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "2215b188d121ab8cff3e1ca76efc78d79e7c98d3c6db610a954b32f910c91d21"
+    },
+    {
+      "id": "20261130-DP-AD65EA6E-3589",
+      "title": "[설명] 반도체 건설인력 교육 센터에 관한 내용은 확정된 바 없습니다. - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T20:40:49+09:00",
+      "publishedAt": "2026-11-30T20:40:49+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:43+09:00",
+      "updatedAt": "2026-12-01T08:36:43+09:00",
+      "summary": "[설명] 반도체 건설인력 교육 센터에 관한 내용은 확정된 바 없습니다.",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[설명] 반도체 건설인력 교육 센터에 관한 내용은 확정된 바 없습니다. - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50UjFjQjRyRW4xWTRYMjBpRWFlbXJZVTZCQ3lZVHlVSXY5enlRc3B0blJhNXVaeTNzVUF5MTVwVU5WNmRSRmhPWm9fVHpYd0pkaU1meGpGNjRWQ2N4c3ZTRnpkOXBnQmdtWVF3azF0VQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "ad65ea6e770120db16e37117dfee9d5fa398d01ddfbbee6a7f770e08b923e8f6"
+    },
+    {
+      "id": "20261130-DP-E8E1E52C-3590",
+      "title": "2026 세제개편안 재경위 전체회의 통과 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T17:59:00+09:00",
+      "publishedAt": "2026-11-30T17:59:00+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:43+09:00",
+      "updatedAt": "2026-12-01T08:36:43+09:00",
+      "summary": "2026 세제개편안 재경위 전체회의 통과 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2026 세제개편안 재경위 전체회의 통과 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzFIRUVVS01TNVUxcmJSLVBlbjgtRmZfbnUzMlBLMS1ZRERXck9MMnVMX0IzbUZ6djQ5SjlyZi1ROHhwNWJHSUhzdkJSYVRnMmhCemYzakxCOVNOc1NjUnFMUGdqRWN4bzNQTW1qUHlqLU9vdnBGM0MxaXg4UUJsZGFoRWRKNElUdUtSeS03dFRCdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e8e1e52cbd93854b95a594cfd65fb188a0b23e197b63f1311fe358303a2bb851"
+    },
+    {
+      "id": "20261130-DP-D2D26262-3591",
+      "title": "토마토갈색주름과실바이러스 공적 방제 농가, 손실보상금 산출 기준 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T16:52:08+09:00",
+      "publishedAt": "2026-11-30T16:52:08+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:43+09:00",
+      "updatedAt": "2026-12-01T08:36:43+09:00",
+      "summary": "토마토갈색주름과실바이러스 공적 방제 농가, 손실보상금 산출 기준 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "토마토갈색주름과실바이러스 공적 방제 농가, 손실보상금 산출 기준 확정 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EYkNCNlhKUnp0N2VGakZRbnJramtGZ2MxcWR1ZFlra01lMnVoTXJLeFl2aFpnRWtuUzNWemVXc3BHU0NCM1BwZnVvVG9QX1Z2QlZYNDZfS0JfTjZUMmVLMVMxWldubTQ0dFk3OE13cTdaZ2FB?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d2d2626218915ec76f25bed7cd974e7ec956b1881465daf1b6b926f4dcaeba46"
+    },
+    {
+      "id": "20261130-DP-F19DBBA8-3592",
+      "title": "접근 금지 및 피해자 조치를 위반할 때 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T18:00:09+09:00",
+      "publishedAt": "2026-11-30T18:00:09+09:00",
+      "firstCollectedAt": "2026-12-01T08:36:43+09:00",
+      "updatedAt": "2026-12-01T08:36:43+09:00",
+      "summary": "접근 금지 및 피해자 조치를 위반할 때 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "접근 금지 및 피해자 조치를 위반할 때 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaXRYYkg0a1lOdUpyTUJ6V0dXOG1mYWIxVzZvZlNSeUdaang1ckdPZnNpUXZNSlN2dWY1NVRXWjQ5dzRkSlBPcGdhVUdwSEFsVDg1Ujd1bnhxWHFBcnZZRml2TFdtekktd0xtRmE5cUhsNTZscjhHcUVYSU5YNWh5NTB3?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f19dbba8ebe512bf597a022d83551174ad787a1fe940e487cb220ec3bf29b0ff"
+    },
     {
       "id": "20261130-FR-63D8C485-3556",
       "title": "관세청, 수출 초보기업 위한 '온라인 수출 아카데미' 개설 - 대한민국 정책브리핑",
@@ -439,263 +1494,6 @@
       "contentHash": "1666cd355057b48eb7e34a215c69c01a4fbe6ed537188900ff988c285d0bae64"
     },
     {
-      "id": "20260820-DP-44D45057-481",
-      "title": "우리법원 주요판결 - 대한민국 법원",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "헌법·사법",
-      "countries": [],
-      "institutions": [
-        "대한민국 법원"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-08-20T11:18:31+09:00",
-      "publishedAt": "2026-08-20T11:18:31+09:00",
-      "firstCollectedAt": "2026-08-20T12:13:19+09:00",
-      "updatedAt": "2026-11-30T19:29:38+09:00",
-      "summary": "우리법원 주요판결 대한민국 법원",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-08-20",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNblJFZXlLbEJmNlBpdi1qVjhYX1YyWTNLd3MtbU83YjNEcHFhMnRjYTd1ZGZ5VkUteFJrYWVsUjZRdVZjZ2dGR292a01OTUR1ZUlYcVBNZEMxbDRqS2ZOeWxBbHByeU5lYVdudjNHQkRJUGw0MkQtdHFsOHRvYkowelNEUjFndlZPUWdhMlFsc1N6bXhYSVZ1VEQwa2pwM1lnX3JzOFhEam9rYU4zbUZPd1dLWTZFUE0xYk1JMURabXAwejdZUWZqeHdxWENUMktVeGRKOG9GSVdTMnYyWEQ2YldIUkZMaWx6QmZxYXFvNmFJSHhNTGNKT29rcTVYMWdnX3J3d1Z3NGNPVWJlYy1MMU9Qbw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-08-21",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRF9COV9vS19kLVh4YUxmbmNwRFdPMUtDVllrVC1WZ1cwcWEwd3F0TnFXSWJ1WDhYd3RvU2ZqUWE0V2FLVE8xNWI2YUFoSVV3bzUxc2pyNEE2SVJxaEdselg0c3VWbW1OUkFiWXkzOWtTVmVEYXhocC1lLWNxMEdLOExYcEl1LVNWdUJtajh0ZFprai1zZU1FSWRObi1XZnJmNF84ZTA5cWRzemlQQ0Z0SHFVZ1p1OUdteTVkVlBzaGxkNGdCbDRXRTJ2U3pNOUIybWgzTm5LaDcwT0t3dGZQUTZhVjh6NVpNZGxNOGVOc3ppN2FWd3lYbGtYNUJBSjROU0V0NzZqZ2l3c21yU09LQ1Nn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-08-27",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNaHl6ZF8tWFBTUmY4UzFJdndFZjg0VlRfVnB2OVRFUGhpaWMwcFpLUFc2cnRXdFBBRFhRWk5ocDhYZXdkLWx4clpIS19BRk52SVNISG1tT3VvODVlV3pRRHQ1MDMzT2ZHTDFyaWlUQ2tCc1laOVFKOW1EbGpvZS1IenR6NmpkZUhwT2h5aHpWMnM5YzJvaDZvTFhQei1lM2pHaFR0eGQyVUdQekJ5Z20wVkdwdEo4RDNmLVRxcm9UT3EyUnU1aGliQ2Uyb1hwN2RPd0hfTHJwUnNfcGMwdlE1U3lVb2lhYXN1YTByS2RlYUFtd2lVcDZ4T1VJWXQ0eTBzQ3ZIdVJpYTFsV210djRJQlBn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-08-31",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPemJQb3NidFNjRF8ycFA5Qk1NTElkT2hpODBRRENod0tnWWI2S1ZDYklFak1GWF9PXzd2T0FoTTJwM0FGdXdMZzRNdUdQLW10cXkwT2RXRkFNWExuNFFDSVdURXhwMjVjRUV4T1FRMDFxNUotUzFTSGIxejNjalhUYkdLcnVnelJKUFFKS0pQaGt5c3A5eURZa0lnQjBqOVoyd2tIX3pIZnMwYWpWQ3JLcng3VWk2ZnBOR0RPMnhOc0J0WmFtWGRRUWM4dVRNajlBWXljVGl2WkU5dm0tUzE0UVVFY050ZGgzRDhOZ1NzbWpGUHhOTmtRWFRmb2duUjRpSU1mQ1VoQUZwRTlkd0NVeTZB?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-09-08",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUEpuVE0wMUR6RkdpRnF1QXVqNHpnclcyWmpGUG1DVW1zbV85blVGa2NZTXBvZDZLZktwQS0yQmE1NUdIWGN3ZG9zckExY2lQcXZzRVNvWFZiRFFwM2pqa3BtcHNkTi1TeHhIazEzYjlHMVFrdWZFME9DNWszQlJhRlV3Y3JQSkJuWXZwN1owVkwxMDZMeklMSHZPeG1hWFZHYklPSTZwcU1MUk82VEt4Q3FYMGhoUW1VbTFfdjJQU0VZcG1GcHFsMHJqaGVCWmN4YnNPYzR0cXNZZW80dk5GaGs3ZWNKV3dXcy1HNThWUzVKWVo0MW9fYXVPa2c3ekkzdk9xSWM3VFRMeU81LW9GYzN3?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-09-08",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOY1FuOV9jY1hYRjVabkZtYk5BcUdvN05ramlCMWNqbGtRSVNLZnhFeXpQV0dUbjNjcmNaT0IybUEyUWE4bS1NUmRhOFpEakVlOEFJZHFBOHRwMG53cDhFcG9URlRvUzBUamtmOWtYbkpSU2N2c1AwR3lBaHNrOHllUC00U0Q1dkhNS0pBUGxyTDl0ZFZ6eGlWa0d4VHZhRG8taWNyRlZnM0RBdFBHdVhwZi14LTVJS2pITTBsM0ZGMkVHamxOSmcyamFPeWNWSURwa0xvRGZUZmxleTRxY3NXY3NLMlB4QlBQN3o4S0Y1UVJSSkJzUXNOUGdUbXh6QkdadUgxbi1lN2VKSV9DbnVyUk5n?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-09-08",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNC16R1Z0NXVsdTc4QmxNbUZaVjQ2S0hnMU9Dd0pFU3BtMDg0TGJJdGJRMFotb3NaVkVvbmtSX0VTaUZpQUdBTV9NOGxJYjM4T2dQUkR2YjlHRk1sT0lac0pSN1JtUDJYVWhkcmtlWC1sQkJBX3VfTG5nT2JCdDR3YXgyOTBaZ3F3TUxlanBYM2xWaUEwZk1nX3Q0WlF2LXJKQTlkSGh4enl6V2JmSElEeXpEWUxtejdlZW1xaWc2UEpIUWRONUFMcUlXMDY1eFc2dTd2dEJTRTRBZTJLR3Q3aXgxSUEzNkFDSFo5TjR4VzJybzZUNjBCTHJaaXF3Q1QtRVZ6Y3J1cmIzVkJDMGlfOE9n?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-09-17",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZnpJN0NSUDI3Q2FFV1dPTmxRMDltYS1IRU9rbEg3UEtWOWUwQzJSTFV3MW9obG5JVHg5ZWxxZzUzZ1U0RzRxUkNjcEo5VjVCb25QclAzTDZLeEtPZDF5d1ZEaGNyOFJ1X0VTUGZDYUM1a1NRNWNWbmVjMDNSSzFIaWRXVzRybUp2WUNzMC01UGR3S3JCaTBZSTBDbHRoekRIZHl2Y1RCOWhoTjNrazNkeFd5YVpySUNZTFVsaV9nRUJUdDlSZkRYbDZ1MDZYcDZwOU4zc2FqcWg3ZHMtLXFqSFZoZGhRZmNzY21YODF2cjV6YkFETUp3bk9rMWszeFpIZ1FkdUtiMWsxSnNSZlF6ZTZ3?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-09-18",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQT3JoMlpqS1VjVHY2MDhnMXdVRG5ITlBja0VUbzFzZ3Y4eGRLYkN1U0QtSnRKcG9fN3RrWVNhOEJFbzUyNGRPaWdHNUVMNnFxVERidzl5S1RuNmlHdlZKenF2MkRhWkhycHZPN0k3WEF2bjEwM2ZkR3FnUmJtcVFpbHFGQzJTR1JEdWR2Mk9SWU1lNUgyM1ExbUhRRUZsSHdLQnZqb1ZadzhibE5WcW5yaWliUnNRNmZhRnBDMEZkSmVxQVAtV3pycVhRSEdmSTBRdzdZZ3ZMNkhwaE13dUxPMmlNaFIxdVVmU25xSUF3bVJnZkVBNWx5QVhhbE1wOHNLX2ZnNUlzYW9SaWJhRzZ3ZzhR?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-10-02",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOOWE3T041anNnV2FuaXdQWlJjOGdjOWJnY0UxbERJeXdYZS1lTjYtSWJlazhMMlpwWWpRbkRFMi1IUkltdDIxUmxPUm82eklpN3ViWktTSkhQb085b04yNU9HTTFzanhaRUNQNFlIbTZuQTJ6eS1EZ2FvaVhzZUx1aDRfZDRhRGZWcmdvYTBqbFFNRThDMDVRZXRfTm9jNjVxSlZKTnBvM3pkUlgtU2VvelZ6QjRPVWc3WUg3OXRaYU5xY2kwM28zOE5UWm5tU2Z5MzJrSkdYX2RTUTJrWV9wTFEzbzJEMi01M1czR3ktX19IUnQ4OEJYWHktdG5ZWEUza1VfOWgyRWtvbElQQW9ZSQ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-10-06",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGJ5LWt0NUJQTjNBMWV3eHh2dF9VVVVSdmI5b3BIbHFqcm11c2tsb1BDZFRMWjN0eEFRbkZIWDNzNHQya3BJSGNtNGg4eUQzcmNDSm5veENNSlotUG1pa3hsSWMwYlFCRjdpOTFJYXpWOWVnRHpyUVpZQ1NERksxMVRBcDQxZGttQnZPMDhMaTJUZ2pEWXFremY5Q21SMTl3WGk3RlVjdWZVVHlPSllBRTlBbHlxdGpPTjFZU2JPdXhfQWVhN0RvQWMxWng2T002aEdSQXRMaHlSNEJ3ZVVEcGJ3UTQ4bWpXTl9LMGo4QlZObk0zT09KTTBVVXZFbkxHb05UamdoZXpYclVKX0N6Nw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-10-06",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOWRhSWVLWnVsbGRGU0tBMHNfc255X3oyc3A3U282ZzVqWGZqdVBzVmFLVE1qZ3FVbkh2LUl2ZXB4V3BISkkyTlh2T05JMHRyR1RIcXNjblVuUmJuM3AyT0U2dHZZYWZ3alZpS1ZHVFFJeUs0a0oyRXE4aUFsOXZfU1RSLUdaeVZveFhLdmJCdUtxSFJxaERyZGRsQlk5ZkxlemJBc0J6VW44ckVfS3hnSEdsM294Y01lNFNZWS0wSm41VnlpWDVjSHdmUTNIRmdPaFUtVWtPcnM0Y09TWTRJSnZWN0Q2RU5iVjA3QW1pamNNX0hCS0VvdjhucHFiLWVGOWZJaXBpbHNRRERxMERjdQ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-10-20",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRzdpQmRIREYyRzFlMUR1Z285cEJ0RkFNdTVKclhvS1Z0RDBjbnRxbnpnNW9TcnhHcjhIN2doTEhIUTdtTTFkbzJDNmpHdWtXNVJBcDVLSTlrdGJxSjN2OE5WT2d5ZDNlQThPekpIWFVIcGFCeWxka0pfcTNWRE1OSlR6OWhTNHlHQnNJYmdBaXNFdXFKZkhQWXhISUt5blFBOVJrUm5kX3h6NnNmRDlwRTEwQWxYcnlVcUNrNzlhZlJPNzNvcXZfb2FoTTFhZHZmeXNIcFZ2Q3YwWm9tNE13dUdMdjJKVFBYeG04STRXaURZc2NPYXB5QVZSVm9uN2R4VUx3RmQyN0xTVGlxeU9RQlVn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-10-23",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOc3FxbElyVS1iNENlSGtMU2hMYm1CWFdVbE1VSkRyUjJQYkxZS2s0aVFuSkNjbkpaYVBCWVNvQllFX3J3eDhaR2dEMHBtVWplRGRKc3ZYbDgzUUNkWk9zaDN4TF80QnlESmRvU2lyclhQTE9pbk14OVdtRFpBTFNzQTE3dTJXLTdQQkdXcV93eUlxcXpPWXlTWnk2VWdpQUdlcWZwSHIzUHp4d0ludHA5aktIQjdoeDR2d3NXVTBzc2RndjVSVmh4QXdDb0RqTW5RaEloRHlTOEtrN2VBVjRNamljbTFkMWNoVjJnMTlQRlhXSTR2N0J1T01aWVZBLWFEQWhEWTNJYmhsd2RNVDgwUGlMdw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUkJmUXJtbDFyWnMtRy1VYVdEeVQ4TkhVN1djNHlBQ0ZhajY5Q1dERjRxN3d3cDBSMlc5Y3BiTXVOU3lxTjVSVVBSc3NqT3RXMm1mYXV1SmZhcmRKOTJlQ1VwTTVrRFVpX1B1YWFmNk5SdkF1V19OX2VOSXFzNWlpYUNzaXdUbmdlTzY0aVdoMC0wdkc5dS1RNUdRWHRjNEpwV0VYLS1IX2NQSVNKc0NValhSOGlibHNUSllvbXBPTHpiQWVleUh3WGhEdm8xcll5Ni1wX2dQSS05TmFzNHduSXMzT1FmZE0zVEl1dFl3bVZHVTZ5ZVZDcTdsSTBfQUh6RU1ITHR1VHg1SWJNXzdFUzJn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZW1GTzI1cDN1eWhCODliLXZSdUZzXzZRekpYME53R3NPSkF5NUd1WDFkWDdCcmpId1hEVTlnOW5Nd3hCMmx6aHJ4NEpMZDdsZ0xIZS15TTRFM2JuWW9HNUNNWU1LS1o1NzVkc2VRWDh5Vk5DWFVvMGgzR3A0MTRZYnFXVzczTlJ5LVZrOXcySE1lNTRJVlQteGZKY3dLdU5EVGN5YXh1VGs5aFpHc2pFZlRISkE2a1ZRLWVaZHdwVEl3NTFHTm5IT1FEN2xid2Ruak5oTlFMV0c4TmpwN3VRZDRLQ3dHZTUtWGJNblFwaEJBUUJPYi1jc0F3TFFCQkl1US1TQXA0LXNVN1RGTzljbjdn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSVVlb1NoZ09VaTg1cnRIM25xMHpRSjBuM0oxZnFlaUNtSEttX2pRWGpWcy1XNGpzMERiZURGMGxvNExYMEhQMTNOcXQtTGh1NzdZOTNjdTBoNUl2NlpwQlM3SG5RSGRQNjVUZVdEQlcyU3l6M25vRzRyZFRPTktJYkUtNV92Q2RQVHpLU2xSaHIzaVRsQW5tMDQzNW11ZWhzd1lqRXF4cWNna2M4dEtybnJibEtSbEJ1SnVSeHJDVzhfS1g4dUJrWkZHeEJZS1BiNnB6em80VzBNN0RaQ25MMnNubUdHQUszZDZPMXg5bmN5dEFxZjVHdU5yNWx6cTlxUzhPNjNDcC1ENlliemxJQUF3?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMlF4X3c4bDc0aVJhWGFDMkFfZnpyYUJDcUkwTWw5S1V1TlRYX3hsdkQ5cHFjSFRXTTZqUHB6emFNRHltNkx5bUhEd1NMb1hoVHBvaU5kYUtvajBHTkVnbGJuOElNc1ZaOGExNzZYZGlJS19USUppbnlDX1pMQWp2aDV1U3o2MTVKNzR6dGNiNEFOSFlVZXFraTZCUUlBWGVlTktBemc3MkJ4N2NqMURLVDkzWUNFMHVFZHRCbHJZd1pfVlExYUtGYnVjZDAzMUxXN05PbXE2NTNtdDNseHJtM2tjSURCNGctSDAxYTVFV0h0Y3F2ak0yTzA0LXg3RGNzTFpUV29vc0pQQW04eWlUaUNn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "우리법원 주요판결 - 대한민국 법원",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSTFfa0M3TWFHVUJVVmM3V3hURk92dWxWSEVUZkdlTVktQS1CQ3lpQUxmQzBaYnpXeURwOU1STmw1RDhOLTRaSkh1R1BBOG40enRLYlNjSTZiTXRBZ2RiV1JKS2FpQkJfZFB3RFRnMDBQRHoyOUV3SWduYmJ3RFN0WWNzaFRBYmo5UkxfbkZ4dWpzNTBWdmdNeHZyaGdtbEI0ODhhVEdkODByaHNMRmRZWUI5TGo5QXRSQ25TNkszMmZWVnh3X2ZWZjBDYnMzLWszcnQyV081RVVWQlVWSmdCZnZRdXY1ZDZKc3p6SDRGajd4bXBNdGUxUUt4QldDdGZhVEhkMmdkbDF5QU02VEJJOU53?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-08-21T14:08:17+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-08-28T09:57:56+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
-        },
-        {
-          "updatedAt": "2026-08-31T22:29:47+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 3
-        },
-        {
-          "updatedAt": "2026-09-08T13:21:08+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 4
-        },
-        {
-          "updatedAt": "2026-09-08T18:01:11+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 5
-        },
-        {
-          "updatedAt": "2026-09-08T22:29:19+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 6
-        },
-        {
-          "updatedAt": "2026-09-17T21:00:07+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 7
-        },
-        {
-          "updatedAt": "2026-09-18T15:31:27+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 8
-        },
-        {
-          "updatedAt": "2026-10-02T20:16:42+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 9
-        },
-        {
-          "updatedAt": "2026-10-06T18:19:02+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 10
-        },
-        {
-          "updatedAt": "2026-10-07T01:13:28+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 11
-        },
-        {
-          "updatedAt": "2026-10-20T20:59:28+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 12
-        },
-        {
-          "updatedAt": "2026-10-23T20:57:58+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 13
-        },
-        {
-          "updatedAt": "2026-11-17T02:20:32+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 14
-        },
-        {
-          "updatedAt": "2026-11-17T17:59:39+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 15
-        },
-        {
-          "updatedAt": "2026-11-19T16:48:43+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 16
-        },
-        {
-          "updatedAt": "2026-11-20T02:15:24+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 17
-        },
-        {
-          "updatedAt": "2026-11-30T19:29:38+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 18
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "44d450578e14261071708d8626772c62ea0b6b3df4694d4946134d067180240d"
-    },
-    {
       "id": "20260813-DP-2F9E7C33-364",
       "title": "판례속보 - 대한민국 법원",
       "primaryCategory": "국내 정치",
@@ -916,46 +1714,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "8cc31603a099bb782044b17656ce89b08490bcbb8d2f835caf74912555f21fb6"
-    },
-    {
-      "id": "20261130-DP-2215B188-3563",
-      "title": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-30T15:47:00+09:00",
-      "publishedAt": "2026-11-30T15:47:00+09:00",
-      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
-      "updatedAt": "2026-11-30T19:29:38+09:00",
-      "summary": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과 - 대한민국 정책브리핑",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUhwNllMY2xFTHRjdWhvei0tRER0UUFJeGZfMFZOcE9YenhpTG1Zc2NHNzVaZ2tDc3V1ZkVVS0RKLUxXenNhU1kwM3d1Q0Q1UDRSV2tyNXlkQjd6NXNpNlp0VVFoVWhpMHY1bGlBdHRuTEx1ODFzLWhLVUZfRXJtRW4xcWJ3dTFGOXAxMHpoVjd0QU81?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "2215b188d121ab8cff3e1ca76efc78d79e7c98d3c6db610a954b32f910c91d21"
     },
     {
       "id": "20261130-DP-007A9DB9-3564",
@@ -1482,46 +2240,6 @@
       "contentHash": "4e983e0b5c4987a7c5b51343c39bf10aa9aac35afd493bf7e31717c35c8ce8bd"
     },
     {
-      "id": "20261130-FR-20EB4D44-3577",
-      "title": "\"어디에 신고하지?\" 디지털성범죄 피해 지원부터…AI대응까지 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-30T16:00:39+09:00",
-      "publishedAt": "2026-11-30T16:00:39+09:00",
-      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
-      "updatedAt": "2026-11-30T19:29:38+09:00",
-      "summary": "\"어디에 신고하지?\" 디지털성범죄 피해 지원부터…AI대응까지 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "\"어디에 신고하지?\" 디지털성범죄 피해 지원부터…AI대응까지 - 대한민국 정책브리핑",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVJMZHlvb3FieGdBRXlON3E2ZzVmOGN1b3dPRVktcENEUTVESmI3bjhQaHU0aXNXWUZJU3lWYUJ3SFdIUGpXLXdVZDlLa2tMTmtmaXdlNEttWjdLY0sxWURGRzNaQjUtU1F2TldkQk5ZZXhNRUJmY3hYQW0zdE5QVm5zV1JSVHM?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "20eb4d44bcf3a08ccc6922bc7778253f7cf5c54b4190a2872b07c28b6af8d4b0"
-    },
-    {
       "id": "20261130-FR-9D3222C4-3578",
       "title": "화재 경보에 대피한 뒤 달라진 겨울철 전열 제품 사용법 - 대한민국 정책브리핑",
       "primaryCategory": "외교·대외관계",
@@ -1680,86 +2398,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "7a1e54b102510929041d1024a01b605b9a881a6caa99b0ff8a5f8942768cc0e6"
-    },
-    {
-      "id": "20261130-FR-5B5D3EA1-3582",
-      "title": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-30T15:21:38+09:00",
-      "publishedAt": "2026-11-30T15:21:38+09:00",
-      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
-      "updatedAt": "2026-11-30T19:29:38+09:00",
-      "summary": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 - 대한민국 정책브리핑",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHVOZkp6WjFHdG9rSDVOaWpyUW05WmVGTjg5dlVxbTN2V0VZZW5Jc3NHVVp0NnpkMnJPbmFYY0JzaDM0YWQwVHVYekVKaVB4WTZfaDRYdFAxZ29DWXJPblFtZUxESHZwTFpZN0pXM1lBTlloNFFUNDFFdGpxbHZ2eGgxbGR6WU9wRlpvTENibnh0Zk1h?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "5b5d3ea1e1f60b5ac0e418240b5247831967e2724fa6a094e099b11b36fbfbba"
-    },
-    {
-      "id": "20261130-FR-1413E8EF-3583",
-      "title": "100% 실제상황! 아버지와 아들 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-30T18:05:32+09:00",
-      "publishedAt": "2026-11-30T18:05:32+09:00",
-      "firstCollectedAt": "2026-11-30T19:29:38+09:00",
-      "updatedAt": "2026-11-30T19:29:38+09:00",
-      "summary": "아버지와 아들 - 영상 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "100% 실제상황! 아버지와 아들 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlhYOWdIaF9hclY3SVlSekZPU0tKY0RJMFhJVmhPd29ZWUV1T0sxQ1hRVm8tbEhHV3Ryc3g5cU1YWHdCeVlYZk1EOGpzdmdhQkwtbTlsTGJFRWFJTFJGLTU0bXZPMEdWYUd1eVNWYXlwZ0lYZmVfNGhLamZQR3lULTJGdmhKazZBbmc?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "1413e8efda4be62853e8283675c351cf60274b529ed66ae97310cdb579eeb8e6"
     },
     {
       "id": "20261130-FR-634C93E3-3584",
@@ -2000,46 +2638,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "a14dd1e43ee7c85a492a2e19ec69417ba02e175ea90ca60b0edc2de1de1264dc"
-    },
-    {
-      "id": "20261130-FR-DB2350B2-3557",
-      "title": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-30T08:37:30+09:00",
-      "publishedAt": "2026-11-30T08:37:30+09:00",
-      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
-      "updatedAt": "2026-11-30T10:15:50+09:00",
-      "summary": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUFEZXFnOTh3M3l1YmxwdzBnMlpRT2Z5SzFxZENtdHdZWDVrcXhZN0w5ZGJZenFOSDVMV19IMnMzTWZTOFRQelIxbGlWdE5OVlhvNnRRbEhXLVhmekI3Z25CZkFxWElpeW5lV2V2WjY1eGxZS0JhaTVrb0xnUnk4RFotdHRFSkV2Wmc?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "db2350b28bd43c965e760a651fc6c93c47849b349fb9c6ae8b4279e0a1586858"
     },
     {
       "id": "20261130-FR-710F271F-3559",
