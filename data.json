@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-11-30T04:06:41+09:00",
-    "nextScheduledUpdate": "2026-11-30T04:36:41+09:00",
+    "lastSuccessfulUpdate": "2026-11-30T10:15:56+09:00",
+    "nextScheduledUpdate": "2026-11-30T10:45:56+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-11-30T04:06:39+09:00",
-      "finishedAt": "2026-11-30T04:06:41+09:00",
+      "startedAt": "2026-11-30T10:15:49+09:00",
+      "finishedAt": "2026-11-30T10:15:56+09:00",
       "activeSources": 4,
-      "fetchedCandidates": 184,
-      "acceptedCandidates": 22,
-      "duplicates": 21,
-      "rejected": 162,
-      "rejectedByDate": 154,
-      "rejectedByRelevance": 8,
-      "rejectedAsCommentary": 0,
-      "newIssues": 0,
+      "fetchedCandidates": 200,
+      "acceptedCandidates": 26,
+      "duplicates": 17,
+      "rejected": 174,
+      "rejectedByDate": 171,
+      "rejectedByRelevance": 2,
+      "rejectedAsCommentary": 1,
+      "newIssues": 8,
       "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -41,7 +41,7 @@
           "id": "reliable_domestic_news",
           "name": "국내 정치 주요 보도 검색 피드",
           "status": "success",
-          "count": 34,
+          "count": 50,
           "error": ""
         },
         {
@@ -64,6 +64,415 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261130-FR-A14DD1E4-3555",
+      "title": "아세안 및 APEC 정상회의 타임라인 총정리 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T08:40:41+09:00",
+      "publishedAt": "2026-11-30T08:40:41+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
+      "updatedAt": "2026-11-30T10:15:50+09:00",
+      "summary": "아세안 및 APEC 정상회의 타임라인 총정리 - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "아세안 및 APEC 정상회의 타임라인 총정리 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFJ5UzJqbXNHR19MbkZXcU1fRTdFRWEtNVI1VG1lOGpiRUQtamV3bzc4dTZvamdFaWhKLUw2RFphQU81bW83b05aNElnRTN0aVNnSENaMjRvMHlvc2ZsUUJxLVNpOE9nNjlvOHc3SkFrNkZYRHJhVUV4Y1I1YXhBNWd1alVUcFU0ZVE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a14dd1e43ee7c85a492a2e19ec69417ba02e175ea90ca60b0edc2de1de1264dc"
+    },
+    {
+      "id": "20261130-FR-63D8C485-3556",
+      "title": "관세청, 수출 초보기업 위한 '온라인 수출 아카데미' 개설 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "통상·경제외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T09:15:14+09:00",
+      "publishedAt": "2026-11-30T09:15:14+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
+      "updatedAt": "2026-11-30T10:15:50+09:00",
+      "summary": "관세청, 수출 초보기업 위한 '온라인 수출 아카데미' 개설 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "관세청, 수출 초보기업 위한 '온라인 수출 아카데미' 개설 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWExNUhmbm5JekZROHBjV00tLVVNaDdJTl9jVUE5UE5lV184TkNsNXJKMkZfZUx1bHZ2cWNvZDdPM1AxMUxPOThreFNrSFhBZTg0YmNLMVJSekRJVlQ1R0JPOXRid1hDdE90cEpYVWhvNk94ZzU4R0Zwc3dyUDh3YmtVbVRvM09fMFRRMXZUVDVGWnRo?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "63d8c4855909e620493a495b75a32571822d5a14e9e10ce727147b8cfab24a09"
+    },
+    {
+      "id": "20261130-FR-DB2350B2-3557",
+      "title": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T08:37:30+09:00",
+      "publishedAt": "2026-11-30T08:37:30+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
+      "updatedAt": "2026-11-30T10:15:50+09:00",
+      "summary": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "교부금은 쓰러지지 않아 MV - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUFEZXFnOTh3M3l1YmxwdzBnMlpRT2Z5SzFxZENtdHdZWDVrcXhZN0w5ZGJZenFOSDVMV19IMnMzTWZTOFRQelIxbGlWdE5OVlhvNnRRbEhXLVhmekI3Z25CZkFxWElpeW5lV2V2WjY1eGxZS0JhaTVrb0xnUnk4RFotdHRFSkV2Wmc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "db2350b28bd43c965e760a651fc6c93c47849b349fb9c6ae8b4279e0a1586858"
+    },
+    {
+      "id": "20261130-FR-69449D29-3558",
+      "title": "첫 삽 뜬 메가프로젝트…속도를 국가경쟁력으로 바꿔야 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T10:07:30+09:00",
+      "publishedAt": "2026-11-30T10:07:30+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
+      "updatedAt": "2026-11-30T10:15:50+09:00",
+      "summary": "첫 삽 뜬 메가프로젝트…속도를 국가경쟁력으로 바꿔야 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "첫 삽 뜬 메가프로젝트…속도를 국가경쟁력으로 바꿔야 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjAzQjBDVDUxdm05LUFIbnJSLW9oTHp1U2l5djkwb21oOW5ZZ09OalJNTThEU3BrcTlTMXMtS3FiN0pUa0hiY3VSMmFSR0xLQVBqOVJOVHdFQmtWUlJ6ZmxtRG5LRUhlYWswZnM5TThZbDF0bk1hd0thX3htTmVRb1dVbFhTcENHSFVpbFc3a1FkYWlH?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "69449d29cf1461b31c73a1f08cebe780cd6f8a993017dcd625a5b19e9fc5bb9d"
+    },
+    {
+      "id": "20261130-FR-710F271F-3559",
+      "title": "강릉시 연곡면 지하수저류댐 공사 현장 방문 - 포토 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T08:26:00+09:00",
+      "publishedAt": "2026-11-30T08:26:00+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
+      "updatedAt": "2026-11-30T10:15:50+09:00",
+      "summary": "강릉시 연곡면 지하수저류댐 공사 현장 방문 - 포토 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "강릉시 연곡면 지하수저류댐 공사 현장 방문 - 포토 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JVnp0ZHFmVE8zSmR4ZlRQQXhaWEtiU2xhcjNYVkRVeUxKRUwwZ2FuVjlqaDhGUUVTYnM5Q1NGUDdpbmc2RFVmTHF3RlIxLUZ5cUs2LURsRm8tT3ZmUW9XQ0l4aVZ1TmhldWRSdVJyWkpNOHZhYVBXdy1n?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "710f271fcba5d8e358a09916f5cd7efd3eb84cc45515a903671b97d6d2dcfbff"
+    },
+    {
+      "id": "20261130-FR-BB45267E-3560",
+      "title": "고속도로 정체를 뚫어라 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T08:48:34+09:00",
+      "publishedAt": "2026-11-30T08:48:34+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:50+09:00",
+      "updatedAt": "2026-11-30T10:15:50+09:00",
+      "summary": "고속도로 정체를 뚫어라 - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "고속도로 정체를 뚫어라 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT05RX0xfejBnTGI2amZvWkg1RVBacWNUSDZOMG14cG8wZUpIYlNNa2FfcVZnNnhwdFoxSkRZRm1ZbGJCMWpiZW9TMW5yUEJIR2lmbHljeVpYWEFBMFFTRm5jWXFBSWgybWVYUFV4eVU2UTZKUnNUNlVVT0syelNXNHVhTk5QeXJ5N3c?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "bb45267e04f0e20d64c915561afebd6d87a4936618ce3226a15341332566c365"
+    },
+    {
+      "id": "20260810-FR-3B6125EA-230",
+      "title": "과기정통부 정례브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-08-10T16:22:04+09:00",
+      "publishedAt": "2026-08-10T16:22:04+09:00",
+      "firstCollectedAt": "2026-08-10T19:04:33+09:00",
+      "updatedAt": "2026-11-30T10:15:49+09:00",
+      "summary": "과기정통부 정례브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "과기정통부 정례브리핑 - 대한민국 정책브리핑",
+          "date": "2026-08-10",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VWDNEYkxabk5rTkZXc0JkVVhhRnQteFlEWmpXeU9Yd1hTNUxsQlJBVGdJYndsSktXU3RSN1RkMzJFMEkwdlZsbDNYNGVIS3hQTktJSkZoSmYzMUhuQjBnWWNsNmJqeUxvU3g4Zno4Z01iNXZZSkZZ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "과기정통부 정례브리핑 - 대한민국 정책브리핑",
+          "date": "2026-10-26",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUSHVnbFVVTTQtUDNTTkNrRklPUGt4OTFoZWR4WXdkakllNl9MdTBXbVlfZFFUMnRkTzZkVFJzTDhLMTFxMjBZbW51NWxxOVFOcHJwZjdJVHBUeTJXcElKWDFtUDN6RkpmeTBMTk53M1M2SmtxOWtV?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "통일부 정례브리핑 - 대한민국 정책브리핑",
+          "date": "2026-10-26",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTcVNHVE4zVzB1dzd2RUZQUjlRd2txdklWaDBBQW9JcW1XNlQ1bjRkdkpMXzU2NVVxM0llcTJrS3pQbkFMSzlrT2JhWE96cXRfMHFnbEkzR05ZVHdCdnJ6LTVTVXdZaEJuT2VGSUNON21WS05GSDBF?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "통일부 정례브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91R014by01amN2ZG9HWVg3R3VfQ1ZVZ0Nwb25wWTVDLXh5NldGLWlqWjUtZFFVRkt2UUNod1pWbmZ5ZHRfcnFQSjFxMFFwNGVyN2kyZ3NOVk9mbGM5S245UjRKMTQzZE1LbkIySnI3a0FNM1dmdWFV?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "통일부 정례브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PVWFnckpfaEZ2RVlKeFl2Qm96eE1EVC03V1FYMDBGajdfUnZXN0c2eU4tLTdNcjg2ZWxZQU9PZ2NpZnVsaVdxWWM3cHgyb3BLX1FvUDFPMV9SS2V2dXgxX1dzZjhfRWlVOEUxMWo2UFU1bXFCUFJZ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-10-27T01:54:49+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-10-28T16:19:55+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        },
+        {
+          "updatedAt": "2026-11-24T06:58:28+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 3
+        },
+        {
+          "updatedAt": "2026-11-30T10:15:49+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 4
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "3b6125eae7058423befcb72f40cbb19e493d438b0dea494662161be076655c4b"
+    },
+    {
+      "id": "20261130-DP-7C612B99-3553",
+      "title": "소방청, 아파트 세대점검 제도 개선 나선다… 과태료 유예는 2027년 11월까지 연장 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-30T07:00:00+09:00",
+      "publishedAt": "2026-11-30T07:00:00+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:49+09:00",
+      "updatedAt": "2026-11-30T10:15:49+09:00",
+      "summary": "소방청, 아파트 세대점검 제도 개선 나선다… 과태료 유예는 2027년 11월까지 연장 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "소방청, 아파트 세대점검 제도 개선 나선다… 과태료 유예는 2027년 11월까지 연장 - 대한민국 정책브리핑",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXJpdFJhVGxVX2w1YTFRNW44eG05b1NhbklrQkVKTklCd192NDR4cFB3V2o5NVhZbjlURk5XMFBEUGJScUxZZmV1cTRvMXJld3lhRFQ2UG1WQ1VfSmFaTWF0UWh0ZDYyR0ZOQXBhOHp0ZU5NZ1FuSHpLcnNVSE5DSDNvRC1zeVNrMVRJ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "7c612b99a581f2853aede5b238151276ead6a24f3ae4af59a249e5c733a9bbbd"
+    },
+    {
+      "id": "20261127-DP-71E3D466-3554",
+      "title": "이재명 대통령, 사회대개혁위원회 출범 1주년 간담회 관련 안귀령 부대변인 서면브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-27T19:49:10+09:00",
+      "publishedAt": "2026-11-27T19:49:10+09:00",
+      "firstCollectedAt": "2026-11-30T10:15:49+09:00",
+      "updatedAt": "2026-11-30T10:15:49+09:00",
+      "summary": "이재명 대통령, 사회대개혁위원회 출범 1주년 간담회 관련 안귀령 부대변인 서면브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "이재명 대통령, 사회대개혁위원회 출범 1주년 간담회 관련 안귀령 부대변인 서면브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4Vk5RRzVJZnh4Z2FUcGtmMTVpRGx4cmIySkVwbmhRdW9NODhnTFRXOVVxdVFMWlFkcUM1NkQ2Yms5RE9nMzZDYklaQ1BWbU5lOXRib21ScUxFNlhyRW5zYXRqY2lDY3kyTEVqN2pMVTk?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "71e3d466cf9d1838b529e1846411e667a0d6fe4d602467c8bb1c21004e6fef00"
+    },
     {
       "id": "20261129-FR-D4E39B22-3547",
       "title": "대지급금 장기 미변제 사업주 2,574명 추가 신용제재 실시(총 4,631명) - 대한민국 정책브리핑",
@@ -8885,83 +9294,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "158ec9ee0bb5127e1fe95517121d4d911c30548487dfccb45b37e61dbf1435bf"
-    },
-    {
-      "id": "20260810-FR-3B6125EA-230",
-      "title": "과기정통부 정례브리핑 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-08-10T16:22:04+09:00",
-      "publishedAt": "2026-08-10T16:22:04+09:00",
-      "firstCollectedAt": "2026-08-10T19:04:33+09:00",
-      "updatedAt": "2026-11-24T06:58:28+09:00",
-      "summary": "과기정통부 정례브리핑 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "과기정통부 정례브리핑 - 대한민국 정책브리핑",
-          "date": "2026-08-10",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VWDNEYkxabk5rTkZXc0JkVVhhRnQteFlEWmpXeU9Yd1hTNUxsQlJBVGdJYndsSktXU3RSN1RkMzJFMEkwdlZsbDNYNGVIS3hQTktJSkZoSmYzMUhuQjBnWWNsNmJqeUxvU3g4Zno4Z01iNXZZSkZZ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "과기정통부 정례브리핑 - 대한민국 정책브리핑",
-          "date": "2026-10-26",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUSHVnbFVVTTQtUDNTTkNrRklPUGt4OTFoZWR4WXdkakllNl9MdTBXbVlfZFFUMnRkTzZkVFJzTDhLMTFxMjBZbW51NWxxOVFOcHJwZjdJVHBUeTJXcElKWDFtUDN6RkpmeTBMTk53M1M2SmtxOWtV?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "통일부 정례브리핑 - 대한민국 정책브리핑",
-          "date": "2026-10-26",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTcVNHVE4zVzB1dzd2RUZQUjlRd2txdklWaDBBQW9JcW1XNlQ1bjRkdkpMXzU2NVVxM0llcTJrS3pQbkFMSzlrT2JhWE96cXRfMHFnbEkzR05ZVHdCdnJ6LTVTVXdZaEJuT2VGSUNON21WS05GSDBF?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "통일부 정례브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91R014by01amN2ZG9HWVg3R3VfQ1ZVZ0Nwb25wWTVDLXh5NldGLWlqWjUtZFFVRkt2UUNod1pWbmZ5ZHRfcnFQSjFxMFFwNGVyN2kyZ3NOVk9mbGM5S245UjRKMTQzZE1LbkIySnI3a0FNM1dmdWFV?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-10-27T01:54:49+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-10-28T16:19:55+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
-        },
-        {
-          "updatedAt": "2026-11-24T06:58:28+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 3
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "3b6125eae7058423befcb72f40cbb19e493d438b0dea494662161be076655c4b"
     },
     {
       "id": "20261123-DP-A6A216BB-3388",
