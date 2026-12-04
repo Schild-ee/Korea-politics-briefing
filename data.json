@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-04T17:31:34+09:00",
-    "nextScheduledUpdate": "2026-12-04T18:01:34+09:00",
+    "lastSuccessfulUpdate": "2026-12-05T02:19:58+09:00",
+    "nextScheduledUpdate": "2026-12-05T02:49:58+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-04T17:31:21+09:00",
-      "finishedAt": "2026-12-04T17:31:34+09:00",
+      "startedAt": "2026-12-05T02:19:50+09:00",
+      "finishedAt": "2026-12-05T02:19:58+09:00",
       "activeSources": 4,
-      "fetchedCandidates": 177,
+      "fetchedCandidates": 178,
       "acceptedCandidates": 70,
-      "duplicates": 59,
+      "duplicates": 72,
       "rejected": 85,
-      "rejectedByDate": 74,
-      "rejectedByRelevance": 11,
+      "rejectedByDate": 75,
+      "rejectedByRelevance": 10,
       "rejectedAsCommentary": 0,
-      "newIssues": 30,
-      "updatedIssues": 3,
+      "newIssues": 13,
+      "updatedIssues": 8,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -48,7 +48,7 @@
           "id": "reliable_foreign_news",
           "name": "외교·안보 주요 보도 검색 피드",
           "status": "success",
-          "count": 27,
+          "count": 28,
           "error": ""
         },
         {
@@ -64,6 +64,917 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261204-FR-245D7787-3741",
+      "title": "한-캐나다 시청각 공동제작 협정 발효 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T15:08:43+09:00",
+      "publishedAt": "2026-12-04T15:08:43+09:00",
+      "firstCollectedAt": "2026-12-04T17:31:23+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "한-캐나다 시청각 공동제작 협정 발효 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-캐나다 시청각 공동제작 협정 발효 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWm5GUUJ5UmI3VkI3aThSWFZudFdBY3hIOHBPdHRfbW1QVU5wXy1BUzRZendxTjJMejU5QmZ3bV9lR2tnUlgxeVoyZV9EUGVpTFJORG5BUmFGc0FaWFplLXktSlpLT1ZZWHJrYnFFakRYQnhCTFBqeWdtYjdaVWpMVnNkTDVKdzNyQUtGcWRQdnpuUQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[관계부처 합동] 한-캐나다 시청각 공동제작 협정 발효 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQVB2R1NGaHZyMWdqWURQZ3VZMmZFNHhsNXhJNjA4UlhzN3ZKSkhEMlhEMl9PczZJcFA2MWg1X29OOUdQNVVZTWJuZUFrRk1YcEMzRnpZckoxbG5CSVVnRDVMWkRSZlhkeTR5WnJSMmpQVEhHU2JMNW9aUDVENmFSUHZRakFCcUlrb0x2dWRtOGdkQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T02:19:52+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "245d7787d4ed5693b6c305c427c77a15880cf63b071699b15ab2ca917e3ccdac"
+    },
+    {
+      "id": "20261204-FR-FE9D4872-3760",
+      "title": "외교부-유엔군축연구소(UNIDIR), 우주안보 분야 도상훈련 공동 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [
+        "유엔"
+      ],
+      "institutions": [
+        "외교부",
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T17:22:41+09:00",
+      "publishedAt": "2026-12-04T17:22:41+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "외교부-유엔군축연구소(UNIDIR), 우주안보 분야 도상훈련 공동 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "외교부-유엔군축연구소(UNIDIR), 우주안보 분야 도상훈련 공동 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGhxTlhjTlkzTENXc0cyMzZNb0UtdU5kZVBBYUs0MnpGVURpVksyamhJZGZyaFBnY2hrbkx0M0lMUHVPOGlpWWE1ZkJjR1lBWXMyTDlDeURkS0NCWW00bktLNkhjSEFBd29lSkk1aEdfaUZ6LXM4VjBRTlpwTjJhUnBUU0pRX0taYk9JOE5nTU9sUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "fe9d48720815efed7d4b54c0eb1e2797478cc86f1029744e81700a98f33b7894"
+    },
+    {
+      "id": "20261203-FR-140F14DC-3761",
+      "title": "농어촌상생협력기금에 정부 출연 근거 마련 ｢자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법｣ 개정안 본회의 통과 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "국내 정치",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-03T08:00:00+09:00",
+      "publishedAt": "2026-12-03T08:00:00+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "농어촌상생협력기금에 정부 출연 근거 마련 ｢자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법｣ 개정안 본회의 통과 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "농어촌상생협력기금에 정부 출연 근거 마련 ｢자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법｣ 개정안 본회의 통과 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1USUM1VmNPeE56NXdwQXFqUGxYZUJsWTFsTVYtYTVyZmw2S0NNZU9oUlZyR0tfTmRteUszaDdfUGZCX3pkc3VOYXpJcGlhV3VZTkd5dWFDZS1WSjBMbi0yLU9nSEcyYTBEaXJCMlFEX3h4d2ZU?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "140f14dcf06058f8f31b24bd0e34227bfb88d68538183ee972fcd3a10d33a94a"
+    },
+    {
+      "id": "20261203-FR-76177EBE-3762",
+      "title": "美 수입상담회 통해 한미간 호혜적 교역관계 추진 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [
+        "미국"
+      ],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-03T11:02:10+09:00",
+      "publishedAt": "2026-12-03T11:02:10+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "美 수입상담회 통해 한미간 호혜적 교역관계 추진 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "美 수입상담회 통해 한미간 호혜적 교역관계 추진 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWF94b01FSmdObjlXSi1zaWRoa1VWQW05M3JqT2tLcDhjTThXYTAxSlo1Z09FTjhtUld4WWFXNWY2U2R5Q21vTC1MTjZueVJaU3VfQWtEQU9jT1pJQmM0b1JZOC1qQVB0VW94QzFuS2pmdl9j?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "76177ebe29db4525cbfc69b6b0aaa7dd34b08db79a85a95eae20b43595c57f3a"
+    },
+    {
+      "id": "20261204-FR-E084BABF-3763",
+      "title": "관세청, 환적 석유제품 블렌딩 규제 혁신으로 탱크터미널 업계로부터 감사패 받아 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "통상·경제외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T09:30:47+09:00",
+      "publishedAt": "2026-12-04T09:30:47+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "관세청, 환적 석유제품 블렌딩 규제 혁신으로 탱크터미널 업계로부터 감사패 받아 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "관세청, 환적 석유제품 블렌딩 규제 혁신으로 탱크터미널 업계로부터 감사패 받아 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0J4aG55TDdCR2NycUw4SkRGTXM4X2RneXFFN3ZDU1ctMnNiMGF4aEFPLUI2Njg5WmpTblF5elFqQ1lvZEZWZ1REcXJEWTJ3MzJYOFFVRzNEbnFBSnVXZ3B5czlLMTBhZWRKdEZyZjZSYWtWVExENHFfUHV5SnVPc2QyaUZyNFpEc2ViTTBXbGlTQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e084babfe82fa35056b2c21c8a850a11a4fc7a5804d1342432d84821978b0189"
+    },
+    {
+      "id": "20261204-FR-104D4B94-3764",
+      "title": "「2026 APEC 역량강화 워크숍」 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T10:11:39+09:00",
+      "publishedAt": "2026-12-04T10:11:39+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "「2026 APEC 역량강화 워크숍」 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "「2026 APEC 역량강화 워크숍」 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVmt0NUFyT3M1MmNqU2NzQ3VkRHFJRldQa0hpc0cxV2N0QnpkcVp5V3NzVXEzRVdTSkdWM0Z0dmpqTTg2SGlVYTZtQlN3S2ViOGJTQkdmbFFSRFg3Vjk5RTQ1NS1GLWIwNk5JSU93enAyenBOMUUyNkJBY2tJYkJJdW40WGVaY0dzcGJkZ0VId3RmOV9KRFZBV21VbGFkdi1VV21YczFXQk5uUE83Q05tb2RwRU9lTmcwUkVORHhnUVA5Q2Raalc5OVlPWTlURzJMaDk1MzFVRU1Dd1hSbnhVOVRfR01qNmNmZjA2SUZfSQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "104d4b945313e3c9cb1158c21b63940b5e44f80b2d05b0f1a318e5cb1aea09a3"
+    },
+    {
+      "id": "20261204-FR-24756EDA-3765",
+      "title": "국가 창업 시대로 전환 가속…소상공인 지원·혁신기업 육성 강화 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T16:52:00+09:00",
+      "publishedAt": "2026-12-04T16:52:00+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "국가 창업 시대로 전환 가속…소상공인 지원·혁신기업 육성 강화 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국가 창업 시대로 전환 가속…소상공인 지원·혁신기업 육성 강화 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmZLMWRDNW05N0dOZ2JhcE5jT3Vfb0NyXzFzQnA1Z2c3QXo1SUlrb1pjUDVYV284WVN3Y3lLVHRINDV3X3h0VThGMnYtamItaTg5Tk5Pd3NMUi1QOEc4RUhWYnRmMU5rWXVoUE1ycnZPb0pKRmxrbnpFU2p1QjNIeUdMQ2tWT0ZCcmxKS0tkWUhhYnlzZGVIWlpkam1ZeWdMQUE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "24756eda3c374c0951dac6e16538a2144f26f10f0440bb7184c7d3add4a32068"
+    },
+    {
+      "id": "20261204-FR-2834F4A7-3766",
+      "title": "FSD 자율주행, 직접 타보니 어떨까? - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T09:47:29+09:00",
+      "publishedAt": "2026-12-04T09:47:29+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "FSD 자율주행, 직접 타보니 어떨까? - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "FSD 자율주행, 직접 타보니 어떨까? - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yLWhnUDJQR0FxMlJZdEZGVHVveFhtNWVuVzI3RVYzRDh6Q20yNTNNcWVES0RDMUk1TWtScjJFOWxvMi1adlo1d0xxelEyTHRtNG1aM2tLQ25VWWZhb0kxb05hcW1YVi11WGVnZg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "2834f4a76ef3e7f6c3e07a2ccc469da608dff4fae317a53b2c42344fd4eebe2d"
+    },
+    {
+      "id": "20261203-DP-08E7D843-3767",
+      "title": "국민주권정부 출범 이후, 대한민국의 재외공관은 어떻게 달라졌을까? - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-03T16:49:42+09:00",
+      "publishedAt": "2026-12-03T16:49:42+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "국민주권정부 출범 이후, 대한민국의 재외공관은 어떻게 달라졌을까? - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국민주권정부 출범 이후, 대한민국의 재외공관은 어떻게 달라졌을까? - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHdKRTJwSUdla1RGUTdQWDhoTXRpREswbVlucjdZR25QcTBxTzVZS3M4Y0w4UVFrTU5EaEF2RDRTZElkd0d6QU9wTlhnemNQMWV1eUJHRzFDVFJqOENyenlVcTdzQ0J4NlFOd2lSRWQtLVY2Vm5GWE1OTkJwc29RX2tLT21OZ1pTWXc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "08e7d843436856fbcf60daa63541654e2f37e019833b199b9cb7b4cd6b517968"
+    },
+    {
+      "id": "20261204-FR-571BFB84-3768",
+      "title": "천재만재 이선희 과장님 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T11:48:45+09:00",
+      "publishedAt": "2026-12-04T11:48:45+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:52+09:00",
+      "updatedAt": "2026-12-05T02:19:52+09:00",
+      "summary": "천재만재 이선희 과장님 - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "천재만재 이선희 과장님 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPakJMMVY3czRMd1p4X3FubW4zdnNJN3FLNEctM2JERTNJd1B6NjJjbDRXWTNQck9heU9QU1kzdExoUGFwdFdoMUhPc3VEOGVVTEItUGpnbEVUMmROZjZVckR3NFBWS01IVmlMMDRmMXhIRE5FT0NUT3l5ZHJhMzB3OUpkMENYQTJ1Q0E?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "571bfb842611b129677c82e17ac74f943cad58c4f9c8e1abb8e92d5622e9ebf6"
+    },
+    {
+      "id": "20261204-DP-BF6178A8-3727",
+      "title": "[2027년 정부 R&D 예산] 39.4조 원 확정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T14:15:00+09:00",
+      "publishedAt": "2026-12-04T14:15:00+09:00",
+      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "[2027년 정부 R&D 예산] 39.4조 원 확정 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 정부 R&D 예산] 39.4조 원 확정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUVwX2czdWZ1a1NxX1FyUV9BVXRTU2VYZTNPcGE5UzdpTmJhSmdTVWppOE1HcUd0c3FlSjBYRlRjdFVmRzRVSkMwVU15cXhHczFRLUIzcC1WZENmV2lrVWEtaFYybTZJMnoxazZyam5laW9HZUg0TVd2RnltQlFFRko0aEtBb0NaRnBB?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 과학기술정보통신부 예산] 29.7조 원 확정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iSXFHM3BvX1ZoX0tzbWhDZmlJN1RCMFFwdU5pU3VONmtPV2NmTUNIZmlvZWIyWG03YThROFRSbGZ3eU5ja3FJUEIxZE1zUWVaODdIMkViU3B5clJkbzM5SmJheU56RjJsLTc1Qlpn?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T02:19:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "bf6178a8c969a779591341febdb531421c933e762871bea249803e354e723815"
+    },
+    {
+      "id": "20261204-DP-857A5B1D-3728",
+      "title": "[2027년 식약처 예산] 8850억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T10:44:36+09:00",
+      "publishedAt": "2026-12-04T10:44:36+09:00",
+      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "[2027년 식약처 예산] 8850억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 식약처 예산] 8850억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFVvQlI4ekI1dk9hTTdVUF9rUTJOLXlLSDZtdl9RMFFaNG5LRnZ5OUdJcG8zLV8xYTNvbnRvYWhpVDJlU01RZURaSzFUMVNxTjZxMUVldndHOWJha0NpWUxZLW5EWjVPZ0hYZURxblBaMGh3V05OYlBMMXV6UXRUYnI2ZUlwTUpBazM0?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 식약처 예산] 8850억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmItQ2xkNlBhdHAxSnp2UXJaQkNna0ZnMjh0Z2JOYjFhM1pCTi1MV0w1enl5ZEgtQWNoSnQ4bTVUOC1OeWpGRlkzVm1YYWJuXzE3V1FsTXl4ZG42R1pvX1BGcFMzVUxiT0FFSDY1aEUxdGRNYlZaU1pSUmRrT3dBNUxZU2dCM0QxVGhF?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T02:19:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "857a5b1d7f015963cbfd0107f276414299b8d9ad7250738abc2e225b429f9e5b"
+    },
+    {
+      "id": "20261204-DP-D3CF824E-3738",
+      "title": "[개인정보보호위원회 2027년도 예산] 1099억 원 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T10:46:00+09:00",
+      "publishedAt": "2026-12-04T10:46:00+09:00",
+      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "[개인정보보호위원회 2027년도 예산] 1099억 원 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[개인정보보호위원회 2027년도 예산] 1099억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjBqWXhWSnZiRjg0WklLX2p2YWFoUEtqS0phcko1cnhXNTc5aV9BaExFc0t5bS05am53UmZEbUZSZFVvemNHckY2WGwtU0pYd2ZSZ2R5c01PRmJZa0RKNG5TN0l1ZDhkQ0o5OXotY01zQ1RqU0pNaFRCOHl1ZUhYdml2Tk41dlB0QVVHZDVEZF93anJocVlRZ0RTWktLMnFyQ3c?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[원자력안전위원회 2027년 예산] 3079억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObUx2MWNBZ1Rmb1pVZWcwR1JXSFZmWVBNdHBiZUFDNnFwLUVvaXk1R1NENVF4czdMWjg2SERoamE0ZGg3Nk93dFhJRTV1emwtM3dFTTVYZnR3NDFrRWJTSzlBRVc0UW5zZDZOX1FpYTZRSHJhb0V5aW9YOV9xUUFWZDFhNnQydWFaMlJScG1IeGViak91aTZXX0tQMDZCaFZOZ1E?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 소방청 예산] 5949억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTg5YjBUSFcwSkg0VnM2UFZJSTdHbUVjQmllMTRRaEJCbHk3N1BlUUNSMEVQenhJZ29JSkR3anZrMjZMZFZRVGp1Z0Yyd25WcXRPVDl5NU5YZE5aNWUxR1lqN3liT2F0WDcyb0RFQTh4VWNnU2liNDhRVTZPZEJqWkJTbmRZMS1wTndVREtvb3VXUDQtZ1dJUHNZaklDVjVkY1E?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T02:19:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-12-05T02:19:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d3cf824edcf4f015b82585f42985c387ad4714aab0f00a72d1190974faf985f4"
+    },
+    {
+      "id": "20261203-DP-3D9FBD4C-3681",
+      "title": "[문화체육관광부 2027년 예산] 9조 6307억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-03T15:45:00+09:00",
+      "publishedAt": "2026-12-03T15:45:00+09:00",
+      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "[문화체육관광부 2027년 예산] 9조 6307억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[문화체육관광부 2027년 예산] 9조 6307억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVI1eDRZMERCMVJLU2V1RzhQSzZWZ3R1TGhsSDBYbkRVMm1BQ3JZTEp4eVBUU2dtVnhLSXFNMTJBTlNGSmt3VngyTkxlQkk4WUZKTlB2NTEtUHUxM0tnaHFnQzMxZWdkUjJBaWdieUd3NDRrRDNGQ0ZuSDgyWmoydVU0LWZpM0MzZDY4?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 금융위원회 예산] 9조 6141억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3k2UlJ1My1GWjJVODBWTGVoWXVaRGVheHh4TFo1MU9fXzFpY3Q0dDYtci1WNnJ5QS11bGtJTVd4UGRQU0FxaFItTmNWR3NKOWs4cXBWVENlak44dHkzckota0ZCY0hfOGRmMjZ6MnJKQXNsRUF0U0x3QnF0YmFTS2xVa0ZnTm5zUk5JdXV3?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T02:19:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "3d9fbd4ce5d071964cd5ca8d6ca4536a910c2a406d816b317be699733cfbcc59"
+    },
+    {
+      "id": "20261203-DP-B10C3050-3682",
+      "title": "(참고) 2027년도 고용노동부 예산 국회 의결 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "국회",
+      "countries": [],
+      "institutions": [
+        "대한민국 국회",
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-03T09:18:49+09:00",
+      "publishedAt": "2026-12-03T09:18:49+09:00",
+      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "(참고) 2027년도 고용노동부 예산 국회 의결 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "(참고) 2027년도 고용노동부 예산 국회 의결 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1E5RWJYUmN2Rm5GOGZJdDRRN2ZVRXR3STNPZGtMLTN5eENPbGdCZzdoUXU4VGlCbDRyYk9NdlpYZ2Mxa2lVTGMtbmRDQmZEZ1N1Rl93amNuNm1vaTBHZ3puR1pKTFlKTS02bzZfYzVzbG5ldm1JdTJZSmcxcDNjU3JxWDVNTXpvWlRVU0Q3MFN2QQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "(참고) 2027년도 고용노동부 예산 국회 의결 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50a1JEQ1NLVkhial84OW4yOUxXVFlyeUhQdzU5QkJpcTNjZ1h4T296bWgxaG5wR0ZRNy1ObXYzOE1XNThvN21nbm9Oajk5UHE4ck5GUzA1aW9xRlVMZU5ZV19qdjAxV0dleEtFcDRfN2dzM2JE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T02:19:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b10c3050824a94b0b956a9660232d384965c61899828b67a9bf8d7d102b4bc12"
+    },
+    {
+      "id": "20261203-DP-42D6D175-3690",
+      "title": "원자력안전위원회 '27년 예산 3,079억 원 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-03T09:09:36+09:00",
+      "publishedAt": "2026-12-03T09:09:36+09:00",
+      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "원자력안전위원회 '27년 예산 3,079억 원 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "원자력안전위원회 '27년 예산 3,079억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOG1QdThTM1ZmTWxHQURvQndQR2Q2cXYxdzZaSms2U3hJYm5BM3JtYnYtUk5qejRBYWtQWWN5bDB0WkthZXpfRHp6UlNCWm9SMFZzMmM3UW1wZTFLc1ZScDExTGkzWHdOc3h3Z2NFTTcxa0pyVmVveERaM0cxM01FdFUxUmdQdmc1VnZPaWxvTkhNUQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "원자력안전위원회 '27년 예산 3,079억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92clIwd3ZBLWs2d00wM1dkTVh1VUZibXZWUU1tTGh4UHpjZmd1NWlaZmMzejNmRGljM0xNaXFKYW5jdXdEaUJjamtQM1BiRU5kbVgyRUFjVjJaUnZHUXROQnh0bTdJMU93QmpQOHRHRFJ5dkV3?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T02:19:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "42d6d17598504c5112182c957f886a9ad14f6e5394f2fbf8c494610c8742ecf6"
+    },
+    {
+      "id": "20261204-DP-E32ED1C9-3756",
+      "title": "[2027년 통일부 예산] 1조 2528억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "통일부",
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T10:49:38+09:00",
+      "publishedAt": "2026-12-04T10:49:38+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:51+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "[2027년 통일부 예산] 1조 2528억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 통일부 예산] 1조 2528억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORUxVRUtURUcyWHF1elJHTTEtMDZfZDJKemtYb09UdUtUTnhDOTM0a1dhMUQ0MnhERXp3THI3b0VsbVVDN3BIdDg2dEs1N19jU1pvNFp0b0t6ZFdXZy1pUF9mdzBZZF9SVjFaYUlGNTN2S0JnOWZYTDZhemVtUFppelFOa0Izdlp6R2Jn?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e32ed1c990e869c83ecdb17293560a57f7d49fa8883ac4e640b4e13b95b52bc4"
+    },
+    {
+      "id": "20261204-DP-C2800D00-3757",
+      "title": "[2027년 국가보훈부 예산] 7조 2941억 원 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T10:40:00+09:00",
+      "publishedAt": "2026-12-04T10:40:00+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:51+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "[2027년 국가보훈부 예산] 7조 2941억 원 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 국가보훈부 예산] 7조 2941억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObjNuY1JjUG8tTlc5bzd0OEtHOWgyaGlkY1pvOUt5bkltR2ktYmNmSnhudXBaaVlaN3d0bUtXNWlpOHBhN0tJa1hsYk43dzdFbEhPbEpOYk1iWUhWcmNabkVIVzVqVGpMRTNsaU9ZT1pkQ1ZVOWhLOW1DWEd6U29xX1VYbjU5M0gxMWpmdndHWTRHQTB3WWVkQXVYenNYN0FSZ2c?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c2800d0022f98706e950071455816511e86061ace0f431c558f61857305c04a3"
+    },
+    {
+      "id": "20261204-DP-529FCD0A-3758",
+      "title": "경찰청, 「제9회 전국동시지방선거」 수사 종결 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "경찰청",
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T14:00:22+09:00",
+      "publishedAt": "2026-12-04T14:00:22+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:51+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "경찰청, 「제9회 전국동시지방선거」 수사 종결 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "경찰청, 「제9회 전국동시지방선거」 수사 종결 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVlRhbEZFLTZfYWM3UmYwQ2NPR1FKbVhnV1hieGxZTWs2UjFTMjR0Q3FjRlc1OXhiN1NOLXFqdWh2NjIyUE9reUstZHZFWVl0cVctd09lU3M1WVlMT3J6UThrNUNJNXM5dlBwTTJMRGZPMFhDTlZJQVFvMTdJSnZUQ3ppN0xJNXZ4RnBIYmxQNlU1MFdqYkR2R1FGNFJYU2h2UmNncW5Vcl81YmdiMVBrS3JCczhsMEFha09tN2s3ckViVk5yQVJqa09xbjJmNXA0YXJPbmQzUU8yNExmVV9qNHdMbVFfeEducS1XZXc5RHFPRkJfMTN5NDVyeU50aHQzSGw4ZXNvVExLZHpWMGR0dQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "529fcd0a94ed7da36b122223b1889ebb11b43be923f480a5ba6efb067c5b93d1"
+    },
+    {
+      "id": "20261204-DP-C2695DCC-3759",
+      "title": "[2027년 기상청 예산] 6172억 원 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T10:41:00+09:00",
+      "publishedAt": "2026-12-04T10:41:00+09:00",
+      "firstCollectedAt": "2026-12-05T02:19:51+09:00",
+      "updatedAt": "2026-12-05T02:19:51+09:00",
+      "summary": "[2027년 기상청 예산] 6172억 원 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 기상청 예산] 6172억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblFDRFlFckt6dG5QLWRDNzZOekdVcC1DS1hReVNFRmtBUFZrQzhPRnEyclVuRGxDS0FaQ0pvdlZVNzh4c25TVlFWV2phYUVHTHlXd1g1bnpRT2FzYkt1Yk5jT1V5Y3dwMTd6SmFzeW1WREtNLV8wRXd6VXFPQ2FaVnpmbWJzVUpIaFBQZWE2cUI0aWhMOTFGWXcxcnItaHF6WlE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c2695dcc647571f82723d764ff917e7bb163a874466e120d2b6cdd946bd39cc4"
+    },
     {
       "id": "20260813-FR-192500B5-312",
       "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
@@ -273,46 +1184,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "192500b5b439afd9e838b7e9a63ce1ab769d6be86f69d665f5fab8f81058711f"
-    },
-    {
-      "id": "20261204-FR-245D7787-3741",
-      "title": "한-캐나다 시청각 공동제작 협정 발효 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-04T15:08:43+09:00",
-      "publishedAt": "2026-12-04T15:08:43+09:00",
-      "firstCollectedAt": "2026-12-04T17:31:23+09:00",
-      "updatedAt": "2026-12-04T17:31:23+09:00",
-      "summary": "한-캐나다 시청각 공동제작 협정 발효 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-캐나다 시청각 공동제작 협정 발효 - 대한민국 정책브리핑",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWm5GUUJ5UmI3VkI3aThSWFZudFdBY3hIOHBPdHRfbW1QVU5wXy1BUzRZendxTjJMejU5QmZ3bV9lR2tnUlgxeVoyZV9EUGVpTFJORG5BUmFGc0FaWFplLXktSlpLT1ZZWHJrYnFFakRYQnhCTFBqeWdtYjdaVWpMVnNkTDVKdzNyQUtGcWRQdnpuUQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "245d7787d4ed5693b6c305c427c77a15880cf63b071699b15ab2ca917e3ccdac"
     },
     {
       "id": "20261203-FR-3D3D539A-3742",
@@ -1250,86 +2121,6 @@
       "contentHash": "e5c266dfaa113a958745947364decd6ca3197270b4684feead381c4467da73f5"
     },
     {
-      "id": "20261204-DP-BF6178A8-3727",
-      "title": "[2027년 정부 R&D 예산] 39.4조 원 확정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-04T14:15:00+09:00",
-      "publishedAt": "2026-12-04T14:15:00+09:00",
-      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
-      "updatedAt": "2026-12-04T17:31:22+09:00",
-      "summary": "[2027년 정부 R&D 예산] 39.4조 원 확정 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "[2027년 정부 R&D 예산] 39.4조 원 확정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUVwX2czdWZ1a1NxX1FyUV9BVXRTU2VYZTNPcGE5UzdpTmJhSmdTVWppOE1HcUd0c3FlSjBYRlRjdFVmRzRVSkMwVU15cXhHczFRLUIzcC1WZENmV2lrVWEtaFYybTZJMnoxazZyam5laW9HZUg0TVd2RnltQlFFRko0aEtBb0NaRnBB?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "bf6178a8c969a779591341febdb531421c933e762871bea249803e354e723815"
-    },
-    {
-      "id": "20261204-DP-857A5B1D-3728",
-      "title": "[2027년 식약처 예산] 8850억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-04T10:44:36+09:00",
-      "publishedAt": "2026-12-04T10:44:36+09:00",
-      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
-      "updatedAt": "2026-12-04T17:31:22+09:00",
-      "summary": "[2027년 식약처 예산] 8850억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "[2027년 식약처 예산] 8850억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFVvQlI4ekI1dk9hTTdVUF9rUTJOLXlLSDZtdl9RMFFaNG5LRnZ5OUdJcG8zLV8xYTNvbnRvYWhpVDJlU01RZURaSzFUMVNxTjZxMUVldndHOWJha0NpWUxZLW5EWjVPZ0hYZURxblBaMGh3V05OYlBMMXV6UXRUYnI2ZUlwTUpBazM0?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "857a5b1d7f015963cbfd0107f276414299b8d9ad7250738abc2e225b429f9e5b"
-    },
-    {
       "id": "20261204-DP-05FEFB20-3729",
       "title": "[2027년 기상청 예산] 6172억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
       "primaryCategory": "국내 정치",
@@ -1690,46 +2481,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "daf8c6857dcab262385226454eb53eafcc4ba480bbf435db367460e060599c7e"
-    },
-    {
-      "id": "20261204-DP-D3CF824E-3738",
-      "title": "[개인정보보호위원회 2027년도 예산] 1099억 원 확정 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-04T10:46:00+09:00",
-      "publishedAt": "2026-12-04T10:46:00+09:00",
-      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
-      "updatedAt": "2026-12-04T17:31:22+09:00",
-      "summary": "[개인정보보호위원회 2027년도 예산] 1099억 원 확정 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "[개인정보보호위원회 2027년도 예산] 1099억 원 확정 - 대한민국 정책브리핑",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjBqWXhWSnZiRjg0WklLX2p2YWFoUEtqS0phcko1cnhXNTc5aV9BaExFc0t5bS05am53UmZEbUZSZFVvemNHckY2WGwtU0pYd2ZSZ2R5c01PRmJZa0RKNG5TN0l1ZDhkQ0o5OXotY01zQ1RqU0pNaFRCOHl1ZUhYdml2Tk41dlB0QVVHZDVEZF93anJocVlRZ0RTWktLMnFyQ3c?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "d3cf824edcf4f015b82585f42985c387ad4714aab0f00a72d1190974faf985f4"
     },
     {
       "id": "20261204-DP-307A72B6-3739",
@@ -2279,87 +3030,6 @@
       "contentHash": "fa4e4b012168aaa18de6ee3ec9c6dd24502c9ab2314f20e33e5348974a3ff586"
     },
     {
-      "id": "20261203-DP-3D9FBD4C-3681",
-      "title": "[문화체육관광부 2027년 예산] 9조 6307억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-03T15:45:00+09:00",
-      "publishedAt": "2026-12-03T15:45:00+09:00",
-      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
-      "updatedAt": "2026-12-03T22:45:54+09:00",
-      "summary": "[문화체육관광부 2027년 예산] 9조 6307억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "[문화체육관광부 2027년 예산] 9조 6307억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVI1eDRZMERCMVJLU2V1RzhQSzZWZ3R1TGhsSDBYbkRVMm1BQ3JZTEp4eVBUU2dtVnhLSXFNMTJBTlNGSmt3VngyTkxlQkk4WUZKTlB2NTEtUHUxM0tnaHFnQzMxZWdkUjJBaWdieUd3NDRrRDNGQ0ZuSDgyWmoydVU0LWZpM0MzZDY4?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "3d9fbd4ce5d071964cd5ca8d6ca4536a910c2a406d816b317be699733cfbcc59"
-    },
-    {
-      "id": "20261203-DP-B10C3050-3682",
-      "title": "(참고) 2027년도 고용노동부 예산 국회 의결 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "국회",
-      "countries": [],
-      "institutions": [
-        "대한민국 국회",
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-03T09:18:49+09:00",
-      "publishedAt": "2026-12-03T09:18:49+09:00",
-      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
-      "updatedAt": "2026-12-03T22:45:54+09:00",
-      "summary": "(참고) 2027년도 고용노동부 예산 국회 의결 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "(참고) 2027년도 고용노동부 예산 국회 의결 - 대한민국 정책브리핑",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1E5RWJYUmN2Rm5GOGZJdDRRN2ZVRXR3STNPZGtMLTN5eENPbGdCZzdoUXU4VGlCbDRyYk9NdlpYZ2Mxa2lVTGMtbmRDQmZEZ1N1Rl93amNuNm1vaTBHZ3puR1pKTFlKTS02bzZfYzVzbG5ldm1JdTJZSmcxcDNjU3JxWDVNTXpvWlRVU0Q3MFN2QQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "b10c3050824a94b0b956a9660232d384965c61899828b67a9bf8d7d102b4bc12"
-    },
-    {
       "id": "20261203-DP-6364337F-3683",
       "title": "글로벌 전자해도 기관 프리마 첫 해외사무소, 부산 설립 확정! - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
       "primaryCategory": "국내 정치",
@@ -2598,46 +3268,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "7e9ecf72d459797e06ffc7cab326d063153b74703d44d64b1a033d2d0730ac2a"
-    },
-    {
-      "id": "20261203-DP-42D6D175-3690",
-      "title": "원자력안전위원회 '27년 예산 3,079억 원 확정 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-03T09:09:36+09:00",
-      "publishedAt": "2026-12-03T09:09:36+09:00",
-      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
-      "updatedAt": "2026-12-03T22:45:54+09:00",
-      "summary": "원자력안전위원회 '27년 예산 3,079억 원 확정 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "원자력안전위원회 '27년 예산 3,079억 원 확정 - 대한민국 정책브리핑",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOG1QdThTM1ZmTWxHQURvQndQR2Q2cXYxdzZaSms2U3hJYm5BM3JtYnYtUk5qejRBYWtQWWN5bDB0WkthZXpfRHp6UlNCWm9SMFZzMmM3UW1wZTFLc1ZScDExTGkzWHdOc3h3Z2NFTTcxa0pyVmVveERaM0cxM01FdFUxUmdQdmc1VnZPaWxvTkhNUQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "42d6d17598504c5112182c957f886a9ad14f6e5394f2fbf8c494610c8742ecf6"
     },
     {
       "id": "20261203-DP-B2FB1B84-3691",
