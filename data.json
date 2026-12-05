@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-05T02:19:58+09:00",
-    "nextScheduledUpdate": "2026-12-05T02:49:58+09:00",
+    "lastSuccessfulUpdate": "2026-12-05T09:06:14+09:00",
+    "nextScheduledUpdate": "2026-12-05T09:36:14+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-05T02:19:50+09:00",
-      "finishedAt": "2026-12-05T02:19:58+09:00",
+      "startedAt": "2026-12-05T09:06:09+09:00",
+      "finishedAt": "2026-12-05T09:06:14+09:00",
       "activeSources": 4,
-      "fetchedCandidates": 178,
-      "acceptedCandidates": 70,
-      "duplicates": 72,
-      "rejected": 85,
-      "rejectedByDate": 75,
-      "rejectedByRelevance": 10,
+      "fetchedCandidates": 200,
+      "acceptedCandidates": 68,
+      "duplicates": 84,
+      "rejected": 108,
+      "rejectedByDate": 99,
+      "rejectedByRelevance": 9,
       "rejectedAsCommentary": 0,
-      "newIssues": 13,
-      "updatedIssues": 8,
+      "newIssues": 4,
+      "updatedIssues": 4,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -48,7 +48,7 @@
           "id": "reliable_foreign_news",
           "name": "외교·안보 주요 보도 검색 피드",
           "status": "success",
-          "count": 28,
+          "count": 50,
           "error": ""
         },
         {
@@ -64,6 +64,378 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261204-FR-9CA9C442-3743",
+      "title": "2026년도 재외공관장회의 지역별 분임토론 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T11:22:57+09:00",
+      "publishedAt": "2026-12-04T11:22:57+09:00",
+      "firstCollectedAt": "2026-12-04T17:31:23+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "2026년도 재외공관장회의 지역별 분임토론 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2026년도 재외공관장회의 지역별 분임토론 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdEJtazZsVU5HcE5Qem90Tnp2bVloLVNsbFIzNmVHRFdXbWQ2ZWthQ09rNXdJcmthOWdsQ2J5YVk1TFNpVjdlckV1eFF5dVVPb1J5aXQ2akJ1M0NqQk9sdGJlZURBN0lPRmh1ZU14NXhjQ2d4SXg3a2VtT1BmTk9IZVhQbVpaNjlvNk84d3U5RHIxYXph?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2026년도 재외공관장회의 지역별 분임토론 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcFJ4ZnJUcnU3NXFfM3ZUc3QxeGxQNzZmRU0wVi1CM1ZjcEU3MnowSU16Yml3ZGx4NXZyMHhSMG1rNHFuODQtcDBRMmUyYkxoQ0JSN2ZKbGhCV0VrWWNGcFBKd0tEdC1LejgwaFZEeGhqNlFEUW9qTVAxVWJ2NXd3RTR5b1pxc3ZzNWFzQlpEMktYZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T09:06:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "9ca9c442de539f1ea54417c1416eedfeed415e3bd5a916f0380aa6301b8ae366"
+    },
+    {
+      "id": "20261204-DP-E5C266DF-3726",
+      "title": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T15:07:00+09:00",
+      "publishedAt": "2026-12-04T15:07:00+09:00",
+      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSm9aMmhNcDBXRmZjQWlXazJBUnhOdHh2dWJJN1p4T3k0QW1uUFZDQTRYZmg5SVhEZU1rQTBKQlNjSjNpSS1rSjNETUN1VEJPOVNxaTZSaXRHOS1CeTlOaWV1NDJ2TW5NM2dpYkVQOFM3TE9IcmNpQWdDQzE1OHRCRlJZWXlLVUxJcEE3WUdJelo5QQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmo3TnNpb0w1dU4wUmhPcDNWa0tiYm1JYUJCaVphLVVpR21WcU1GalFBT3hTak96dUViYWlvalY2akRkREYyQTRGckRuc2RGdHR1LUotMjV0MWpsWXlDMnpDWkQzbzR2TWQ1THFESzVXbzNwYXIzZkR1OFYxampfY2NVbW5EUnJtN2J2WnpSOWI0Zw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T09:06:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e5c266dfaa113a958745947364decd6ca3197270b4684feead381c4467da73f5"
+    },
+    {
+      "id": "20261203-FR-B7EE12F6-3721",
+      "title": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-03T17:48:49+09:00",
+      "publishedAt": "2026-12-03T17:48:49+09:00",
+      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lQXJ3VnNJRDZ3cnpnWTdLenpqRjdiRzhDQm84SVEzWjE5Z1JnZ2xjUjR4QzQ3czNpM1QtOV9FWEhUcEJMOGVGenlZVmo3Ykw3RlUtc3dzeVZKOUxmTnVySldOVWNUNTFYYm5FOA?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHh6S3BZQnlIdzBaeE43ZlVMWXE4b1ViVkhZOFBURF9pcks2WGZaQ04zQ2syZVgyTzJyeVJhTnh3Uk9lbW1LUzhjV1dVMklCUWJycVR4N3VrSU9DWmVlTW9GNXBsR3FMSEJ5MkJrNktpb1ZGVjNidmxJdW1hZDJjU245eWExbG5oWUR6Q2xVa2QwbFp1a1J0MmhZUjRIMS1LOWc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T09:06:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b7ee12f60a53fb8664b1576e75d9ad03ae3161fc4a525b64ce7df2fce22af071"
+    },
+    {
+      "id": "20261202-FR-5610108E-3651",
+      "title": "밀·콩 농부의 숨겨진 직업, 우리 식탁을 지키는 '식량안보요원' - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-02T15:05:46+09:00",
+      "publishedAt": "2026-12-02T15:05:46+09:00",
+      "firstCollectedAt": "2026-12-02T20:13:37+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "밀·콩 농부의 숨겨진 직업, 우리 식탁을 지키는 '식량안보요원' - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "밀·콩 농부의 숨겨진 직업, 우리 식탁을 지키는 '식량안보요원' - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR18xdTZITmtLejhaOFl2NFA0V1U1T0lQVG54aWM4T0h0dGxqXzFBVHpNVHhsY3pXRl8taTh1QngyNGdRMG1KX3JjVkZWQ0QtME1qS1paQmNIRFM1QmprRERXWUdlaGZaQnJqM0NWamw0MEl5cHpUN3lwalJpZmZycWFZdWs2YjFpTXc?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "밀·콩 농부의 숨겨진 직업, 우리 식탁을 지키는 '식량안보요원' - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BU3BXREQ1ZTZybGlYSHoxcDNMRDJKT1dkUHB0Qk9aMFM5MjNSSUFnN0FVUGwtejVfYU1KLS1vOUdvend1V2gybjhlXy1OelJyWlppTmVScjI3ZXFzN29fWXNzNFJvZmxmR1NtQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-05T09:06:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5610108efee1541fb85e3b03580137fbd0004d6f6486418ea45d3072a5c04b14"
+    },
+    {
+      "id": "20261204-DP-A83EC780-3769",
+      "title": "[2027년 국가유산청 예산] 1조 7131억 원 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T14:23:00+09:00",
+      "publishedAt": "2026-12-04T14:23:00+09:00",
+      "firstCollectedAt": "2026-12-05T09:06:10+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "[2027년 국가유산청 예산] 1조 7131억 원 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 국가유산청 예산] 1조 7131억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZWRUYXA1dVh2R1YzeVBxVXhRWmh2TFo2UFhkemVBa09TVFZ2bUE5UVZZM0J5TUIyYVVxV3ZsbWNzdzBVZ2ZxdFlQUEExS1BId09LT0NlWTMzSHZ1bkVBMnBfaWxtcy1IQTVqS3pERGJ2RDZ0V0F5dzNSS3NkYmdITFNPbllvalJFT053RGI4a0p4Y1FUTExsMlM3Q25IRHpkc2c?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a83ec78073c1ad32e92af13737566081eaa6a55065a216e483739d04b1a80db5"
+    },
+    {
+      "id": "20261205-FR-0BF35E1E-3770",
+      "title": "제8차 ｢재외공관 경제안보담당관 회의｣ 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-05T07:55:51+09:00",
+      "publishedAt": "2026-12-05T07:55:51+09:00",
+      "firstCollectedAt": "2026-12-05T09:06:10+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "제8차 ｢재외공관 경제안보담당관 회의｣ 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제8차 ｢재외공관 경제안보담당관 회의｣ 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUdIQXBiWGlKXzlfU3NjOUQ3TjJGbFJRRkZSQldXek5TV25pR0JTalBzYXQ5Qzg3bmZqcE91V3VLUnRkWngtTWZFYmZxWEkwTVl6aDZZelhHMHpINmJ3UmhGczNEUldyZnRJSXVhM1g2cXluRVI2ZWJUbVN2ZzVyakFteWw5UHR5Z0tJb192MWdTZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0bf35e1e5d4e67b7c2607358059001a8fdfe9735fc9f28c5c9fe6257076083a9"
+    },
+    {
+      "id": "20261204-FR-B2464FDD-3771",
+      "title": "글로벌 보건 위기, 협력으로 잇고 혁신으로 풀다 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T21:23:36+09:00",
+      "publishedAt": "2026-12-04T21:23:36+09:00",
+      "firstCollectedAt": "2026-12-05T09:06:10+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "글로벌 보건 위기, 협력으로 잇고 혁신으로 풀다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "글로벌 보건 위기, 협력으로 잇고 혁신으로 풀다 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTVEdC1KMWlvU3Y5c2ZDbEIxRmN6OXg4UHF5RW5kUThpZTYxY0ZRT3BjVHp2N3lrMGltbzA4N2o4cURJdkZGUGh1cGplOERJSUZ5bjBqRWFacy16ZW94YkU5a3A0NFg5Y1Vjc3EtUGYzY2J2NmRsazFqb1FvNmlHN3JHNVlqM2swMXNEVmY0UGRsdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b2464fdd0f897eae67efaa5803c4636998e4448c2ab765a1bc89e8fccea721af"
+    },
+    {
+      "id": "20261204-FR-538A6900-3772",
+      "title": "깊이 있는 심사를 돕는 심사 비서, '심비'를 소개합니다! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T13:13:57+09:00",
+      "publishedAt": "2026-12-04T13:13:57+09:00",
+      "firstCollectedAt": "2026-12-05T09:06:10+09:00",
+      "updatedAt": "2026-12-05T09:06:10+09:00",
+      "summary": "깊이 있는 심사를 돕는 심사 비서, '심비'를 소개합니다! - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "깊이 있는 심사를 돕는 심사 비서, '심비'를 소개합니다! - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVUJTY3RBU3hPVVJjMTlZRkJDV0hGamZBazF5Z3FhV2diSkVjaW5tcVIyOTlGTlU0am9tZWhVR1pyYWJyaVJhTDBBaG1mMmwxUXpINml3NkJmTUFucTRFMlMyempuanlySVJQbA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "538a6900c769176aac102f8b2c5085ed8dc093b71c009899e9465d3baa594181"
+    },
     {
       "id": "20261204-FR-245D7787-3741",
       "title": "한-캐나다 시청각 공동제작 협정 발효 - 대한민국 정책브리핑",
@@ -1227,46 +1599,6 @@
       "contentHash": "3d3d539aa65ac08d2af7d20206440a70eac00c0081967c6732850c1ba3ef4d0b"
     },
     {
-      "id": "20261204-FR-9CA9C442-3743",
-      "title": "2026년도 재외공관장회의 지역별 분임토론 개최 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-04T11:22:57+09:00",
-      "publishedAt": "2026-12-04T11:22:57+09:00",
-      "firstCollectedAt": "2026-12-04T17:31:23+09:00",
-      "updatedAt": "2026-12-04T17:31:23+09:00",
-      "summary": "2026년도 재외공관장회의 지역별 분임토론 개최 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "2026년도 재외공관장회의 지역별 분임토론 개최 - 대한민국 정책브리핑",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdEJtazZsVU5HcE5Qem90Tnp2bVloLVNsbFIzNmVHRFdXbWQ2ZWthQ09rNXdJcmthOWdsQ2J5YVk1TFNpVjdlckV1eFF5dVVPb1J5aXQ2akJ1M0NqQk9sdGJlZURBN0lPRmh1ZU14NXhjQ2d4SXg3a2VtT1BmTk9IZVhQbVpaNjlvNk84d3U5RHIxYXph?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "9ca9c442de539f1ea54417c1416eedfeed415e3bd5a916f0380aa6301b8ae366"
-    },
-    {
       "id": "20261203-DP-C20319AD-3744",
       "title": "이 대통령 \"철통같은 사이버 보안 장성 구축\"…범정부 대응체계 주문 - 대한민국 정책브리핑",
       "primaryCategory": "국내 정치",
@@ -2079,46 +2411,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "44d450578e14261071708d8626772c62ea0b6b3df4694d4946134d067180240d"
-    },
-    {
-      "id": "20261204-DP-E5C266DF-3726",
-      "title": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-04T15:07:00+09:00",
-      "publishedAt": "2026-12-04T15:07:00+09:00",
-      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
-      "updatedAt": "2026-12-04T17:31:22+09:00",
-      "summary": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 - 대한민국 정책브리핑",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSm9aMmhNcDBXRmZjQWlXazJBUnhOdHh2dWJJN1p4T3k0QW1uUFZDQTRYZmg5SVhEZU1rQTBKQlNjSjNpSS1rSjNETUN1VEJPOVNxaTZSaXRHOS1CeTlOaWV1NDJ2TW5NM2dpYkVQOFM3TE9IcmNpQWdDQzE1OHRCRlJZWXlLVUxJcEE3WUdJelo5QQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "e5c266dfaa113a958745947364decd6ca3197270b4684feead381c4467da73f5"
     },
     {
       "id": "20261204-DP-05FEFB20-3729",
@@ -4474,46 +4766,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "3324bae29271fa75d95d3d16cf228bece1d1d84bdb0d2ffabbaf598ed94df289"
-    },
-    {
-      "id": "20261203-FR-B7EE12F6-3721",
-      "title": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-03T17:48:49+09:00",
-      "publishedAt": "2026-12-03T17:48:49+09:00",
-      "firstCollectedAt": "2026-12-03T22:45:54+09:00",
-      "updatedAt": "2026-12-03T22:45:54+09:00",
-      "summary": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대 - 대한민국 정책브리핑",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lQXJ3VnNJRDZ3cnpnWTdLenpqRjdiRzhDQm84SVEzWjE5Z1JnZ2xjUjR4QzQ3czNpM1QtOV9FWEhUcEJMOGVGenlZVmo3Ykw3RlUtc3dzeVZKOUxmTnVySldOVWNUNTFYYm5FOA?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "b7ee12f60a53fb8664b1576e75d9ad03ae3161fc4a525b64ce7df2fce22af071"
     },
     {
       "id": "20261203-FR-F0F870E6-3722",
@@ -6926,46 +7178,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "f7aefbcd75f4e0f30f136d91c21a6c68e20ba1ec4641733a20c96437b636d3a6"
-    },
-    {
-      "id": "20261202-FR-5610108E-3651",
-      "title": "밀·콩 농부의 숨겨진 직업, 우리 식탁을 지키는 '식량안보요원' - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "국방·안보",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-02T15:05:46+09:00",
-      "publishedAt": "2026-12-02T15:05:46+09:00",
-      "firstCollectedAt": "2026-12-02T20:13:37+09:00",
-      "updatedAt": "2026-12-02T20:13:37+09:00",
-      "summary": "밀·콩 농부의 숨겨진 직업, 우리 식탁을 지키는 '식량안보요원' - 영상 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "밀·콩 농부의 숨겨진 직업, 우리 식탁을 지키는 '식량안보요원' - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR18xdTZITmtLejhaOFl2NFA0V1U1T0lQVG54aWM4T0h0dGxqXzFBVHpNVHhsY3pXRl8taTh1QngyNGdRMG1KX3JjVkZWQ0QtME1qS1paQmNIRFM1QmprRERXWUdlaGZaQnJqM0NWamw0MEl5cHpUN3lwalJpZmZycWFZdWs2YjFpTXc?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "5610108efee1541fb85e3b03580137fbd0004d6f6486418ea45d3072a5c04b14"
     },
     {
       "id": "20261202-FR-3662424D-3652",
