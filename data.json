@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-14T22:48:38+09:00",
-    "nextScheduledUpdate": "2026-12-14T23:18:38+09:00",
+    "lastSuccessfulUpdate": "2026-12-15T20:19:11+09:00",
+    "nextScheduledUpdate": "2026-12-15T20:49:11+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-14T22:48:25+09:00",
-      "finishedAt": "2026-12-14T22:48:38+09:00",
+      "startedAt": "2026-12-15T20:18:36+09:00",
+      "finishedAt": "2026-12-15T20:19:11+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 29,
-      "duplicates": 4,
-      "rejected": 171,
-      "rejectedByDate": 168,
-      "rejectedByRelevance": 3,
+      "acceptedCandidates": 63,
+      "duplicates": 16,
+      "rejected": 130,
+      "rejectedByDate": 123,
+      "rejectedByRelevance": 7,
       "rejectedAsCommentary": 0,
-      "newIssues": 23,
-      "updatedIssues": 2,
+      "newIssues": 49,
+      "updatedIssues": 5,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -65,8 +65,88 @@
   },
   "issues": [
     {
-      "id": "20261117-FR-DD8A3E7F-3189",
-      "title": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "id": "20261215-FR-D470BC17-4040",
+      "title": "외교안보 4개 국책연구기관 한자리에... 국가안보전략의 좌표와 과제 공동 제시 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T15:14:58+09:00",
+      "publishedAt": "2026-12-15T15:14:58+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "외교안보 4개 국책연구기관 한자리에... 국가안보전략의 좌표와 과제 공동 제시 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "외교안보 4개 국책연구기관 한자리에... 국가안보전략의 좌표와 과제 공동 제시 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYU9SYkc1VWtFRVRoRGNXNXVPRTlzbHMzWlhieEVsSU1PU1VCZF9jWWJ4STJTTDBWZnd2YUVzYUlsUDAxNDJtcERWZjFmYWdQWE9nUUdtS0NLTUlMdnRLYjNfUHNDUXlRTlpfcWVXbkNobUtsQ09Bc0x2QkRyMU9zdzBVTjc3NEwyVW83MXlmZVd0UQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d470bc17b43fe21243fc5bbb921c63e118ececa84564ac9ce496e91fc6f6853c"
+    },
+    {
+      "id": "20261215-FR-32633DA5-4041",
+      "title": "'열린 연구, 안전한 협력: 연구 안보를 연구의 일상으로', 과기정통부, 「2026년 연구 안보 포럼」 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T13:30:00+09:00",
+      "publishedAt": "2026-12-15T13:30:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "'열린 연구, 안전한 협력: 연구 안보를 연구의 일상으로', 과기정통부, 「2026년 연구 안보 포럼」 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'열린 연구, 안전한 협력: 연구 안보를 연구의 일상으로', 과기정통부, 「2026년 연구 안보 포럼」 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzBlYUMzOER3RzBwNENMZE96eEswcXFnYWhqVE9KZERqVWRKNlBxWE1vd09OcUMxQzV5MVNSVS03WFROODQ3NnJsUVpvUXdzV016VTc2VUFUaXZKclhSMktDVFV6T29YZUN2aFNWSUM3MDFUZE02TWNsOEF6VmJ5Smt4dGpfMGI3RjVXTTkyWUMwUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "32633da5225caab7ab3ff8b4028c671280ebc2a22b87a7a772263394f49189d6"
+    },
+    {
+      "id": "20261215-FR-465B87AB-4042",
+      "title": "한겨울에 땀샘 폭발한 재외동포청 직원과 동포들 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
       "primaryCategory": "외교·대외관계",
       "relatedCategory": "",
       "subcategory": "기타 대외관계",
@@ -78,11 +158,11 @@
       "importance": "참고",
       "status": "공식 발표 확인",
       "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-17T08:12:29+09:00",
-      "publishedAt": "2026-11-17T08:12:29+09:00",
-      "firstCollectedAt": "2026-11-17T09:59:41+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "occurredAt": "2026-12-15T08:26:59+09:00",
+      "publishedAt": "2026-12-15T08:26:59+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "한겨울에 땀샘 폭발한 재외동포청 직원과 동포들 - 영상 | 멀티미디어 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
       "positions": [],
@@ -91,62 +171,9 @@
       "sources": [
         {
           "name": "대한민국 정책브리핑",
-          "title": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DNUJackJUT1hJbmhoQzVnV0h4UXpKREdsZzhWbmVrZFhMaVllOUNHYTUycXo2QTRiSVpFYVVTRjc3Tzk2dThpREJOSnc5THhJUzhiNzBwQVc4YXI2SFloWnY4LXRZbVNsR1RpbEtoMzlaekRzSGV3amJn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LempuSmNJM3MtMUVsd2dNYjJlWmhOMzBPeXVxV21nMmN2OG91Z2ZscU13ZnZraXdOVDJRX3VyWEg0R1gyd21fZDFGeGVKR1lGazhVWGNGN2NtSzRpZW5pQWU4eFYxcTdy?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-12-14T22:48:26+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "dd8a3e7f7b482083f0c0d6307850c760e20d198c325309675e1e802ffa5d31a6"
-    },
-    {
-      "id": "20261214-FR-08E9ECFE-4014",
-      "title": "마이스터건설㈜, 하도급대금 미지급행위 제재 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "국제제재",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-14T12:00:00+09:00",
-      "publishedAt": "2026-12-14T12:00:00+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "마이스터건설㈜, 하도급대금 미지급행위 제재 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "마이스터건설㈜, 하도급대금 미지급행위 제재 - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdktLWWJYalFjbE1Mb1FKZENUeDBtdHB5YWNOQTdPUm43dzlJNkJkbDZacW9Qclgtdk9iRmtCWHk5UXFDU1BhRUE5VGlmM2JtRjdzNTBOUm9qdHZ2YUdKTG4zZDJKaVNNcjFGTjc5d1FOQ0Y4bl9JWEE4ZkMwaWlZS0YxalcwMERwM2Jhbnh6NHp1UQ?oc=5",
+          "title": "한겨울에 땀샘 폭발한 재외동포청 직원과 동포들 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzJUQ3NJbHkyZnczQVNwYk5fMVBDdmJNU1hObW5qZ3lTdTJCdzE1OENJMng4UEJTUk5mVm1mQUJJQXJ4MmhPQ3luOFlUcXFPbzdGT3JDay1tTWY1QnRPRDEtZjdoblFjbnFsVFUtQjVtQzBwYm50bGtSMDFWc01KczBzMElFUVpSU2c?oc=5",
           "official": true
         }
       ],
@@ -155,11 +182,93 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "08e9ecfea26ed8e2b2ff88176b038dbfcd7520ba41ebf1a9ceb2e6140e60ec79"
+      "contentHash": "465b87ab91cda18ef5cc9e67c9c32e30c969987a3644a3058c4ce8d4b03f5b7f"
     },
     {
-      "id": "20261214-FR-F710757D-4015",
-      "title": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
+      "id": "20261215-DP-DE5FD595-4043",
+      "title": "이재명 대통령, 마이애미 G20 정상회의 세션 1 참석 결과 관련 성기홍 홍보수석 서면 브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T05:49:12+09:00",
+      "publishedAt": "2026-12-15T05:49:12+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "이재명 대통령, 마이애미 G20 정상회의 세션 1 참석 결과 관련 성기홍 홍보수석 서면 브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "이재명 대통령, 마이애미 G20 정상회의 세션 1 참석 결과 관련 성기홍 홍보수석 서면 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJcUtfbnZGbEFpcWRBWVdoLXh3MUUxcUZhQWItQlpOdC1jdW1ic2ROcjcxQ0ZxTHVMZVBrVWFVdlI5QW53Ym8tOHBveDB1aVUtOVhDTEY3YnExbDB6aS0xQXRmRDEwckZ1XzNucGlmbi0?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "de5fd595a27f2831e4f80660b716298d00990b8c7edcc31243e2732d3367ae09"
+    },
+    {
+      "id": "20261215-FR-C9EB7C44-4044",
+      "title": "G20 정상회의 미국 의전장 영접 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [
+        "미국"
+      ],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T17:37:40+09:00",
+      "publishedAt": "2026-12-15T17:37:40+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "G20 정상회의 미국 의전장 영접 - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "G20 정상회의 미국 의전장 영접 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Nc0tqXzlGY2lLYkxzYW9SamlvYjk5Q1ZwOXRPcHI5LVc3U2FoTjllTUhrVlFtRkFramlleHRua21BWnBkV1hRTHZPZmhlU21BZWVHWHVJVW5MbHl2ckdvcmQwVDQ2YzFi?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c9eb7c4464534fe392fa129b8d9d05f659de011ae55f8c89b52e02c5145f18c8"
+    },
+    {
+      "id": "20261215-FR-BBC8E419-4045",
+      "title": "G20 정상회의 1세션 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
       "primaryCategory": "외교·대외관계",
       "relatedCategory": "",
       "subcategory": "다자외교",
@@ -171,11 +280,11 @@
       "importance": "참고",
       "status": "공식 발표 확인",
       "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-14T08:46:07+09:00",
-      "publishedAt": "2026-12-14T08:46:07+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 대한민국 정책브리핑",
+      "occurredAt": "2026-12-15T15:52:04+09:00",
+      "publishedAt": "2026-12-15T15:52:04+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "G20 정상회의 1세션 - 사진 | 멀티미디어 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
       "positions": [],
@@ -184,9 +293,9 @@
       "sources": [
         {
           "name": "대한민국 정책브리핑",
-          "title": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVzVWUnRkZTh0TkZJS3hWU0FxQTRmUEVacVhBQXJIakdsWmJyRlpEcnNRc3FIazMtb202RWdyOS1TV0FHMG1INmw5a29CZnZwbDZCT3lBMFhQTUVzRG5WNmNMWnhIbkNSdnNfVXBpYUdCOUZX?oc=5",
+          "title": "G20 정상회의 1세션 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aenlQaElnX0M3MzhnRm4zc0dPOVNPbUg3REFCR0ZTaUtRU0EtWGp4cldfalNSdWxuY2U4OWU0RV9XeEdydVZtalJla292cVhWS2wxNm5KQ0VyLWVyWmdCZDBOM0sxS2E1?oc=5",
           "official": true
         }
       ],
@@ -195,27 +304,27 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "f710757da57d677e1127cd49727e658d2daf49ed40fdb59e8d3df903ba3388b0"
+      "contentHash": "bbc8e419101be402361a1800678a4e851ab91a0ab420e72d8ee59fc9ec74b389"
     },
     {
-      "id": "20261214-DP-EEB3E1F7-4016",
-      "title": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "외교·대외관계",
-      "subcategory": "대통령실",
+      "id": "20261215-FR-2DE339AC-4046",
+      "title": "(참고) 조선업 노사정, 현장 목소리 더 담아 산업안전 합의 발표 예정 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
       "countries": [],
       "institutions": [
         "대한민국 정책브리핑"
       ],
       "people": [],
-      "importance": "핵심",
+      "importance": "주요",
       "status": "공식 발표 확인",
       "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-14T16:19:01+09:00",
-      "publishedAt": "2026-12-14T16:19:01+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" 대한민국 정책브리핑",
+      "occurredAt": "2026-12-15T16:46:28+09:00",
+      "publishedAt": "2026-12-15T16:46:28+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "(참고) 조선업 노사정, 현장 목소리 더 담아 산업안전 합의 발표 예정 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
       "positions": [],
@@ -224,9 +333,9 @@
       "sources": [
         {
           "name": "대한민국 정책브리핑",
-          "title": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZVJRVFZaY2l6c3ZDclMtaThBWC1Gd1hlekktRDBGRTI4VHd3WHRhRnctWkVwU0JYaktvQ01RU1RkaFI0WVRfbjZfdElQS04tdmRuWF9YeFhtWlltMnZpZDZNSDdXM1VlOERSVg?oc=5",
+          "title": "(참고) 조선업 노사정, 현장 목소리 더 담아 산업안전 합의 발표 예정 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOXg3T3RYYzAxcC1rUDFBR3dnWjdIaWxVWjZkMjZodUNSeW1RY2VQRE1sTWVDU2JEWVRiUlBLRlZjMUVKTExwZFJXTXZ3UW1weU95bkxIRV83LURGM2RHR2ZtY1h6QkpWM0g3T05hd05fOGZHaHVyQ04yaVJQUVc3aGNrZzcxNWpBU3ZtcnY3bHdMdw?oc=5",
           "official": true
         }
       ],
@@ -235,11 +344,93 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "eeb3e1f724b05dfdbe130f4ef1f34641168fc6980438d925c19d510868f34dc4"
+      "contentHash": "2de339ac3373e312e3d6c0dafb7db3afca5a13735303855a26015d042cf34127"
     },
     {
-      "id": "20261214-FR-EFAEEC51-4017",
-      "title": "세계 성장과 번영 위한 '대체불가 파트너'로 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "id": "20261215-FR-DB370815-4047",
+      "title": "제3차 한-네덜란드 경제안보대화 개최(12.14.) - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T10:10:37+09:00",
+      "publishedAt": "2026-12-15T10:10:37+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "제3차 한-네덜란드 경제안보대화 개최(12.14.) 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제3차 한-네덜란드 경제안보대화 개최(12.14.) - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTUZGdTAwZVpodkc4aDUwajNSTVd1ak9pbDJuRTQ3RlVUMDZIZDNRQ1NWZEk0WFA0TG9sLW5ZeUxMeERQQXpvbEJ1eHd0WmFnaWJid25lMmpRdk5mX1h3LUNFWUZ1NzdMSWNUX2JpVHBwZGgzeGprcmJOYjRfY0xxZTluT3lYNndmWE02N1VuVEJBUzNTNG9YdUZqT0Z4ZWhmdkQtaDI4ZDV5WDFLbHpXQnJLbDh5aG5NR3o0dk5aTUNDZmpNZWlGTF8taXpodzMtdDNEUngyWEd2Q3loaHJkMEZtZ011cHkyX01ZQVV0NA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "db3708155dd0a038cad764239d36dd4efcf191c7453a4360bde2fc97afed6cba"
+    },
+    {
+      "id": "20261215-FR-85B75983-4048",
+      "title": "미국 동남부 동포 간담회 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [
+        "미국"
+      ],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T09:49:35+09:00",
+      "publishedAt": "2026-12-15T09:49:35+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "미국 동남부 동포 간담회 - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "미국 동남부 동포 간담회 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XblVIVUdzT29uWTVuQ2c3aHRfVmRhUVA1dWJFZEtQOXRodmNvT3pmeVBITmhxM19nZXlZWGxHOVdhVjh1SGdKT2tnQ0gwd0VRRzFVbmhWMXdReElRMF9WV3Q3dHdpMWs4?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "85b759831155eae3bb74959e5b7411a08542b1a3defcb1b21265ce38a2be8fde"
+    },
+    {
+      "id": "20261215-FR-05C5FA01-4049",
+      "title": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
       "primaryCategory": "외교·대외관계",
       "relatedCategory": "",
       "subcategory": "기타 대외관계",
@@ -251,11 +442,11 @@
       "importance": "참고",
       "status": "공식 발표 확인",
       "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-14T09:21:57+09:00",
-      "publishedAt": "2026-12-14T09:21:57+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "세계 성장과 번영 위한 '대체불가 파트너'로 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "occurredAt": "2026-12-15T09:49:35+09:00",
+      "publishedAt": "2026-12-15T09:49:35+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
       "positions": [],
@@ -264,9 +455,9 @@
       "sources": [
         {
           "name": "대한민국 정책브리핑",
-          "title": "세계 성장과 번영 위한 '대체불가 파트너'로 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SZE1kbUhPbFBRNmd1aUdid1lXRXNpcTlMYVVjalR1clJpM0hlT2JQR3NMV2NReFBQWmprVlJlS1lsbzNGclByOWwxZWd3NzJWU1pjb1ZQRDlSa284VmU2RmE5d1YtdXVVWWx2Rm5R?oc=5",
+          "title": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NdGpvNzR5ejhRY0Q0UWM1cjVhVDZjc0ZEa2lnbU1qX2R1QmJiVHdHWFlGcmxQbVhmVnJVZ1kydzF2TkdyNmRqanVnel8xRzViUWJJbGpncWg4alVHaThGR3o2RkhKVDV2?oc=5",
           "official": true
         }
       ],
@@ -275,11 +466,293 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "efaeec51a4b2e86a854ae60965a87eb2a5768416213a7557fd287c0e22fd19e1"
+      "contentHash": "05c5fa01ec23d8b110aec18a8e3ee282a10cb3b6e45639d3d8e0af792c00dfac"
     },
     {
-      "id": "20261212-DP-5152F376-4018",
-      "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\" - 대한민국 정책브리핑",
+      "id": "20261214-FR-034E71F7-4050",
+      "title": "공항 출발 행사 (서울공항) - 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T13:23:52+09:00",
+      "publishedAt": "2026-12-14T13:23:52+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "공항 출발 행사 (서울공항) 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "정책브리핑",
+          "title": "공항 출발 행사 (서울공항) - 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KWUctWDBuZ0hBcUJyeTRKY3BHUlZTREhhRXF3ZHpSem12TEttQW84QUY3NmtRbUtMR2U1YjRPeFRvVUJmREFDRjVGLTI3NGVhYlZIU1RDTHl2eE9LZTdZLUVmeHUwN29xWlE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "034e71f7b89ba1e8bd53610984942f9f5e7e270e605d14805f7d8f6cb21493b1"
+    },
+    {
+      "id": "20261215-FR-E9822A0F-4051",
+      "title": "\"혁신과 성장의 선순환을 만드는 데 G20과 함께할 것\" - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T15:53:33+09:00",
+      "publishedAt": "2026-12-15T15:53:33+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "\"혁신과 성장의 선순환을 만드는 데 G20과 함께할 것\" - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "\"혁신과 성장의 선순환을 만드는 데 G20과 함께할 것\" - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOazg3dElla0RwYy05bElKTzJuR21Dc1ZCVlpXWFNUbzJTQU12Q01qNUg4dmlQZnA3VlpHcDdVUEM3SzVsSHk2STZ2RGhvU1ZEVDY5d0tNcURCMG5OTnptLTNtQklTTHJVck1zT21mVnRWWjRvQ2ZNd3YtMUlrZ0tSWU9hMmRLY3hyN2I4?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e9822a0fe2375982ea5dba7f2daaadbe5589a12298d2b3068028b71ea6913620"
+    },
+    {
+      "id": "20261215-FR-B0562BEA-4052",
+      "title": "성장이 더 큰 혁신으로, 함께 만들어갈 G20 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T13:48:54+09:00",
+      "publishedAt": "2026-12-15T13:48:54+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "성장이 더 큰 혁신으로, 함께 만들어갈 G20 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "성장이 더 큰 혁신으로, 함께 만들어갈 G20 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12dktxZmZOY1ByM3hRMkExY2lEcE95TFdCZlRCek1LZGFvNTUycVRNTElMM0NFSEFGWDhkVnJGU1BoVDlhMjdOZXdISVZQcWEzSUowQkhZdThIMkRmUEo1S0NUWXo1NUpoYnZEVQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b0562bea1c6b53999d37390c2025ead89c11906109d6551d7fc6981e22277cd1"
+    },
+    {
+      "id": "20261215-DP-D8559F39-4053",
+      "title": "한 총리 \"보호관찰·전자감독이 실질적 안전장치 될 수 있도록\" - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T14:32:30+09:00",
+      "publishedAt": "2026-12-15T14:32:30+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "한 총리 \"보호관찰·전자감독이 실질적 안전장치 될 수 있도록\" 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한 총리 \"보호관찰·전자감독이 실질적 안전장치 될 수 있도록\" - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXOTRuMWlnQjZFNTAwNjM3NEswdlRwNV90MXhMbGU5T2lLcXVKUUlUbjh3MExBeFhlTjhyeXhkdjN1NVJQZ05YT2MyY2hBc0lnR0tEd0lJWEU0WmlPejZZdzRZMzA4ZnZmeUVWMQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d8559f39e83632582a076d5c821823851bfe1213a8de4b0d5a82d6dbf790b5d0"
+    },
+    {
+      "id": "20261215-FR-99871278-4054",
+      "title": "G20 정상 기념촬영 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T19:59:07+09:00",
+      "publishedAt": "2026-12-15T19:59:07+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "G20 정상 기념촬영 - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "G20 정상 기념촬영 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiNmw2eGJQeXRZMW5hZ2V3T2NReG5xckg1YTZ1VUkwOUo1LU96YUZzempVaXJGcXh0MlFUdXd1cnNnbEd2UFV6MFVYMEh0Qm5WbnBSSlI0WVZiZDdQRkY1WWpsMktFQ01Q?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "998712781d25e98ef4b1bb37eee2199051b28ecb5633720cb61722ff2819904e"
+    },
+    {
+      "id": "20261215-FR-B9BCE79B-4055",
+      "title": "한·중 FTA 2막, 문화산업에서 새로운 성장동력을 찾다 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "통상·경제외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T10:28:40+09:00",
+      "publishedAt": "2026-12-15T10:28:40+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "한·중 FTA 2막, 문화산업에서 새로운 성장동력을 찾다 - 오피니언 | 뉴스 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·중 FTA 2막, 문화산업에서 새로운 성장동력을 찾다 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Oa0FSQ2d3TnVsSnA0a0xzTG5JSXFPZTVDdWR3SDRWYVJTX3dYUlJxeUZSdEpwMGtnZEllOS01SlR2QmtmenZwRm53WGNCZ2FYRDEwMXBpcUhiY2pPTDBvWk9pZmpJY0hmMFY2NFVLSTczZUQw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b9bce79b0580947ae826631247455865241c8d97bf341d6febcb789794cc2649"
+    },
+    {
+      "id": "20261215-FR-F6B4D854-4056",
+      "title": "FTA 활용공로를 기리고, EU 신규 통상규제에 대비한다! - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "통상·경제외교",
+      "countries": [
+        "유럽연합"
+      ],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T13:37:11+09:00",
+      "publishedAt": "2026-12-15T13:37:11+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "FTA 활용공로를 기리고, EU 신규 통상규제에 대비한다!",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "FTA 활용공로를 기리고, EU 신규 통상규제에 대비한다! - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjlpanhOdzM1a3JrZTJfX0tkd1RTaUFpWGJubE96RHlma1I3Zjh0aENnMXZ3dG91REtPY0pGZWZjeWFUZVFxRkR2X3ZNelRVOVlvZFpIX2wxSmpGclJ5cHREQkFfX0xyRkUxSVBnODNINlpfcjhqQ3VOcldfaDl4bmE5MlNpTG9fMGV6YUNRS2JxUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f6b4d854d85edeefa42dcfe86fe3ab2554a26f282c37a5630342b258189329a6"
+    },
+    {
+      "id": "20261215-DP-DBA944EE-4057",
+      "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\" - 대한민국 정책브리핑",
       "primaryCategory": "국내 정치",
       "relatedCategory": "외교·대외관계",
       "subcategory": "대통령실",
@@ -291,11 +764,11 @@
       "importance": "핵심",
       "status": "공식 발표 확인",
       "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-12T00:19:56+09:00",
-      "publishedAt": "2026-12-12T00:19:56+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\" 대한민국 정책브리핑",
+      "occurredAt": "2026-12-15T08:47:38+09:00",
+      "publishedAt": "2026-12-15T08:47:38+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\" 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
       "positions": [],
@@ -304,9 +777,9 @@
       "sources": [
         {
           "name": "대한민국 정책브리핑",
-          "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\" - 대한민국 정책브리핑",
-          "date": "2026-12-12",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKd2VLOGttNzA5cFNaN3pVXzR5T1lqMkRneXBvUUYtajdZaFYzNlozWC00M2hvWGJ5RWxCblpsNmdrRjdKQUdzSzlWYWw0SHhYdUJSQ0hWbnQxTm1MRzBEZmpVU0RuaXNaOUduYg?oc=5",
+          "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\" - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NHVMRGJTSWVUQXJKSVRQTzljeDFnWHV3WGYwLU1nUFJkQmo3UWNRbExhbHZFdUpyRUZrYlBoanFmVnJoSjRyYThxMG9fNWNkZGdoMndRdEd5TUJDWXVNb1o3ZXlXWWxkTUdDVg?oc=5",
           "official": true
         }
       ],
@@ -315,11 +788,11 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "5152f3767d49fa654370c07b0e52e95bae9834845e695e7802d5486062e6e961"
+      "contentHash": "dba944ee64e4a29173d3d51b8bef7b4bd769b7d2f9afc157bd221cb968394635"
     },
     {
-      "id": "20261214-FR-3325206D-4019",
-      "title": "한-인도 우주협력 본격화…2032년 달 착륙선 발사 기술협력 추진 - 대한민국 정책브리핑",
+      "id": "20261215-FR-21932D73-4058",
+      "title": "매점매석 근절을 위한 제도 개선 출진! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
       "primaryCategory": "외교·대외관계",
       "relatedCategory": "",
       "subcategory": "기타 대외관계",
@@ -331,11 +804,11 @@
       "importance": "참고",
       "status": "공식 발표 확인",
       "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-14T17:35:13+09:00",
-      "publishedAt": "2026-12-14T17:35:13+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "한-인도 우주협력 본격화…2032년 달 착륙선 발사 기술협력 추진 대한민국 정책브리핑",
+      "occurredAt": "2026-12-15T10:05:20+09:00",
+      "publishedAt": "2026-12-15T10:05:20+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "매점매석 근절을 위한 제도 개선 출진! - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
       "positions": [],
@@ -344,9 +817,9 @@
       "sources": [
         {
           "name": "대한민국 정책브리핑",
-          "title": "한-인도 우주협력 본격화…2032년 달 착륙선 발사 기술협력 추진 - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43bDhZbGhtenFZcGZVRGVUYmI5b2EyRGRwRF9SZ2tscUItd0ZtV1Y2QkRWUUV1MkdUU1MxTmdpV0d3aXRDU2VxN28wSUlxQUllZWZ4WkViZWc5UkhXZHZYazhud3ZFTUdkWVhycQ?oc=5",
+          "title": "매점매석 근절을 위한 제도 개선 출진! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUJzRzRJOHFxSnhMdEdIdEJaRG94dERBczlaS2VLUS1ScmtUaURZWmdpT2VQcTJ3TEpBeDdnd1I4UmpVa0lySW54QmtZTFA3LUNPT1pRdUxVU010U3l6V1hUYUc0YzFQMTJqYkx3aHFOdm9NeGNobVBmYXFHWl9jMzVLWm1mQUR2em5pVENB?oc=5",
           "official": true
         }
       ],
@@ -355,28 +828,27 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "3325206d69b3d879d08ca9987e906e94f97f5ba504273d8596a8c827cb72a9df"
+      "contentHash": "21932d732aaaf0a3c35d96bfa6bf24db50efbb8e930a0abbebe5312d7eafe6bc"
     },
     {
-      "id": "20261214-DP-B0957816-4020",
-      "title": "이 대통령, 한준호 임명안 재가…국회 청문보고서 채택 4시간만 - 중앙일보",
-      "primaryCategory": "국내 정치",
+      "id": "20261215-FR-6228A0F1-4059",
+      "title": "국민권익위, 2026년도 공공기관 종합청렴도 평가 결과 발표 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
       "relatedCategory": "",
-      "subcategory": "대통령실",
+      "subcategory": "기타 대외관계",
       "countries": [],
       "institutions": [
-        "대한민국 국회",
-        "중앙일보"
+        "대한민국 정책브리핑"
       ],
       "people": [],
-      "importance": "핵심",
-      "status": "발생",
-      "verificationLevel": "단일 신뢰 출처",
-      "occurredAt": "2026-12-14T14:14:59+09:00",
-      "publishedAt": "2026-12-14T14:14:59+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
-      "updatedAt": "2026-12-14T22:48:26+09:00",
-      "summary": "이 대통령, 한준호 임명안 재가…국회 청문보고서 채택 4시간만 중앙일보",
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T13:30:43+09:00",
+      "publishedAt": "2026-12-15T13:30:43+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "국민권익위, 2026년도 공공기관 종합청렴도 평가 결과 발표 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
       "positions": [],
@@ -384,11 +856,11 @@
       "nextSchedule": "",
       "sources": [
         {
-          "name": "중앙일보",
-          "title": "이 대통령, 한준호 임명안 재가…국회 청문보고서 채택 4시간만 - 중앙일보",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sczdyR0ctcGRVRWJFQlpKVy1vS1lYYlZWS19BRURCelFlcEVodEp1RU4yTUF3ckV5SUNPZjkxeEFrM1J1WGdCMUtqWVp0aVJ3RnRvRXVR?oc=5",
-          "official": false
+          "name": "대한민국 정책브리핑",
+          "title": "국민권익위, 2026년도 공공기관 종합청렴도 평가 결과 발표 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONWZGRG1JbWVkaWhGXzQyd05XUHJxSXZ1dk5XdGFBSTlOZWlJNmU0UU1Jamc0cllxRTR0LVBwczNFQlNLQUJ0UDlTTnJOUjlzaWRfYmhMeC1STTVUTnhfM2VTSjNMeW80em1NU3NFdHVHVUJYNVZaSllRSUlCZmVlUHdUcUJVMVl4bGV0eG5Fcm9odmtxU2lzcjJqR0tvTzlSUTgzbGZjQWZLM05FOGNXc0VsdmZ0WF9NaXVpR2JOU1JhZ0JIajRIVjZGUGZpRlhIYV9UWkZvSk5wQ005aHN0TWJPVWRGRmFzMGpidFgzVQ?oc=5",
+          "official": true
         }
       ],
       "revisionHistory": [],
@@ -396,7 +868,407 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "b095781625d3c7201c9cd2aeb2e47faa4b39b42494f53f4e2ef10c034693633b"
+      "contentHash": "6228a0f10b8de6d482b62bbd15568cdce5bd29de8e7b038ffcb140dd718d327b"
+    },
+    {
+      "id": "20261215-FR-1606A881-4060",
+      "title": "새만금개발청, 크루즈 기항·준모항 활성화 위한 단계별 인프라 구축 방안 마련 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T15:00:57+09:00",
+      "publishedAt": "2026-12-15T15:00:57+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "새만금개발청, 크루즈 기항·준모항 활성화 위한 단계별 인프라 구축 방안 마련 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "새만금개발청, 크루즈 기항·준모항 활성화 위한 단계별 인프라 구축 방안 마련 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVAzdS1lc2tHU3B6NWRsOHdvaFI3UjItWl83ZVJtUHRkLVIzbkhRQURTeVhGTGNHbUhuQW5rSV96U0hubkhrTnVKSm1SNFhaZU1xTXVwVUE4TUtYZDdYUk9JaDJNMTV0a09OYVdlYi1Fd25yWnFEZi14VTZXalREM2xBanBxZlFqc1I3YVhBekJsQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "1606a881c4f9d2156ccded1d4ded30ebb8edf2f7e7519d9134524b3c9d9e0eed"
+    },
+    {
+      "id": "20261215-FR-FAB6F7F9-4061",
+      "title": "국방전자조달 서류 제출 간편해진다... 전자문서지갑 제출 증명서 8종으로 확대 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T13:27:12+09:00",
+      "publishedAt": "2026-12-15T13:27:12+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "국방전자조달 서류 제출 간편해진다... 전자문서지갑 제출 증명서 8종으로 확대 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방전자조달 서류 제출 간편해진다... 전자문서지갑 제출 증명서 8종으로 확대 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjNlYU12TXg0OGhQWF9haFlnU05tc0RLbDRhVTFmRl90MlE2NFd0WTVtV0tyOW5ma3FrOEwwb2pnT1JyQzdySThNMHNnUk53V2dZTkdqb0JwemxoTURYME9oTU1TWFc2dlVnRlVVUjZCVjVDcFh4ellRcFQ4MjV1d0xrdklXOWplcWV3bno1QTg4Zw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "fab6f7f910733de77315dd258ae66923b6cfb27c6f543be030abc93b44c68d8e"
+    },
+    {
+      "id": "20261215-FR-85AEA16F-4062",
+      "title": "우리 가게, 얼마나 스마트할까? 중기부, 소상공인 맞춤형 디지털 수준진단 서비스 개시 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T15:15:46+09:00",
+      "publishedAt": "2026-12-15T15:15:46+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "우리 가게, 얼마나 스마트할까? 중기부, 소상공인 맞춤형 디지털 수준진단 서비스 개시 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "우리 가게, 얼마나 스마트할까? 중기부, 소상공인 맞춤형 디지털 수준진단 서비스 개시 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0FIbFpKSFQ0dE9CWi1kYUxlUXZVY016TGhjYjBSS1EtLXBJWnpHSExZMXdSS2toSjkyRXBENGNiZlBESzdyVlFDYUs0Z08tTkZFYTk0MEpYWXZockQ3MUdvRmc1UVlVZnFLa2g0eWV0V0JOVUV0Q3pjdG9qaGRydDZYaDhjU0JJd1dDeUFUdHdtUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "85aea16ffde301e422014440f838009ffce6728e222b82c1f452056e156595c4"
+    },
+    {
+      "id": "20261215-FR-46715671-4063",
+      "title": "(참고자료)연말·동절기 맞아 민생안정을 위한 불법석유 유통 특별점검 실시 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T14:42:27+09:00",
+      "publishedAt": "2026-12-15T14:42:27+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "(참고자료)연말·동절기 맞아 민생안정을 위한 불법석유 유통 특별점검 실시 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "(참고자료)연말·동절기 맞아 민생안정을 위한 불법석유 유통 특별점검 실시 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3B3ZFJQakQtWGRBZ2dsUkRfTm1IWDRyYnBEQnZib2hYX1cyRnhDWUdITGZmdnBkU3JyM0t2cjVkbWdwaV9XWWpMZ09ubVVLcEhheHoxeVdRU2JxMjNQdTNDRlNRdGxiYndTdE92VVlramdIR295Z2VoQzR3anpMQ2dqZWpuMzlBem5yUFVHd1ZuNGxiMHZkbmFaSjJIVWowWFBNR2ZQc0JNY0VUbFlGS3FXTkxkNEFvNmNUd2h5ZE9uYUNVTk1KUHBrM19tVzc4b0ZoQmg1azZkUkZ2eVVGSE42R3lUU0pKbmN2WW1Qcw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "46715671d367298b6c8720cb8ae343599abf337b9c33db980898581f2a367730"
+    },
+    {
+      "id": "20261215-FR-7F4845D4-4064",
+      "title": "'2027 인스브루크 동계데플림픽' 대한민국 선수단, 선전 결의 다져 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T08:04:04+09:00",
+      "publishedAt": "2026-12-15T08:04:04+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "'2027 인스브루크 동계데플림픽' 대한민국 선수단, 선전 결의 다져 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'2027 인스브루크 동계데플림픽' 대한민국 선수단, 선전 결의 다져 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaGRXTXkxelVKLUplRzZFSmZlMVQxMkhnSmZOVFhGR3BqNDBVMkctb3VLV2ZVUThjT2cxd052aTRmYVdSbmxVMTlHejZjb3VOYWpNbXVRd0Z1ZFBEZkhWdEtmMnBlQlRneFBpTnRsakgtckZfUzhzMjZMeGpnZzU4UkN3TDZNaVY2akNON09ZZWRUZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "7f4845d45c80cd582dd24b417e24d4d20860a23440d024d61c3a74d25837535b"
+    },
+    {
+      "id": "20261215-FR-C8D78E18-4065",
+      "title": "상냥하게 체포하겠어 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T08:57:32+09:00",
+      "publishedAt": "2026-12-15T08:57:32+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "상냥하게 체포하겠어 - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "상냥하게 체포하겠어 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1h4MHhrQmphVWJFanVvZXdzX1JXUjF6ZU5nakJ6VlNGRWp2djRRdFpvR0pFa18xNlQtdUlZX2UyVnJ0YWQxeXlacFVxUzRIZFhYZktKZVZtTzVvWnVYRENPUGlEdHQxdkh0MklCQXFFUlpHcHc1Vk9TVGVxS1g2eTRtNDlaanFDd0dwcg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c8d78e18fcb8ce1f34560937b4cf4ff450228c05ef07c70d6177400c715a9802"
+    },
+    {
+      "id": "20261215-FR-5FB4A9BD-4066",
+      "title": "식약처 규제외교 K-뷰티 수출길 넓혔다... 세계 2위 도약 뒷받침 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T10:16:35+09:00",
+      "publishedAt": "2026-12-15T10:16:35+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "식약처 규제외교 K-뷰티 수출길 넓혔다... 세계 2위 도약 뒷받침 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "식약처 규제외교 K-뷰티 수출길 넓혔다... 세계 2위 도약 뒷받침 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJUN1UzSllDT29ZaDBsd1gzZzJwSkdWLUc4UW5JVGhzTmRGWXEyRHdvcTRuZ1Y2TkFJOGFOdHF3ZWMwTDhad1BxZHJlVExpVzR2MXpHWDhNdDRBbk82RzlfRUY3Skh5UVFTbm8tYlMxX1NBOWVIcC10Z3Jsc1hab3pJR3h2MGVIZzRQQlY1WE1Gdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5fb4a9bd4499e877128b477809f97bf06c6d78d437426f0215516939278b6067"
+    },
+    {
+      "id": "20261215-FR-57A7C6E2-4067",
+      "title": "환자는 안전하고 유효한 의료행위를 제공받고, 의료진은 기술 가치를 인정받는 체계를 마련한다 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T10:04:24+09:00",
+      "publishedAt": "2026-12-15T10:04:24+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "환자는 안전하고 유효한 의료행위를 제공받고, 의료진은 기술 가치를 인정받는 체계를 마련한다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "환자는 안전하고 유효한 의료행위를 제공받고, 의료진은 기술 가치를 인정받는 체계를 마련한다 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2Y3SElrTTdIZ2kzSm5NZk5fTVMzaWRrRGlNbzlIalBWbHNlcUduUUctQ0hnN3R6dFV2NXkxb0ZTVWdYbk9XNG5TVUN0TzFkS0drNkt2Zm1hRHJMUU13SmVMa09lckpEazN1NWcxbFhOcHBoZGdENjZUVm92aFVfSnpNeDVGby1HbzJDWmpGTDZoUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "57a7c6e2e281e8a351e32c16195afcf0ad2390ab86a1060b6b6a5024b0e44a50"
+    },
+    {
+      "id": "20261215-FR-197A9274-4068",
+      "title": "(설명) 고흥 시산 해상풍력 발전사업 허가 시 김 양식장 현황 등이 누락되었다는 보도는 사실이 아님 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T15:10:27+09:00",
+      "publishedAt": "2026-12-15T15:10:27+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "(설명) 고흥 시산 해상풍력 발전사업 허가 시 김 양식장 현황 등이 누락되었다는 보도는 사실이 아님 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "(설명) 고흥 시산 해상풍력 발전사업 허가 시 김 양식장 현황 등이 누락되었다는 보도는 사실이 아님 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WRFN5TEFKX0s2X0U2Z0hlUUh2NkMwZEpLSkVLNDQ0QmFwQ203YUc2eHVHcC1weFQ2M3hIcFJtMExwQ2RDbWxkcjVIYnJvdkpfRUZNcmw2Ui1idjhLMWM5SS1vR0t0czRQeGVQam5mdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "197a9274afa9de76617b5cd8235c4a7e57e6b004c06f5db4807b2a1c0b7ea4ce"
+    },
+    {
+      "id": "20261215-FR-CBF9FBC6-4069",
+      "title": "혁신과 상생, 신뢰로 유통산업 이끈 주역들 한자리에 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T09:09:03+09:00",
+      "publishedAt": "2026-12-15T09:09:03+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:37+09:00",
+      "updatedAt": "2026-12-15T20:18:37+09:00",
+      "summary": "혁신과 상생, 신뢰로 유통산업 이끈 주역들 한자리에 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "혁신과 상생, 신뢰로 유통산업 이끈 주역들 한자리에 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFNzMFhFNGx6YWdKZGstal8xbV9kY0s0RHNLVG5jcWdnalRxTm9tOG9SaGZyNUVpSGFVLUQ4amJlSzlQSUlhYkdxZ0tHWU15N3kyWm9waXZmdkZRcFpoVHoza0M5QzQ2MllNN2gzSXJhdWZmUkl2LWJDa3FJZnFpZmhlUk5fRTRBTkxiTFhoVE1Hdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "cbf9fbc6b31c266c0e5e38b1d7482769f22dbc825f0353740ea72f6adbb2da03"
     },
     {
       "id": "20260810-DP-56AB35E4-225",
@@ -415,7 +1287,7 @@
       "occurredAt": "2026-08-10T14:37:13+09:00",
       "publishedAt": "2026-08-10T14:37:13+09:00",
       "firstCollectedAt": "2026-08-10T19:04:32+09:00",
-      "updatedAt": "2026-12-14T22:48:25+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
       "summary": "전국법원 주요판결 대한민국 법원",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -905,6 +1777,13 @@
           "date": "2026-12-14",
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNcnhzNExsVmFhTTgyZXgyalRHVHVXcE4tSFRHZS13b0RjVHB2Vnd5SEpsYm5EREdCT0tfTUVZYW9Lcmw4QnpqbERXS1FVX0doeWoybmljQ3dkUVljV3ZLUG5ab1NTODRIZzdrazUxaV9aN2lpaEVuemRucEsxZXdWYUdsSDU2UnBjWTEyWXNJRy1zWWIxWUlmWDltNmFtSnJHRmtXMi1heUxvTkZOeURHNFYwNVA4ck1jUmQ2MjNiWDA4YTVmY1FQRHNXYVF3NzEweFluYlN2cXhBSVBEYThNdG44Rl9kZDBtMjA3MWZoWUQ0eTBLVEkwTFdyUlNFYXkxdGxTczJtcXBheEVqSFc4VTJXcnBHUENzeGZDbW9WNXFoTkEtbHUxSWVET19lUmljTlE?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "전국법원 주요판결 - 대한민국 법원",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPZ0l2dUQyWDgycTA0SlR1OEg0NEtmZ29YV1gwZnhDVUN2NVcxVXk4cFdZdUpCQWJlTEhQTmZLNzRtd1NRaWh2Z1QwdUp6Q1JEWFZJZFZvbmpSa1p2YTR0R201alFVQ2ZXZXk5Y1dFaUpST3hNdTFNaS0yd0NFTXE4blM5bkprTEtCU2VLZnFwRHhTNmlLRWVSQ1lkU2hxS2Ezbm5VOW5VTzdESVkxNUIxUTRUZ0Z4cFNWbGZDS2RSa2xuQ3F1SVZBWE1nbjA4QlBSWmNsRkZyNy1zQUYtVGVnSFJQSnBhVVNyUkh4X0I3MFl3RXRudHpWWC01MllpVGV0ZFE1S0dNUUkzdElpV1Q1WmZQYnhYeXVCNXpvRERTa2MwTnI2d0lBcjNuYkdaRDBNeFE?oc=5",
+          "official": true
         }
       ],
       "revisionHistory": [
@@ -1247,6 +2126,11 @@
           "updatedAt": "2026-12-14T22:48:25+09:00",
           "reason": "새로운 관련 출처 추가",
           "previousSourceCount": 68
+        },
+        {
+          "updatedAt": "2026-12-15T20:18:36+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 69
         }
       ],
       "corrected": false,
@@ -1272,7 +2156,7 @@
       "occurredAt": "2026-12-14T19:01:56+09:00",
       "publishedAt": "2026-12-14T19:01:56+09:00",
       "firstCollectedAt": "2026-12-14T22:48:25+09:00",
-      "updatedAt": "2026-12-14T22:48:25+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
       "summary": "[설명] GTX 삼성역 시공오류 보강 방안에 관한 내용은 확정된 바 없습니다.",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -1286,6 +2170,410 @@
           "date": "2026-12-14",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN2JyX19mTy1INklCVUVYLVA3dkNlQ2VIRVd3cVZ0RElXWERqSHpYWlNHdWRUMExKXzlIbDdTeFBuV3JzeV9HSlVXQk1sTVBrb0JJQjBPa1BRODVnSUY4N2JlNV8ta0R6Q0M3Z053WlZHUndwMUNxRDc3NTdmU1BUcFgwYjRGRVYwWWdheQ?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[설명] GTX 삼성역 시공오류 보강 방안에 관한 내용은 확정된 바 없습니다. - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqNU16YVZwSno3NW5UdWREcjFTV0ZObUNKY1E2QWJ0UE80Ynk1UVpPQkJEVGlGTXFKdm1kak1wdDh5T3NHNXBTRHd2ekFVTjc4ZzNvTVFtVzZhYWZKYk1hLV9iUmFzOW1HazBWOXU0aw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-15T20:18:36+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "7c35d7a503a9b12b69c9c4e9362fdfd1409c99c62c91c9f97071f19489fcd14f"
+    },
+    {
+      "id": "20261214-DP-88508002-4006",
+      "title": "지식재산처, 소비자가 직접 신청하는 「위조상품 확인 서비스」 시행 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T10:06:38+09:00",
+      "publishedAt": "2026-12-14T10:06:38+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:25+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "지식재산처, 소비자가 직접 신청하는 「위조상품 확인 서비스」 시행 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "지식재산처, 소비자가 직접 신청하는 「위조상품 확인 서비스」 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWU1sXzBMam1tSnBPeU1BblYyanhpZGd4bU5uV3N1MmRxTC1WQXQ1SUdZeXkwYjdHMVZJTjVxSzFNM2Zob3YwdzNFMUcyWDA5Y25nUVY0d0FpN0ZKSzJieHQ4NWtCOVVRLVJRZGN1UFJHOFdxdGhNdkRVVGtwM0hnWDUzTnpna0hOWGg2ZTZnT1k0Zw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "지식재산처, 소비자가 직접 신청하는 「위조상품 확인 서비스」 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qS1BmeGJ1WHB6RDUtSDYwZ0UwcHh1ODZYSlN3OXp4U0VEMDZTeUFVeWhuQTZ0Tk9XMFh6Mk8zRVVnU21raDk2UWUxdGlYQVhqRjJTZjd5X2hfak05QkVqQURJYTVDNHk0S0tiRGpEaDlITHpW?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-15T20:18:36+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "8850800274402d5ef297bef7192f002c22650d1caf72a3c8727715823faff89a"
+    },
+    {
+      "id": "20260804-DP-27838018-124",
+      "title": "제34회 국무회의 브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-08-04T16:24:00+09:00",
+      "publishedAt": "2026-08-04T16:24:00+09:00",
+      "firstCollectedAt": "2026-08-05T15:14:55+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "제34회 국무회의 브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제34회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-08-04",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wNW5ad1Z1eHYybDdUbmpmeGZvV0Z1ejM1R21yc2ZvazF1aGdRdFlvVEdudWJiM0ZSSWFQYXdHVGRIRFBwdi1vS1pwU3ZHTDlSU3BQd1ZiT2pkVDgtTWUtcUV4aHYybkY4ZlNaUlBoc0hGcDdh?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제35회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-08-11",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KeDhqdUJfaEFZX3RqX2dTcWV3ZWEwZWxDNEh0OXo2UWFROFBVeWd3OUlfX3VlS0RjMGNBNGRSR25sc0R1TW0yX1AweTNQSDBNZUxiS255UzZmWllkYVBxMjRvSDFCRGVZek5DczJRMm9ZcVg0?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제37회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-08-25",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORTB5T1M4UGlwbnByZ3ZNOS11MTYwV3B6RUdmemdFLUFEUlcwSnUwWWpmME9TV0VkSEMtSXNobERXTl8zU1ZFZ0F6bmp0dmhFZWJ3bXJEZmFMVGxadExfWlJWX1NnLTlicElSZkxIV2g4QkQ0Nm9jLWRDRlNhZ05QaVp6NGFheUJIUk5tb2VTb19Pdw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제38회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-01",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93UlZ6TDBxNFRzRkJ6b2UtMmExbVFEb1N0RHhES3ZDWkRGXzVOczFvZlRqRTF4U2tEWmUxdHNjemVoRlhxSWZaQmc5azBiN3pzeVM5d3VCQTFxUzNMc2JMcThtZk4ySFQ4eGRhTjdsLXlqcHVR?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제39회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-08",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LbVR3ekZiZVFrLUg2Vm95VFFZRnZKVFYxWjFLZF90cWNUOW5BWWNjX3psZEN5Ul9jdlpUQTVIN3ZjS0Y5UmJ5RzlmeWY4ZUxLRW9oTGVXbWw1ek5JOU1QdXVvOUNFYVV6em5PMHVleXd1c1Vv?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제39회 국무회의 결과 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CbFpmSWdTMGV0WE80eXBJcFQzalB3ZlB5R0ZyVE53Snh1alUtdE0zYi1lTDBsRUZHMklNVW5GdEEzaWQxbUlMVXJLenhsVlVXYmo1Wm9xa3paZEFrUUFNeVg0b3ZuclhPVTM1dFRNXzQ4Wk9Kczhj?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제40회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-15",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02RklxN0J4TWdCVTFwLU9HcmdPVVIyNnNQUWhCT0xjOTVOeW1UUE5hMmtwTmIwQ3RKYTdiOVBaWWJvWTdDMUhnby1aaTBmOEpXMnFpbVZNdmgxYnhVTkszM29OSUxGcVZOMXpUV0s2UHZGNFR3?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제40회 국무회의 결과 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-15",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rWDVWbXp3U3N5Q3FqbUxPWl9ZOTNxOEloX002dE55R1RSLVA2dmRfSzRhVUdOaEZjR1VTWi1GT1lqWDJsZWhmRXg5NjdseTEwMDVQQkU5QWRkaUxsWGx5dFFvWTVabFBBRUR4bDF3NkpBc282?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제40회 국무회의 결과 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-16",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OR2ZWRVlMdDQ3Vmo0S3c5SUxKWlk5ZXpmZEtLbHo5V1RCN09Oa2oyX1YyclVIX0ZoVU1PTmUyY3gtd0dWeVp4eGFkaFNiM1ZCVDYtdEV1RktYMlBNNHhrRUk2Q3cxbXlFek5NWnZ1MDEwRndLNllr?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제41회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-22",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PZ3FKbW9IbzR4SmhvS1ZjTEpXV3JDT185aEdIV1hzSzZmdDZxa1VzX3NXU3dMLXdrQ3lrV3FEQjZRN0p4SmxmTFYtano4eGo3bzVwa0FJLTF5SWgxTDRGbGNuc3JDeDRCZjNKY0dZZV9pZi1R?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제47회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-03",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDcxQkxWYmRPNXVOQURQTnBMNzlzVmp4cUtRLWkzRkJ1RkFFdTdYU3pCWEdMcVl1TkFXUEJIUVNncklyUTE1VEdTX1BlWW9nVlFjTGNMNFRvRHMwYkhKVEFOTjB4QmthamM0SUxpcFVobEowT0lWTjJUbm5qM2dYU082OURLenBlSWN0WEhELTZBQQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제48회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-10",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUYjZodWxMMVh6YjlvSmZxdjFhbmpuYTBOZzh1UUYxS0VQeTFkVnJXdmlPcEptMFFPSWF6em1PdG9xX282dDhNejJZdldBTW8xQm11engwTl94R3ZvTnM5ZzYzZ1E2MG43dFBZWFpHQmUyVV9B?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제49회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmh4bjJzLVl6MzhxZEc2c1daRC1aNWpVS1NPRklXcjJ0a08wZmV3dGlVYTRzZVBFM1U2Wld3ZW5lMmczQnFfR2RoTVpGMFpkT29OVC1CNjlOSlpYVVRuMWd1d1JpOTFKMXhOWEsxSXJqajUxM09DLWJ5NTJ1akJuQm1qdGJla2hWOUhuSy1yNlhfUQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제50회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kd29tUDY4OE8xYmkya1k2Rllab19nTC1jTkg4bFhEdEZRcldEd2stZGJIXzRpVXA2YXQzUjVqWS1oVTlFeDZ0amlzTVZ6QWdjMGp5ZmdGdm11S1lJMmdfenN2Y1E2UDJnWm1ncUFZUXdOVmVq?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제51회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWlXTkRCOHVldVh2Mk5WaXBvRWNFWENBbERJNUZFSUNwYThIcVVDeXZlcVJ2M2VQNnpsdzVXaUpDMUFZTXhFZ2dKZVZYMmkxMU1RQlhmVVZQdG5OMHdVVWZ1Nl9DeE9tQ1Ruc1FDUHVtYVJyaTlocWN6enEtU0w3T1dkRVQxRm1URWoyZHptNXpFTnFCaUExV1M3TlFnc0pVcmNocTFhcVNwcWM1akpFUm5fdVROcEJzSUFmSEJVdEFxX25TTmJF?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제51회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82ZWRvdGlvOUZzZUs5Vi1qMWdEVU5NMXRna2lfVmhqZGo2bFVaZm5acHZYT2sybkt3YXpKMHZIQU9UZnJoNGE3MzJUWTBscFF3T2phUFQ1dV9CU01aMjdJczRCQlJrdGJ5SWVjU29SRHRXei1K?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제52회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWUxWHdzZk1pMEZqTElXSVRvbGJka3RyX3lXODZ0Qkl5VEk5bU1vVzQ2VGx1YTA1YVFSUlBlSi1ZZksxU0xvb0VMdUpVZGF0bXI4Vlp2WDV2ZkRjVlpNTXZHblEycEF6eHdVY0RwWTAybUZjY2lxWFNWWW92eWtlQ0luOURRdzIyencycmJyRzdkUQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "제53회 국무회의 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15MG5Cbm1LdmVVQ25QM0lVOTNEUUYyQXY5SDMwM2FYRTZTcVpMNmQtX2cwaWNjU0h0OVQtR2dJQjJsM19sWDFRb0FvcEs1RmNfVTUxOXpqYkJIU2YteUp4aTNuQlBUTGc4UHNDN1JJcm9WZ1lO?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-08-11T17:15:19+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-08-26T04:46:27+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        },
+        {
+          "updatedAt": "2026-09-01T22:26:14+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 3
+        },
+        {
+          "updatedAt": "2026-09-08T18:01:11+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 4
+        },
+        {
+          "updatedAt": "2026-09-11T18:03:59+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 5
+        },
+        {
+          "updatedAt": "2026-09-15T15:36:48+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 6
+        },
+        {
+          "updatedAt": "2026-09-17T15:35:28+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 7
+        },
+        {
+          "updatedAt": "2026-09-19T01:17:45+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 8
+        },
+        {
+          "updatedAt": "2026-09-22T18:49:45+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 9
+        },
+        {
+          "updatedAt": "2026-11-03T18:57:31+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 10
+        },
+        {
+          "updatedAt": "2026-11-11T08:40:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 11
+        },
+        {
+          "updatedAt": "2026-11-18T03:23:38+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 12
+        },
+        {
+          "updatedAt": "2026-11-25T02:27:27+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 13
+        },
+        {
+          "updatedAt": "2026-12-01T21:07:35+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 14
+        },
+        {
+          "updatedAt": "2026-12-02T20:13:37+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 15
+        },
+        {
+          "updatedAt": "2026-12-08T23:11:16+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 16
+        },
+        {
+          "updatedAt": "2026-12-15T20:18:36+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 17
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "278380188e956ca19c9675fbd90abad5f4a73d87a05b18743c51f4a09875eb7e"
+    },
+    {
+      "id": "20261204-DP-41568223-3732",
+      "title": "2027년 국방예산 72조 6559억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-04T11:09:48+09:00",
+      "publishedAt": "2026-12-04T11:09:48+09:00",
+      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "2027년 국방예산 72조 6559억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2027년 국방예산 72조 6559억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb2theE1KNE1WMzhDQnRZYWNIWURrek5IZ2w3dWFGZV9CczVDY1Z0M2hnWl9VMm8wRjhnT040LTIzNG5LTUQ5X0lCY0F3YVZMOGpTRUw2MExFeGlPSWRNd0RWQlh1enBvQzRJaXJURkIwUXhSU0tJTUZwZnNEN21PM2FLYVR1SlB3N1ow?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2027 국방예산 72조 6559억 원 확정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUy1oV0N4elU0NG8wODZrRVVNVk1FUUZJOWpZMDFRcFV6cXJiUFNpV09jMzlXUW1pVGdqUUZNZnJTbEYtdWhTektTN3ExQ2VQaEZ0azBFcnFsQ05ZMFhrVG9udmVZdGptWDBzT0Vn?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-15T20:18:36+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "41568223388ef49828304b16ab952bd1d224d47996c82100e96164e3b25e6fa8"
+    },
+    {
+      "id": "20261215-DP-952584D6-4021",
+      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T12:10:00+09:00",
+      "publishedAt": "2026-12-15T12:10:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVpOM0hSNnozdkNUb3BHLWttR1FfWXdtNy1hUjZLWVBDWjNESTVVblh4ZDNNYXJVMjJ3RmFWUkZtRzZiLXBwQlRSM1dzREtjR0J1VEo2dW4wS1pJakpxUk9Sa25XZnRwVUlDLXB0SzNnUkdYTW5LMlB2U25iY25hSFZqclV3ejBjT05kek1oZExWZw?oc=5",
+          "official": true
         }
       ],
       "revisionHistory": [],
@@ -1293,7 +2581,1061 @@
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "7c35d7a503a9b12b69c9c4e9362fdfd1409c99c62c91c9f97071f19489fcd14f"
+      "contentHash": "952584d6353c2c6ec553f1efc7fa129356a454dc8d392b08fcde79c3f5ae02bf"
+    },
+    {
+      "id": "20261215-DP-09C1BAA5-4022",
+      "title": "개정 가맹사업법 시행 앞두고 법제처, 가맹점사업자와 권익 보호 해법 머리 맞대 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T16:46:41+09:00",
+      "publishedAt": "2026-12-15T16:46:41+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "개정 가맹사업법 시행 앞두고 법제처, 가맹점사업자와 권익 보호 해법 머리 맞대 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "개정 가맹사업법 시행 앞두고 법제처, 가맹점사업자와 권익 보호 해법 머리 맞대 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmdVYjBSRHYwZ0FfM3FlUWVmaXAwY0pJRWt4Zi1NWm1oSzZMVWRzenJsUEFwMWJGYVplRVVQVUpidjIzc1owRktBcU9YU2ZoaHZDd3RXZV8wbEpmRjBLU0pnMW5sSkJBYzR6YnJXaWxIUFhQQzJCOXFGYm9jMnhuMXVzNXRVRWRuQVFwbE9VU2JOdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "09c1baa56d4fc3f1412cc509c06517f622779481a1ba4885262492763a6f8b36"
+    },
+    {
+      "id": "20261215-DP-F870DF8E-4023",
+      "title": "[설명자료] 현재 평가 및 대입제도에 대한 공론화 과정 중에 있으며, 확정된 사항은 없습니다 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T16:46:29+09:00",
+      "publishedAt": "2026-12-15T16:46:29+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "[설명자료] 현재 평가 및 대입제도에 대한 공론화 과정 중에 있으며, 확정된 사항은 없습니다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[설명자료] 현재 평가 및 대입제도에 대한 공론화 과정 중에 있으며, 확정된 사항은 없습니다 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXZhdTk3WTY3WDdITjFuQXRoSjlfS3ZGZFVXMkYtNzBVZ1AtMi1SMS13Z0ludUFSYWRhSkhXelVucmtDTmYyaGdHeFh3c3JwcUlnQlVmWlROUUF4b3pBbW8zcGJBeXR3N1N1ZWpqR0c3elA4d2FhUGk1a2FGRk95RlFVMjFCOUg5bDRrQzdYbmNMdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f870df8e783366b6a4d3fd1669a27d2c8354bd083ae77e11450995236b08d9d6"
+    },
+    {
+      "id": "20261215-DP-60CABC82-4024",
+      "title": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T12:00:00+09:00",
+      "publishedAt": "2026-12-15T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbHFUVy1YRnhNM01pcEFtSXZvMElnNkxQRXVqMEliUTZzNTFoNWRDeFdNeU44OXVLd0NBS2JiSkotaXU1MnFoS3VtbDEwdzVoVURiLWZMQnVhbWU0YmVXbVJqd3JrRzVkdkJvMERBZnBZRTZGQUVSeDhTazlmaTBmV21nNzNoY0dtdENLWUlaX1NhanY5WC1UR2xvTU9TWFoybk9aU1dsUUQ4RUNadEJRVjh2VjZGSkh6c05fNDlOdGVsemdObV9rWGY0cDlLLXhxSnUwamoyOXI5Tk1vVEJPY3FBNWYwMDJWVGNHVjQ0V3JwMm5tRVpTUzltekp3dk1qVjlCOGlfNTFSX2NpblB5cw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "60cabc82f1d407b5e5c5c3f3e05e17031e0b0f454c4e9a3bbe001366dedd4856"
+    },
+    {
+      "id": "20261215-DP-55E3BD4B-4025",
+      "title": "해외 직구 후 환불 문의, 국내대리인 지정으로 더 편리하게 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T18:33:02+09:00",
+      "publishedAt": "2026-12-15T18:33:02+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "해외 직구 후 환불 문의, 국내대리인 지정으로 더 편리하게 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "해외 직구 후 환불 문의, 국내대리인 지정으로 더 편리하게 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0FYbE5hMkpLMWt5RmYtU1VXclBDeEJRQVVRdkQyUVE5TXpvdDIzZ2NELUZxNzh5ZFFSRFRzLVhkNkNkQjQ1bU0zOUdYZVAxVk9rT0NxdkJrczB3VkVqVDhXSlQ0cWY3aFZ6U0t4RTRQUHRVRDRXNWk3WnB6MzBULWpRVTYyWlJJcE1qbXlVWWZmS2ZhSXlYdThn?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "55e3bd4ba0356b9bffeb07115362389b24c7888bed9596b68455d50fecd3ac78"
+    },
+    {
+      "id": "20261215-DP-B7E689D8-4026",
+      "title": "2040년까지 온실가스 최대 80% 감축…탈탄소·에너지 대전환 추진 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T15:11:15+09:00",
+      "publishedAt": "2026-12-15T15:11:15+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "2040년까지 온실가스 최대 80% 감축…탈탄소·에너지 대전환 추진 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2040년까지 온실가스 최대 80% 감축…탈탄소·에너지 대전환 추진 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lU1Y0dXc0ZGczTFdidjhTQ3pwT1BGbjhHejlmLVNZa0NHeGV5cl9HQXhjYkExZlVKS2JzSVk1WmJabXZ2X0ZLOVVCTEJ5Tmg3SkpmaFhhcGlrY2h1TnZCQzJMRXY5UklQU19NOQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b7e689d877473530032a869b13e325b1f6b05e54672784478542c35e91ff13c0"
+    },
+    {
+      "id": "20261215-DP-15818D4F-4027",
+      "title": "2025년 퇴직연금통계 결과 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T12:18:55+09:00",
+      "publishedAt": "2026-12-15T12:18:55+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "2025년 퇴직연금통계 결과 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2025년 퇴직연금통계 결과 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHhqQWR6UFpnVUtrYTVrbmxLUEFURFIxTG9MakpOTGJzeldaZ3VLRTBzVzFScmF6c1VqakhVdFJ1Ym9kT1RzY2QzQWpxMUp5cTZMR3RmWWs1YjR6SXVBczlKRENYZE5PR0lzUkpjV0V2LXpydl9EWmpTRU1ZNTdNNExxV1F6bF9jYlFhT0hMMHhyUjAyRm5F?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "15818d4fb7bae18fdd0ea3aa5caa01a606bb7baa20afa3f6be9aa04d3c38a09c"
+    },
+    {
+      "id": "20261215-DP-6814C7BA-4028",
+      "title": "구독료 없는 전국민의 AI '모두의 AI' 출시 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T10:42:44+09:00",
+      "publishedAt": "2026-12-15T10:42:44+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "구독료 없는 전국민의 AI '모두의 AI' 출시 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "구독료 없는 전국민의 AI '모두의 AI' 출시 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qOXZGMnlnUWRBZ3UzU0VFM25MNGdvcjJlMFVBYmF3LWctdXBha21YR3JiNXUyQ2J6d3NHeFh4bi1zdE1Xa1hOQTVKM0hDNmR5R2VSeGh4SHJZdU10QTduTEJLS2FUQm5Fc0dHdkxn?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6814c7baff198efd165b050fa7be91e68ca799c706f1b20b70a91202fe241ebe"
+    },
+    {
+      "id": "20261215-DP-B9A2AB1B-4029",
+      "title": "중소기업이라면 알아두어야 할 지방세 감면 혜택! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T15:48:40+09:00",
+      "publishedAt": "2026-12-15T15:48:40+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "중소기업이라면 알아두어야 할 지방세 감면 혜택! - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "중소기업이라면 알아두어야 할 지방세 감면 혜택! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKbmhHUWstdVg3OEdhWHA4STVGbDQxRmgzZnBrWXYxQ1dqeUhhaGZZVTR6bllVUGJacFdnRTdxdWpFRHUwUkFRbE5KV3JJYUtsTzVCMXVQSlNsWkhodkE4YmdmdUc3MXA5QjNVNWhB?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b9a2ab1b0cff5f1e1cc74b5458c76155b52457181be27b7f8cbb5e71166df370"
+    },
+    {
+      "id": "20261215-DP-4468EB2D-4030",
+      "title": "소방특사경 전담팀 단계적 구성…수사 전문성 높인다 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T14:49:25+09:00",
+      "publishedAt": "2026-12-15T14:49:25+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "소방특사경 전담팀 단계적 구성…수사 전문성 높인다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "소방특사경 전담팀 단계적 구성…수사 전문성 높인다 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OVWFVMkJFRVNfb1AxNXFKcmZ3STlvbENqNHVoS3lXRHhITUs5Um80cEtUbU92eExTNUtzT1V0akdxZFZtbjVkV2FMWjQ0Ny1tU0s5STF3bHBGQ3BaYmxqNXlHM1FPLWxoNlpTVQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "4468eb2d87e8ec3beeeea2b25fc683f4ce638af56b6e105a7c318a87ec34b402"
+    },
+    {
+      "id": "20261214-DP-1CC1B10C-4031",
+      "title": "4시간 근무하는 날, 쉬는 시간 없이 바로 퇴근해도 될까요? - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T02:24:18+09:00",
+      "publishedAt": "2026-12-14T02:24:18+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "4시간 근무하는 날, 쉬는 시간 없이 바로 퇴근해도 될까요? - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "4시간 근무하는 날, 쉬는 시간 없이 바로 퇴근해도 될까요? - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WRFZEaVBlbmtkUDNMbExGamtCR1lNNnktSmgyWjFfSG9uU2x4dk90YzBPQnplSk9nS3VmbWNCczJlcVJjYkRSMjJaZTllRWlWY0hXT0dDeDdYcld6OVdkZUhBc21UbXJVTWRtbVJ3?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "1cc1b10cf3889651ece21f4e80869ec4abd7109304a98f794a04a5851e2a1d29"
+    },
+    {
+      "id": "20261215-DP-223A8809-4032",
+      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T12:10:00+09:00",
+      "publishedAt": "2026-12-15T12:10:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0dybkVzWnA2WGdSbnZMSU96N2RZT0JGR2dMYmJoSFZfa3dsRkVkMHg1R2hwaWY3UjVyYmxyVDhMWmdEaDQ4ajBDdmxFX28xVllqYWM1WkNYbmtic2F3eUoxR0hNZnppZDVadER4S0U5TXlrVkF6djEwWFptY2lTcllQcmc5V3M1RzVuMXZsb204QQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "223a8809e02d8d84ae67f7586d5e339be585498d7d56f83cdd774405008fd568"
+    },
+    {
+      "id": "20261215-DP-1F9DDA42-4033",
+      "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T12:10:00+09:00",
+      "publishedAt": "2026-12-15T12:10:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlQwNGwwai1UbzRLRDFid3ZkQzM1eFNTM3hyQUJzMUVoRTVEamlUQllsOFIzWDFISEVvTVQ0U2JrMlUwWi1lVHNJV3pYNVlhNkdnLTFBUVZhakFFNHdON1o0aTN5aVRDRkZMcnh6dW11OXpNdjdxY3h1U2ZKd0x4eHV4bkg1Zm9wLTUwN0x0M25kQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "1f9dda4284874688a0743ff03f2c4ea1d420f5ab3fbe9939a823a6fc1f561cef"
+    },
+    {
+      "id": "20261214-DP-66D6C356-4034",
+      "title": "교육부, 하반기 진로체험 인증기관 351개 선정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T12:10:00+09:00",
+      "publishedAt": "2026-12-14T12:10:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "교육부, 하반기 진로체험 인증기관 351개 선정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "교육부, 하반기 진로체험 인증기관 351개 선정 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDAwMWlhb0p3WnhMeGlDT1dQOXlQOGU3ekR0QWNLd3FJejZSQk5QeExUcXR0Q21WTjBMeFRVYndVRU9rakRMS3kxWUpTdnJ5MG5qb2Y2NlVuQzhRaWxsUXMwRUs5RGFMYlZZcFkzcV91U1I5a0RyZjlkSXZMSDBqQ2dzYWZpeUlHc1A0RVZaQjlLUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "66d6c3561b277f22e062851d1e68ab9d31f873d4d924914165d1590078f9aa0a"
+    },
+    {
+      "id": "20261214-DP-F25A6D8E-4035",
+      "title": "해양수산부, 한국해양교통안전공단과 서해권역 공영항로 위탁운영 계약 체결 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T11:00:00+09:00",
+      "publishedAt": "2026-12-14T11:00:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "해양수산부, 한국해양교통안전공단과 서해권역 공영항로 위탁운영 계약 체결 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "해양수산부, 한국해양교통안전공단과 서해권역 공영항로 위탁운영 계약 체결 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeXVybFZVcU1vNUdkQ0szTjBJWWNzX0NFS3ZaTVRheHRzQWJQTk8xR1pYb1FlY0FWZG96b1Jid2RJaDN1c09kRm13VTdQWi12YnJnb0lWT0xuajdXblVuZE1yaGphQTNsVVNsYk82eExVTmRIczhvd1c3bThoMlVkQ3g2c0J6S1R4akdJeER3LUk5VUIteHVqNTlxaG1KbWY2d2xPM3d6cUtYcEZpbzBydHZmc2NqcjJwekRBOUc2YUltUHROam5jSFE1QUQxSHBYREx0ZTRmWXpVZkQ0NzF2dkd5RXhzdjlHd3VXdDFMbw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f25a6d8ef973288f739645c9b98fbdf35e7e6331dfc6f6a34116f0d833730306"
+    },
+    {
+      "id": "20261215-DP-FF3A4237-4036",
+      "title": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T14:24:52+09:00",
+      "publishedAt": "2026-12-15T14:24:52+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSjg5VGw0aUNhWjAxVzhpUW4yRUt6UGZpUFpPM1RxYVIzcGpId19KdExPOXZqajdzcGJuVTNoSzYzRzVEZ1I5MW1LR1ZEejNfYnFISkUxc1ZTaG83dk5LYUE1RWs5NldMb2JpLQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "ff3a4237f9cc8cfa48d2c1b4933b8e46b8316fb7811b71c62e901a2fae8af7ed"
+    },
+    {
+      "id": "20261214-DP-E88F4104-4037",
+      "title": "방위사업청, NATO 표준 사격계산 소프트웨어(S4) 참여 기반 마련 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T12:29:49+09:00",
+      "publishedAt": "2026-12-14T12:29:49+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "방위사업청, NATO 표준 사격계산 소프트웨어(S4) 참여 기반 마련 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "방위사업청, NATO 표준 사격계산 소프트웨어(S4) 참여 기반 마련 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3BqM1ZOTlYzYTZHdWYtWTlDOGxhRXhYbXBnRmNtODloSDRiVmdSOE5KZVRaOFh5Zk1ZZGtLaDJRaVJkTkp3aFdVTkFwa0E5WnhiU3phN1RTbEJ1THFzRWt4c05tQjQ2WHdGRnJfYUVMMFdWQmw0MlBoV25vNjZpdFFyUXU0dHdGM1R6amFyTF9QUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e88f410408fdbf314fd02a4e11716105bfc4738b4308fd688532d285a1c56b40"
+    },
+    {
+      "id": "20261214-DP-D03B101B-4038",
+      "title": "5단계 두뇌한국(BK)21 사업 기본계획 시안 공청회 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T12:10:00+09:00",
+      "publishedAt": "2026-12-14T12:10:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "5단계 두뇌한국(BK)21 사업 기본계획 시안 공청회 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "5단계 두뇌한국(BK)21 사업 기본계획 시안 공청회 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3FXMUFiWm5XOHJ0eWwxUzcyLTNaNDgxRXI2Y1V6dG0zQ2FGbzFXQk1tOERhMTdtNjB0SnpURk42Nzd3anNYNExFSldfb3lLaXRNaklBUzlBa3NfNzVLRS10WHhBQ0ZQMG43ZUI3NW1hN0pBd09pQlNHV1ZVWjUtNlVNS2lWS2x5QTRBT3lYdWxPQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d03b101b87221e491bb347299373ea1d211563649872f805cb5c7420636c418e"
+    },
+    {
+      "id": "20261214-DP-86F4C8AA-4039",
+      "title": "새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요. - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T12:13:00+09:00",
+      "publishedAt": "2026-12-14T12:13:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-15T20:18:36+09:00",
+      "summary": "새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요.",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요. - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSGNCdFpvV210bE5ORjNrbHVCenpQN2pxTnlRSURGdzIwQ01MU000XzdXYnRaQ1ZEMDJJbEZPYXVHZE1IamU0bnFDUC1xZmNhQmthc1lYdEU0X1RERnVGV0pYbFJuRmhzMkdfWk13UGlUMFk5T2ZnREN2Xzd4UW0za0ZYdjZDVFlJeFRPUFNHN2Z2UQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "86f4c8aa6e76d1034f21e213b2b809de9f26f0a762928a06129807e5f4b00fd0"
+    },
+    {
+      "id": "20261117-FR-DD8A3E7F-3189",
+      "title": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-17T08:12:29+09:00",
+      "publishedAt": "2026-11-17T08:12:29+09:00",
+      "firstCollectedAt": "2026-11-17T09:59:41+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DNUJackJUT1hJbmhoQzVnV0h4UXpKREdsZzhWbmVrZFhMaVllOUNHYTUycXo2QTRiSVpFYVVTRjc3Tzk2dThpREJOSnc5THhJUzhiNzBwQVc4YXI2SFloWnY4LXRZbVNsR1RpbEtoMzlaekRzSGV3amJn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "공항 출발 행사 (서울공항) - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LempuSmNJM3MtMUVsd2dNYjJlWmhOMzBPeXVxV21nMmN2OG91Z2ZscU13ZnZraXdOVDJRX3VyWEg0R1gyd21fZDFGeGVKR1lGazhVWGNGN2NtSzRpZW5pQWU4eFYxcTdy?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-14T22:48:26+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "dd8a3e7f7b482083f0c0d6307850c760e20d198c325309675e1e802ffa5d31a6"
+    },
+    {
+      "id": "20261214-FR-08E9ECFE-4014",
+      "title": "마이스터건설㈜, 하도급대금 미지급행위 제재 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국제제재",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T12:00:00+09:00",
+      "publishedAt": "2026-12-14T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "마이스터건설㈜, 하도급대금 미지급행위 제재 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "마이스터건설㈜, 하도급대금 미지급행위 제재 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdktLWWJYalFjbE1Mb1FKZENUeDBtdHB5YWNOQTdPUm43dzlJNkJkbDZacW9Qclgtdk9iRmtCWHk5UXFDU1BhRUE5VGlmM2JtRjdzNTBOUm9qdHZ2YUdKTG4zZDJKaVNNcjFGTjc5d1FOQ0Y4bl9JWEE4ZkMwaWlZS0YxalcwMERwM2Jhbnh6NHp1UQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "08e9ecfea26ed8e2b2ff88176b038dbfcd7520ba41ebf1a9ceb2e6140e60ec79"
+    },
+    {
+      "id": "20261214-FR-F710757D-4015",
+      "title": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T08:46:07+09:00",
+      "publishedAt": "2026-12-14T08:46:07+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVzVWUnRkZTh0TkZJS3hWU0FxQTRmUEVacVhBQXJIakdsWmJyRlpEcnNRc3FIazMtb202RWdyOS1TV0FHMG1INmw5a29CZnZwbDZCT3lBMFhQTUVzRG5WNmNMWnhIbkNSdnNfVXBpYUdCOUZX?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f710757da57d677e1127cd49727e658d2daf49ed40fdb59e8d3df903ba3388b0"
+    },
+    {
+      "id": "20261214-DP-EEB3E1F7-4016",
+      "title": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T16:19:01+09:00",
+      "publishedAt": "2026-12-14T16:19:01+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZVJRVFZaY2l6c3ZDclMtaThBWC1Gd1hlekktRDBGRTI4VHd3WHRhRnctWkVwU0JYaktvQ01RU1RkaFI0WVRfbjZfdElQS04tdmRuWF9YeFhtWlltMnZpZDZNSDdXM1VlOERSVg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "eeb3e1f724b05dfdbe130f4ef1f34641168fc6980438d925c19d510868f34dc4"
+    },
+    {
+      "id": "20261214-FR-EFAEEC51-4017",
+      "title": "세계 성장과 번영 위한 '대체불가 파트너'로 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T09:21:57+09:00",
+      "publishedAt": "2026-12-14T09:21:57+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "세계 성장과 번영 위한 '대체불가 파트너'로 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "세계 성장과 번영 위한 '대체불가 파트너'로 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SZE1kbUhPbFBRNmd1aUdid1lXRXNpcTlMYVVjalR1clJpM0hlT2JQR3NMV2NReFBQWmprVlJlS1lsbzNGclByOWwxZWd3NzJWU1pjb1ZQRDlSa284VmU2RmE5d1YtdXVVWWx2Rm5R?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "efaeec51a4b2e86a854ae60965a87eb2a5768416213a7557fd287c0e22fd19e1"
+    },
+    {
+      "id": "20261212-DP-5152F376-4018",
+      "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\" - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-12T00:19:56+09:00",
+      "publishedAt": "2026-12-12T00:19:56+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\" 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\" - 대한민국 정책브리핑",
+          "date": "2026-12-12",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKd2VLOGttNzA5cFNaN3pVXzR5T1lqMkRneXBvUUYtajdZaFYzNlozWC00M2hvWGJ5RWxCblpsNmdrRjdKQUdzSzlWYWw0SHhYdUJSQ0hWbnQxTm1MRzBEZmpVU0RuaXNaOUduYg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5152f3767d49fa654370c07b0e52e95bae9834845e695e7802d5486062e6e961"
+    },
+    {
+      "id": "20261214-FR-3325206D-4019",
+      "title": "한-인도 우주협력 본격화…2032년 달 착륙선 발사 기술협력 추진 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-14T17:35:13+09:00",
+      "publishedAt": "2026-12-14T17:35:13+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "한-인도 우주협력 본격화…2032년 달 착륙선 발사 기술협력 추진 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-인도 우주협력 본격화…2032년 달 착륙선 발사 기술협력 추진 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43bDhZbGhtenFZcGZVRGVUYmI5b2EyRGRwRF9SZ2tscUItd0ZtV1Y2QkRWUUV1MkdUU1MxTmdpV0d3aXRDU2VxN28wSUlxQUllZWZ4WkViZWc5UkhXZHZYazhud3ZFTUdkWVhycQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "3325206d69b3d879d08ca9987e906e94f97f5ba504273d8596a8c827cb72a9df"
+    },
+    {
+      "id": "20261214-DP-B0957816-4020",
+      "title": "이 대통령, 한준호 임명안 재가…국회 청문보고서 채택 4시간만 - 중앙일보",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 국회",
+        "중앙일보"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-12-14T14:14:59+09:00",
+      "publishedAt": "2026-12-14T14:14:59+09:00",
+      "firstCollectedAt": "2026-12-14T22:48:26+09:00",
+      "updatedAt": "2026-12-14T22:48:26+09:00",
+      "summary": "이 대통령, 한준호 임명안 재가…국회 청문보고서 채택 4시간만 중앙일보",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "중앙일보",
+          "title": "이 대통령, 한준호 임명안 재가…국회 청문보고서 채택 4시간만 - 중앙일보",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sczdyR0ctcGRVRWJFQlpKVy1vS1lYYlZWS19BRURCelFlcEVodEp1RU4yTUF3ckV5SUNPZjkxeEFrM1J1WGdCMUtqWVp0aVJ3RnRvRXVR?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b095781625d3c7201c9cd2aeb2e47faa4b39b42494f53f4e2ef10c034693633b"
     },
     {
       "id": "20261214-DP-3D525F88-3999",
@@ -1579,46 +3921,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "76bb78a5fdc80e1b8b72e90337fb27ab7c60f1bf0de65ccb4c589f848759ed77"
-    },
-    {
-      "id": "20261214-DP-88508002-4006",
-      "title": "지식재산처, 소비자가 직접 신청하는 「위조상품 확인 서비스」 시행 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-14T10:06:38+09:00",
-      "publishedAt": "2026-12-14T10:06:38+09:00",
-      "firstCollectedAt": "2026-12-14T22:48:25+09:00",
-      "updatedAt": "2026-12-14T22:48:25+09:00",
-      "summary": "지식재산처, 소비자가 직접 신청하는 「위조상품 확인 서비스」 시행 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "지식재산처, 소비자가 직접 신청하는 「위조상품 확인 서비스」 시행 - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWU1sXzBMam1tSnBPeU1BblYyanhpZGd4bU5uV3N1MmRxTC1WQXQ1SUdZeXkwYjdHMVZJTjVxSzFNM2Zob3YwdzNFMUcyWDA5Y25nUVY0d0FpN0ZKSzJieHQ4NWtCOVVRLVJRZGN1UFJHOFdxdGhNdkRVVGtwM0hnWDUzTnpna0hOWGg2ZTZnT1k0Zw?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "8850800274402d5ef297bef7192f002c22650d1caf72a3c8727715823faff89a"
     },
     {
       "id": "20261214-DP-C8D1D9D2-4007",
@@ -9340,239 +11642,6 @@
       "contentHash": "6ad80037ae7738d6d47b41d19e065cfacea935878d51ca7a18bcd6ec9fcdb106"
     },
     {
-      "id": "20260804-DP-27838018-124",
-      "title": "제34회 국무회의 브리핑 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-08-04T16:24:00+09:00",
-      "publishedAt": "2026-08-04T16:24:00+09:00",
-      "firstCollectedAt": "2026-08-05T15:14:55+09:00",
-      "updatedAt": "2026-12-08T23:11:16+09:00",
-      "summary": "제34회 국무회의 브리핑 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제34회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-08-04",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wNW5ad1Z1eHYybDdUbmpmeGZvV0Z1ejM1R21yc2ZvazF1aGdRdFlvVEdudWJiM0ZSSWFQYXdHVGRIRFBwdi1vS1pwU3ZHTDlSU3BQd1ZiT2pkVDgtTWUtcUV4aHYybkY4ZlNaUlBoc0hGcDdh?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제35회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-08-11",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KeDhqdUJfaEFZX3RqX2dTcWV3ZWEwZWxDNEh0OXo2UWFROFBVeWd3OUlfX3VlS0RjMGNBNGRSR25sc0R1TW0yX1AweTNQSDBNZUxiS255UzZmWllkYVBxMjRvSDFCRGVZek5DczJRMm9ZcVg0?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제37회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-08-25",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORTB5T1M4UGlwbnByZ3ZNOS11MTYwV3B6RUdmemdFLUFEUlcwSnUwWWpmME9TV0VkSEMtSXNobERXTl8zU1ZFZ0F6bmp0dmhFZWJ3bXJEZmFMVGxadExfWlJWX1NnLTlicElSZkxIV2g4QkQ0Nm9jLWRDRlNhZ05QaVp6NGFheUJIUk5tb2VTb19Pdw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제38회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-01",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93UlZ6TDBxNFRzRkJ6b2UtMmExbVFEb1N0RHhES3ZDWkRGXzVOczFvZlRqRTF4U2tEWmUxdHNjemVoRlhxSWZaQmc5azBiN3pzeVM5d3VCQTFxUzNMc2JMcThtZk4ySFQ4eGRhTjdsLXlqcHVR?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제39회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-08",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LbVR3ekZiZVFrLUg2Vm95VFFZRnZKVFYxWjFLZF90cWNUOW5BWWNjX3psZEN5Ul9jdlpUQTVIN3ZjS0Y5UmJ5RzlmeWY4ZUxLRW9oTGVXbWw1ek5JOU1QdXVvOUNFYVV6em5PMHVleXd1c1Vv?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제39회 국무회의 결과 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CbFpmSWdTMGV0WE80eXBJcFQzalB3ZlB5R0ZyVE53Snh1alUtdE0zYi1lTDBsRUZHMklNVW5GdEEzaWQxbUlMVXJLenhsVlVXYmo1Wm9xa3paZEFrUUFNeVg0b3ZuclhPVTM1dFRNXzQ4Wk9Kczhj?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제40회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-15",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02RklxN0J4TWdCVTFwLU9HcmdPVVIyNnNQUWhCT0xjOTVOeW1UUE5hMmtwTmIwQ3RKYTdiOVBaWWJvWTdDMUhnby1aaTBmOEpXMnFpbVZNdmgxYnhVTkszM29OSUxGcVZOMXpUV0s2UHZGNFR3?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제40회 국무회의 결과 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-15",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rWDVWbXp3U3N5Q3FqbUxPWl9ZOTNxOEloX002dE55R1RSLVA2dmRfSzRhVUdOaEZjR1VTWi1GT1lqWDJsZWhmRXg5NjdseTEwMDVQQkU5QWRkaUxsWGx5dFFvWTVabFBBRUR4bDF3NkpBc282?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제40회 국무회의 결과 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-16",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OR2ZWRVlMdDQ3Vmo0S3c5SUxKWlk5ZXpmZEtLbHo5V1RCN09Oa2oyX1YyclVIX0ZoVU1PTmUyY3gtd0dWeVp4eGFkaFNiM1ZCVDYtdEV1RktYMlBNNHhrRUk2Q3cxbXlFek5NWnZ1MDEwRndLNllr?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제41회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-22",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PZ3FKbW9IbzR4SmhvS1ZjTEpXV3JDT185aEdIV1hzSzZmdDZxa1VzX3NXU3dMLXdrQ3lrV3FEQjZRN0p4SmxmTFYtano4eGo3bzVwa0FJLTF5SWgxTDRGbGNuc3JDeDRCZjNKY0dZZV9pZi1R?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제47회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-03",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDcxQkxWYmRPNXVOQURQTnBMNzlzVmp4cUtRLWkzRkJ1RkFFdTdYU3pCWEdMcVl1TkFXUEJIUVNncklyUTE1VEdTX1BlWW9nVlFjTGNMNFRvRHMwYkhKVEFOTjB4QmthamM0SUxpcFVobEowT0lWTjJUbm5qM2dYU082OURLenBlSWN0WEhELTZBQQ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제48회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-10",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUYjZodWxMMVh6YjlvSmZxdjFhbmpuYTBOZzh1UUYxS0VQeTFkVnJXdmlPcEptMFFPSWF6em1PdG9xX282dDhNejJZdldBTW8xQm11engwTl94R3ZvTnM5ZzYzZ1E2MG43dFBZWFpHQmUyVV9B?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제49회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmh4bjJzLVl6MzhxZEc2c1daRC1aNWpVS1NPRklXcjJ0a08wZmV3dGlVYTRzZVBFM1U2Wld3ZW5lMmczQnFfR2RoTVpGMFpkT29OVC1CNjlOSlpYVVRuMWd1d1JpOTFKMXhOWEsxSXJqajUxM09DLWJ5NTJ1akJuQm1qdGJla2hWOUhuSy1yNlhfUQ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제50회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kd29tUDY4OE8xYmkya1k2Rllab19nTC1jTkg4bFhEdEZRcldEd2stZGJIXzRpVXA2YXQzUjVqWS1oVTlFeDZ0amlzTVZ6QWdjMGp5ZmdGdm11S1lJMmdfenN2Y1E2UDJnWm1ncUFZUXdOVmVq?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제51회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWlXTkRCOHVldVh2Mk5WaXBvRWNFWENBbERJNUZFSUNwYThIcVVDeXZlcVJ2M2VQNnpsdzVXaUpDMUFZTXhFZ2dKZVZYMmkxMU1RQlhmVVZQdG5OMHdVVWZ1Nl9DeE9tQ1Ruc1FDUHVtYVJyaTlocWN6enEtU0w3T1dkRVQxRm1URWoyZHptNXpFTnFCaUExV1M3TlFnc0pVcmNocTFhcVNwcWM1akpFUm5fdVROcEJzSUFmSEJVdEFxX25TTmJF?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제51회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82ZWRvdGlvOUZzZUs5Vi1qMWdEVU5NMXRna2lfVmhqZGo2bFVaZm5acHZYT2sybkt3YXpKMHZIQU9UZnJoNGE3MzJUWTBscFF3T2phUFQ1dV9CU01aMjdJczRCQlJrdGJ5SWVjU29SRHRXei1K?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "제52회 국무회의 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWUxWHdzZk1pMEZqTElXSVRvbGJka3RyX3lXODZ0Qkl5VEk5bU1vVzQ2VGx1YTA1YVFSUlBlSi1ZZksxU0xvb0VMdUpVZGF0bXI4Vlp2WDV2ZkRjVlpNTXZHblEycEF6eHdVY0RwWTAybUZjY2lxWFNWWW92eWtlQ0luOURRdzIyencycmJyRzdkUQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-08-11T17:15:19+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-08-26T04:46:27+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
-        },
-        {
-          "updatedAt": "2026-09-01T22:26:14+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 3
-        },
-        {
-          "updatedAt": "2026-09-08T18:01:11+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 4
-        },
-        {
-          "updatedAt": "2026-09-11T18:03:59+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 5
-        },
-        {
-          "updatedAt": "2026-09-15T15:36:48+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 6
-        },
-        {
-          "updatedAt": "2026-09-17T15:35:28+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 7
-        },
-        {
-          "updatedAt": "2026-09-19T01:17:45+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 8
-        },
-        {
-          "updatedAt": "2026-09-22T18:49:45+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 9
-        },
-        {
-          "updatedAt": "2026-11-03T18:57:31+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 10
-        },
-        {
-          "updatedAt": "2026-11-11T08:40:10+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 11
-        },
-        {
-          "updatedAt": "2026-11-18T03:23:38+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 12
-        },
-        {
-          "updatedAt": "2026-11-25T02:27:27+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 13
-        },
-        {
-          "updatedAt": "2026-12-01T21:07:35+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 14
-        },
-        {
-          "updatedAt": "2026-12-02T20:13:37+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 15
-        },
-        {
-          "updatedAt": "2026-12-08T23:11:16+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 16
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "278380188e956ca19c9675fbd90abad5f4a73d87a05b18743c51f4a09875eb7e"
-    },
-    {
       "id": "20261124-DP-B8410A44-3457",
       "title": "제50회 국무회의 결과 관련 김성완 대변인 서면 브리핑 - 대한민국 정책브리핑",
       "primaryCategory": "국내 정치",
@@ -15775,46 +17844,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "d2ea99c449857643e2f322b1fda941d4e6a67a84466d32609afe8018279e0b30"
-    },
-    {
-      "id": "20261204-DP-41568223-3732",
-      "title": "2027년 국방예산 72조 6559억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-04T11:09:48+09:00",
-      "publishedAt": "2026-12-04T11:09:48+09:00",
-      "firstCollectedAt": "2026-12-04T17:31:22+09:00",
-      "updatedAt": "2026-12-04T17:31:22+09:00",
-      "summary": "2027년 국방예산 72조 6559억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "2027년 국방예산 72조 6559억 원 확정 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb2theE1KNE1WMzhDQnRZYWNIWURrek5IZ2w3dWFGZV9CczVDY1Z0M2hnWl9VMm8wRjhnT040LTIzNG5LTUQ5X0lCY0F3YVZMOGpTRUw2MExFeGlPSWRNd0RWQlh1enBvQzRJaXJURkIwUXhSU0tJTUZwZnNEN21PM2FLYVR1SlB3N1ow?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "41568223388ef49828304b16ab952bd1d224d47996c82100e96164e3b25e6fa8"
     },
     {
       "id": "20261203-DP-5E1ED4A7-3733",
