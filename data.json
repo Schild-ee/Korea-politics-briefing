@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-17T01:16:09+09:00",
-    "nextScheduledUpdate": "2026-12-17T01:46:09+09:00",
+    "lastSuccessfulUpdate": "2026-12-17T08:12:51+09:00",
+    "nextScheduledUpdate": "2026-12-17T08:42:51+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-17T01:15:50+09:00",
-      "finishedAt": "2026-12-17T01:16:09+09:00",
+      "startedAt": "2026-12-17T08:12:41+09:00",
+      "finishedAt": "2026-12-17T08:12:51+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 80,
-      "duplicates": 54,
-      "rejected": 117,
-      "rejectedByDate": 112,
+      "acceptedCandidates": 82,
+      "duplicates": 72,
+      "rejected": 114,
+      "rejectedByDate": 109,
       "rejectedByRelevance": 5,
       "rejectedAsCommentary": 0,
-      "newIssues": 24,
-      "updatedIssues": 5,
+      "newIssues": 12,
+      "updatedIssues": 2,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -64,6 +64,596 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261119-FR-FF76BAFD-3331",
+      "title": "한·중국 정상회담 - 대한민국 청와대",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [
+        "중국"
+      ],
+      "institutions": [
+        "대한민국 청와대"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-19T05:11:20+09:00",
+      "publishedAt": "2026-11-19T05:11:20+09:00",
+      "firstCollectedAt": "2026-11-21T01:00:22+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "한·중국 정상회담 대한민국 청와대",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 청와대",
+          "title": "한·중국 정상회담 - 대한민국 청와대",
+          "date": "2026-11-19",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aZ3pBZnp4Q2pGcHNsRmVFU2ZHY0Jtc3RvQWZwdk1FQUxrQjk1RnBrMHA0OVRhdXBYNHNJbm1ZSDU1cnNiQ2ljNldrN21WME05TzhjV1ZkX282UGdxblctVEdYaw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 청와대",
+          "title": "한·영국 정상회담 - 대한민국 청와대",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83Vm0yVGhTQWZFS1FRUUlYbWVWOVF4c1psWkRKM09ia0NQUWxGQk0xSlI3VVF1YzFLdmx4N3RyVVRSQ2x1S01jeHpfSldQbGVkRlpLT295QTU4MEk4Mkh1cnM1NA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-17T08:12:42+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "ff76bafda5fe9c1383000cefdc8aeeeb514e1ade745dc830fbdd90201d8072c0"
+    },
+    {
+      "id": "20261217-FR-E62FEAF1-4129",
+      "title": "한·캐나다 정상회담 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-17T06:11:15+09:00",
+      "publishedAt": "2026-12-17T06:11:15+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "한·캐나다 정상회담 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·캐나다 정상회담 - 대한민국 정책브리핑",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjNlEtdUFkS2ZNeno2eDlKSlU4OW5uRHlsY1MxWTBlNGJDaEJDUk9nQkVGTVJ6SFVvdTM1QW8xX1NWemFuVUtYeWZrXzJKcUtJU1lOQTVhd1VBMjc4bndJZXd1Y0s5NzEzYmc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e62feaf1058d459387363b52418133443a31999317df8ee44b3f3df376137f08"
+    },
+    {
+      "id": "20261215-FR-4F389219-4130",
+      "title": "정상회의 3세션 및 폐회식 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T17:00:00+09:00",
+      "publishedAt": "2026-12-15T17:00:00+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "정상회의 3세션 및 폐회식 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "정상회의 3세션 및 폐회식 - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zbEt2am5PZlVVVTRjSWY5TWNWM19ackU5S0JxQ3BxdFpHMmNmNW1oSGUtZ3V1TXlncEllVUE3MkhzVUdZSWF1c3Q4RVZ4RHBKbjdBYmlEY3d4RDJzZ3UyMGo2RTZPd0pBQUE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "4f3892191deb8a1f124212cbbb69fff4c9e236348e2e810d983f0815c67ae311"
+    },
+    {
+      "id": "20261216-DP-3CADBCCA-4131",
+      "title": "트럼프 대통령 주최 G20 정상회의 만찬 참석 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-16T20:11:07+09:00",
+      "publishedAt": "2026-12-16T20:11:07+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "트럼프 대통령 주최 G20 정상회의 만찬 참석 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "트럼프 대통령 주최 G20 정상회의 만찬 참석 - 대한민국 정책브리핑",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03bWdmRzdtd3BfUW9MYk4wUzZRcENlWHdHSkhTdjJCUWEwODdiQUlGU1NuLU5PRHE2azJsYzJ1ZG1aQnBOd1I0MUdUNXAxRlpqUzhXaHh6RmczcjVybldydjBqeWhSYjBYUXc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "3cadbcca2bb9550d4e3d3b47e9726dfae35f47ffad37e6dba8e674a8378a8645"
+    },
+    {
+      "id": "20261217-DP-0EC11379-4132",
+      "title": "이탈리아 '조르자 멜로니' 총리 약식회담 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-17T05:48:45+09:00",
+      "publishedAt": "2026-12-17T05:48:45+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "이탈리아 '조르자 멜로니' 총리 약식회담 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "이탈리아 '조르자 멜로니' 총리 약식회담 - 대한민국 정책브리핑",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQTdiSDFzOVdGaThLTHozQ3BiYkJhZzJnYXF2TFRuMm9QaEdTOXpRNjFmUl8zdWN0OEZsNGxxdl9Na0x6N3hhcHA3TF9PZG1vU3k2WG84bTFtRWxZSmFPU0JEQTVxZ0c1SlE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0ec11379c6cb3eee53ecece8777cf7c8547e43d4d60621d89ca1fa3b1fea6838"
+    },
+    {
+      "id": "20261216-FR-62170125-4133",
+      "title": "G20을 다시 위대하게 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "다자외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-16T15:37:37+09:00",
+      "publishedAt": "2026-12-16T15:37:37+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "G20을 다시 위대하게 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "G20을 다시 위대하게 - 대한민국 정책브리핑",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16dlEyTFZNbjJaU2JfQUI0dWMtd01Cd2F2VWhteUVSQWtoNVFjYVNtbHFCbHRkLVh0aFNORTVQUU5nUDlaNGJib2NtTnQ0TlJZRnJTYk9mcUFjSlp2NzQ4QTIweVFEeVNLb3I0?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "62170125a6b4e34cd4b9af398e79e59d5ffbb897fa89ac6af525adc42b1b634a"
+    },
+    {
+      "id": "20261217-DP-25AC9D42-4134",
+      "title": "우즈벡키스탄 '샤브카트 미르지요예프' 대통령 조우 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-17T05:48:45+09:00",
+      "publishedAt": "2026-12-17T05:48:45+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "우즈벡키스탄 '샤브카트 미르지요예프' 대통령 조우 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "우즈벡키스탄 '샤브카트 미르지요예프' 대통령 조우 - 대한민국 정책브리핑",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fNVNna1NqRzFINTdqYk15MkZyOHdJRVhMRnhVanByZWxTVWRRbUhLNzRJdUlHSmNhWmVHQW1YYWVZOHUxOXBoZjJ6MFUzY05hRWNTaDNZWmd6U3ZpcFhlOF9icWpIZDRHbVE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "25ac9d42673de2cbf7e57ccdb2b768f4183caf1a9917ee2836eae586ee4b5214"
+    },
+    {
+      "id": "20261217-DP-6BB03C36-4135",
+      "title": "폴란드 '카롤 나브로츠키' 대통령 약식회담 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-17T05:59:14+09:00",
+      "publishedAt": "2026-12-17T05:59:14+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "폴란드 '카롤 나브로츠키' 대통령 약식회담 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "폴란드 '카롤 나브로츠키' 대통령 약식회담 - 대한민국 정책브리핑",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YVnFQYWRWd29YVlpBd0hoVG5leDRBVmhtcnRmUDNDd2FOVHdGQjAtemFQTUtkb0Qza1A0RnJaazhNRzlxNm5vU0tONW9iNkRCbHhwMlhoU1IxVENmSHpSS2t2dDNHTEFtQXc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6bb03c3641b029fe1d77852c641dc834eb05cd9acd28b87faf9cf54329f600bb"
+    },
+    {
+      "id": "20261216-DP-A9EB2D44-4136",
+      "title": "이재명 대통령, 시진핑 중국 국가주석 회동 관련 성기홍 홍보소통수석 서면 브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [
+        "중국"
+      ],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-16T18:19:11+09:00",
+      "publishedAt": "2026-12-16T18:19:11+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "이재명 대통령, 시진핑 중국 국가주석 회동 관련 성기홍 홍보소통수석 서면 브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "이재명 대통령, 시진핑 중국 국가주석 회동 관련 성기홍 홍보소통수석 서면 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2NWpWQzRUYVR2M1VTN0wwenBvWnF0M0VqLWhqNmxuYk5YckhNSlR0eFBqVkttTnVNc3BmemhqM1J0UnRYU2RfaU9WV0R2MktzSEsyM3N2clRpMUt1LTdmYS1oQm1adWdVQm1Kc1Z3TlY?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a9eb2d44b94d96eb5dac0fddaffec245b36f23b6d898871a5640d93d280f0809"
+    },
+    {
+      "id": "20261216-DP-A43362EE-4137",
+      "title": "이재명 대통령, 믹타(MIKTA) 정상 회동 관련 성기홍 홍보소통수석 서면 브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-16T05:34:10+09:00",
+      "publishedAt": "2026-12-16T05:34:10+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:42+09:00",
+      "updatedAt": "2026-12-17T08:12:42+09:00",
+      "summary": "이재명 대통령, 믹타(MIKTA) 정상 회동 관련 성기홍 홍보소통수석 서면 브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "이재명 대통령, 믹타(MIKTA) 정상 회동 관련 성기홍 홍보소통수석 서면 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zOEUwc3RFeUJUaHZ6UDB0YnpodWdvX3doTUlIRDE2SlJkVGMybmVVMEhWSnhrMGlZOWFDaXl0RkFNNXduc2RTX3RESzFtWVRjWGpUa0FPaFpYUkFwOTJtazcwQUktb0pVNVphTjdhaXc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a43362eead38e3dbdeacc02c09ae94123e1bab690fd7d7a57e4f2d0f22d661b9"
+    },
+    {
+      "id": "20261215-DP-60CABC82-4024",
+      "title": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-15T12:00:00+09:00",
+      "publishedAt": "2026-12-15T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
+      "updatedAt": "2026-12-17T08:12:41+09:00",
+      "summary": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - - 대한민국 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbHFUVy1YRnhNM01pcEFtSXZvMElnNkxQRXVqMEliUTZzNTFoNWRDeFdNeU44OXVLd0NBS2JiSkotaXU1MnFoS3VtbDEwdzVoVURiLWZMQnVhbWU0YmVXbVJqd3JrRzVkdkJvMERBZnBZRTZGQUVSeDhTazlmaTBmV21nNzNoY0dtdENLWUlaX1NhanY5WC1UR2xvTU9TWFoybk9aU1dsUUQ4RUNadEJRVjh2VjZGSkh6c05fNDlOdGVsemdObV9rWGY0cDlLLXhxSnUwamoyOXI5Tk1vVEJPY3FBNWYwMDJWVGNHVjQ0V3JwMm5tRVpTUzltekp3dk1qVjlCOGlfNTFSX2NpblB5cw?oc=5",
+          "official": true
+        },
+        {
+          "name": "정책브리핑",
+          "title": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - - 정책브리핑",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tVTBKMjRvU0l1RFpMNXBlQzJPUlpxdDF5cUJCdGRyeWx5anFrTWItMWx4ZlRSUEdyaGNLVkhObDFwZGNJemVWSllyeV9tanVYR3ZkUDMzUFV5cHNTNzhjQ180ZFNra2pDX28tOEp4Zmp2SDhj?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-17T08:12:41+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "60cabc82f1d407b5e5c5c3f3e05e17031e0b0f454c4e9a3bbe001366dedd4856"
+    },
+    {
+      "id": "20261216-DP-DC4D5B7A-4126",
+      "title": "[정책 바로보기] 생산적 금융, 대기업엔 '콸콸?' 사실은 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-16T08:50:05+09:00",
+      "publishedAt": "2026-12-16T08:50:05+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:41+09:00",
+      "updatedAt": "2026-12-17T08:12:41+09:00",
+      "summary": "[정책 바로보기] 생산적 금융, 대기업엔 '콸콸?' 사실은 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[정책 바로보기] 생산적 금융, 대기업엔 '콸콸?' 사실은 - 대한민국 정책브리핑",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlNE1rdWMzdXRTcFBwanFwQ2pqUTFaOU5jWTdQMmYxa0JfVWM4YzE0Wld4OXlnc3JzcUxycGFfLVpIeUpmMzFTZmY3LTljWl9ZMmdOX0RYc2N0dkRRV1dFbzRuUmtjRFBxa2s1MA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "dc4d5b7a9416ffc0ec8c42822f47ce67f44dc3f6e07239d18063682635d7243a"
+    },
+    {
+      "id": "20261216-DP-FC26E9A6-4127",
+      "title": "동물용의약품 국제조달시장 진출전략 설명회 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-16T11:00:00+09:00",
+      "publishedAt": "2026-12-16T11:00:00+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:41+09:00",
+      "updatedAt": "2026-12-17T08:12:41+09:00",
+      "summary": "동물용의약품 국제조달시장 진출전략 설명회 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "동물용의약품 국제조달시장 진출전략 설명회 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQnAwSEpuSEp1b1ZYWXJzTFA5TExBRExXY056UU5ZUFF0NmlvUDh1Q0ZsVndSZGRMandKZU4tWWI4Tm9ZMkNJUFVhQWc0aW9tdm9mNU5PSGljX2xhZmREQW5LNnFoZUFub0J4cklob1Nybng2ZHpCX3FCV1NqMWRnRnZybHpWbVVURDdFaFM4cTMzM1dLdl9mRG9pMnQ0MXNVcU1CbDBGU0JkaU5rd0FBWWtKWGtaYmQ4X1QwcndsVW5HRE5TN3U0RGFqLWpzaFg1Q05Fc0JKT1pqSnJkcFJTNXlqZGZldHIzQVdOMWdhQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "fc26e9a696f3b1e8bc16b62196ff1e19760ba3278ad785cbc3cce933cd226245"
+    },
+    {
+      "id": "20261216-DP-5A494708-4128",
+      "title": "[2027년 국방예산] 효율적인 군 인력구조로 전환 - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-16T15:41:17+09:00",
+      "publishedAt": "2026-12-16T15:41:17+09:00",
+      "firstCollectedAt": "2026-12-17T08:12:41+09:00",
+      "updatedAt": "2026-12-17T08:12:41+09:00",
+      "summary": "[2027년 국방예산] 효율적인 군 인력구조로 전환 - 전체 | 카드/한컷 | 멀티미디어 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "정책브리핑",
+          "title": "[2027년 국방예산] 효율적인 군 인력구조로 전환 - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ubzlQeUlRTm1WSlJqM0Y3THlzUlh2MlFzRjF3NDFLdUdTdERBaXFVR3BBS3RCeEZhYUtRR0oxNi1TNzAxVEExbFh0YzBQOTF4dkMyYmtNV3BKUjBqLVdoMmxRRzg4Yk9ORFhwQmV3?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5a49470863b23db9dd4fbe26f4ad0dc2e83fdf7c31adb025050e89229231e1ee"
+    },
     {
       "id": "20261216-FR-25A74B6D-4087",
       "title": "믹타 (MIKTA) 정상 회동 - 사진 | 멀티미디어 - 정책브리핑",
@@ -5487,46 +6077,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "f870df8e783366b6a4d3fd1669a27d2c8354bd083ae77e11450995236b08d9d6"
-    },
-    {
-      "id": "20261215-DP-60CABC82-4024",
-      "title": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-15T12:00:00+09:00",
-      "publishedAt": "2026-12-15T12:00:00+09:00",
-      "firstCollectedAt": "2026-12-15T20:18:36+09:00",
-      "updatedAt": "2026-12-15T20:18:36+09:00",
-      "summary": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "대한민국 과학기술 유공자 6인 신규 지정 - 기초과학, 의학, 원자력, 정보통신, 과학기술사 등 각 분야 발전에 기여 - - 2017년 제도 시행 이후 총 101인 지정, 과학기술인 예우 및 존중 문화 확산 - - 대한민국 정책브리핑",
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbHFUVy1YRnhNM01pcEFtSXZvMElnNkxQRXVqMEliUTZzNTFoNWRDeFdNeU44OXVLd0NBS2JiSkotaXU1MnFoS3VtbDEwdzVoVURiLWZMQnVhbWU0YmVXbVJqd3JrRzVkdkJvMERBZnBZRTZGQUVSeDhTazlmaTBmV21nNzNoY0dtdENLWUlaX1NhanY5WC1UR2xvTU9TWFoybk9aU1dsUUQ4RUNadEJRVjh2VjZGSkh6c05fNDlOdGVsemdObV9rWGY0cDlLLXhxSnUwamoyOXI5Tk1vVEJPY3FBNWYwMDJWVGNHVjQ0V3JwMm5tRVpTUzltekp3dk1qVjlCOGlfNTFSX2NpblB5cw?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "60cabc82f1d407b5e5c5c3f3e05e17031e0b0f454c4e9a3bbe001366dedd4856"
     },
     {
       "id": "20261215-DP-B7E689D8-4026",
@@ -38835,48 +39385,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "094803a6fb3496ff27f6332255fad58355f6b56e5c9a37a5ba9d19e3c6760d93"
-    },
-    {
-      "id": "20261119-FR-FF76BAFD-3331",
-      "title": "한·중국 정상회담 - 대한민국 청와대",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "정상외교",
-      "countries": [
-        "중국"
-      ],
-      "institutions": [
-        "대한민국 청와대"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-19T05:11:20+09:00",
-      "publishedAt": "2026-11-19T05:11:20+09:00",
-      "firstCollectedAt": "2026-11-21T01:00:22+09:00",
-      "updatedAt": "2026-11-21T01:00:22+09:00",
-      "summary": "한·중국 정상회담 대한민국 청와대",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 청와대",
-          "title": "한·중국 정상회담 - 대한민국 청와대",
-          "date": "2026-11-19",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aZ3pBZnp4Q2pGcHNsRmVFU2ZHY0Jtc3RvQWZwdk1FQUxrQjk1RnBrMHA0OVRhdXBYNHNJbm1ZSDU1cnNiQ2ljNldrN21WME05TzhjV1ZkX282UGdxblctVEdYaw?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "ff76bafda5fe9c1383000cefdc8aeeeb514e1ade745dc830fbdd90201d8072c0"
     },
     {
       "id": "20261118-FR-EC1427EF-3332",
