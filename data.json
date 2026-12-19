@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-20T02:31:24+09:00",
-    "nextScheduledUpdate": "2026-12-20T03:01:24+09:00",
+    "lastSuccessfulUpdate": "2026-12-20T05:28:01+09:00",
+    "nextScheduledUpdate": "2026-12-20T05:58:01+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-20T02:31:20+09:00",
-      "finishedAt": "2026-12-20T02:31:24+09:00",
+      "startedAt": "2026-12-20T05:27:58+09:00",
+      "finishedAt": "2026-12-20T05:28:01+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 42,
-      "duplicates": 54,
-      "rejected": 145,
-      "rejectedByDate": 137,
+      "acceptedCandidates": 38,
+      "duplicates": 48,
+      "rejected": 150,
+      "rejectedByDate": 142,
       "rejectedByRelevance": 8,
       "rejectedAsCommentary": 0,
-      "newIssues": 1,
+      "newIssues": 2,
       "updatedIssues": 0,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -64,6 +64,86 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261219-DP-44910D45-4195",
+      "title": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" - 한국일보",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "한국일보"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-12-19T11:17:00+09:00",
+      "publishedAt": "2026-12-19T11:17:00+09:00",
+      "firstCollectedAt": "2026-12-20T05:28:00+09:00",
+      "updatedAt": "2026-12-20T05:28:00+09:00",
+      "summary": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" 한국일보",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "한국일보",
+          "title": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" - 한국일보",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjLXNpUzFLX1gweUFvczQxQldJcGNoTVhaV0YzYnJreXRaR01WVjFVSk1iMUZfNk8tdUZTdENzbmxiek1JQ3p2YnR4WnZkLXBiNXFoM0RGb0l3MENjQVV4OTFFc0oyM3VFZ0hhRW5R0gFzQVVfeXFMTWFVaTdwU29kaENsa2RpRjZJUDdKVV9TUjJmc3l3ZHJWVzNnUk1CV3VHUDBqckd1a1dzWDhVOHlVOGRlcTNKZmFlOVZwSzBKYUNrVWk0aUtXNEZDVFRHdzZ4akIzUXJwcFVBTndEc3dfUEdKUQ?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "44910d459760c1cd85ff95aaa031c267f83ae9ca7beb9e3c990373a3ea2c3ee5"
+    },
+    {
+      "id": "20261220-FR-EC1B0621-4194",
+      "title": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-20T01:58:46+09:00",
+      "publishedAt": "2026-12-20T01:58:46+09:00",
+      "firstCollectedAt": "2026-12-20T05:27:59+09:00",
+      "updatedAt": "2026-12-20T05:27:59+09:00",
+      "summary": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzBoTU92dXFrcTNkZXpiV0RPME9SMUtDNy1zT0RoQ19NSlcwUko3WERUVFhtWUdCUmtxREV1LVI4dTdkVlNtNzhhcmZnTmhDQ2RabEJfczRNTGx0RDN4dzhrVWFrcVFuQWl5RTVxXzBlNjZfSkd1bmxqeUw3ZFBHWW53eUR2dEtyX1dB?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "ec1b0621ba557d042a606eeb1cc5160f974abb99a2fef7e7724427a574aebc3d"
+    },
     {
       "id": "20261219-FR-26C25D60-4193",
       "title": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" - 뉴시스",
