@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-19T22:03:50+09:00",
-    "nextScheduledUpdate": "2026-12-19T22:33:50+09:00",
+    "lastSuccessfulUpdate": "2026-12-20T02:31:24+09:00",
+    "nextScheduledUpdate": "2026-12-20T03:01:24+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-19T22:03:47+09:00",
-      "finishedAt": "2026-12-19T22:03:50+09:00",
+      "startedAt": "2026-12-20T02:31:20+09:00",
+      "finishedAt": "2026-12-20T02:31:24+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 41,
-      "duplicates": 49,
-      "rejected": 147,
-      "rejectedByDate": 138,
-      "rejectedByRelevance": 9,
+      "acceptedCandidates": 42,
+      "duplicates": 54,
+      "rejected": 145,
+      "rejectedByDate": 137,
+      "rejectedByRelevance": 8,
       "rejectedAsCommentary": 0,
-      "newIssues": 2,
-      "updatedIssues": 2,
+      "newIssues": 1,
+      "updatedIssues": 0,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -64,6 +64,48 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261219-FR-26C25D60-4193",
+      "title": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" - 뉴시스",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [
+        "미국"
+      ],
+      "institutions": [
+        "뉴시스"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-12-19T16:57:04+09:00",
+      "publishedAt": "2026-12-19T16:57:04+09:00",
+      "firstCollectedAt": "2026-12-20T02:31:23+09:00",
+      "updatedAt": "2026-12-20T02:31:23+09:00",
+      "summary": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" 뉴시스",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" - 뉴시스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OcjZoZlh6eS1uQWxfRUtWWDU2UUUyYlRsQ0ZCTUVkRVc1M0d0ZVJfa1NtX0ZyYnFDYzJoRWI2aDVIa0NEbWFGbmxjdGZVVW5za0xqaHRIQkI0MGdaa1hzWtIBeEFVX3lxTFByVFJlcFhldFdnb3VxblJ6Q3R6UHBBWjlUblkwQXdnWGh0ZVl6d2hOODJSU1p4ZXBHMG53TzRCWFBoRlRBOWV5TzBCMDhPVUk4b2ZrWFhPbTdaNGlhLXFMTTlQMEZOWEVONXhYQ0I1cEQwM2FFMEh3SA?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "26c25d601033a672cf8208dc50c0b238449acd0838694b61503ce293d19a47ba"
+    },
     {
       "id": "20260810-DP-56AB35E4-225",
       "title": "전국법원 주요판결 - 대한민국 법원",
