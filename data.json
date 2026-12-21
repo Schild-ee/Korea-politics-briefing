@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-21T10:57:19+09:00",
-    "nextScheduledUpdate": "2026-12-21T11:27:19+09:00",
+    "lastSuccessfulUpdate": "2026-12-21T17:43:04+09:00",
+    "nextScheduledUpdate": "2026-12-21T18:13:04+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-21T10:57:15+09:00",
-      "finishedAt": "2026-12-21T10:57:19+09:00",
+      "startedAt": "2026-12-21T17:42:53+09:00",
+      "finishedAt": "2026-12-21T17:43:04+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 29,
-      "duplicates": 25,
-      "rejected": 169,
-      "rejectedByDate": 166,
-      "rejectedByRelevance": 3,
+      "acceptedCandidates": 34,
+      "duplicates": 19,
+      "rejected": 161,
+      "rejectedByDate": 156,
+      "rejectedByRelevance": 5,
       "rejectedAsCommentary": 0,
-      "newIssues": 3,
-      "updatedIssues": 3,
+      "newIssues": 13,
+      "updatedIssues": 7,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -65,280 +65,6 @@
   },
   "issues": [
     {
-      "id": "20260731-FR-5B63EBA8-019",
-      "title": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "정상외교",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-07-31T13:25:12+09:00",
-      "publishedAt": "2026-07-31T13:25:12+09:00",
-      "firstCollectedAt": "2026-07-31T16:19:10+09:00",
-      "updatedAt": "2026-12-21T10:57:17+09:00",
-      "summary": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-07-31",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZGNpZWhNM0dDaHE1N3hPY3NqMUtsNWZQS3JRQ3JTQlBSLUZFRDQza2lOWFVaRnQ1cUZCVU0ySmt3VDdWU3hRcUc5aWEyaUpVelJWdjVaZ3lTejc1b2N0RHFBclYtZ2pZUllXSkNJUkFXbGhhSGVxN3JndzFOWXhkbmpLMEZUYUJLd2tr?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 카드뉴스 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-08-01",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWThvV1NRRDU4anN1b096SE0wdVJ5Z2xNVG50MFM1NjBRSGdmLV9rZ1k4cmJNQkhwUjZZQUUzU2xkdDR3TThlS0EzQ1FiQVRoYVROcUUydEZoMUlGX3htQkhZUHdDZHlieGl2QlFwMUpJQ3JONTlTNEpVZUljZlJxcHo1ZmVVRERBbUZGRDc5YVJYdw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-아르헨티나 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-08-03",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMzk4QU81eUdXdWtqMkM1TWpObmlsYlExMWVKdFZoenI4SU5MalZleTdvX19manp3Snc4MkQ2TWdCTFlicTdCaGZOY3ZHdmpDdzFESUNuUUphRVZtUEVydWZuYW9WU3VDTFY5QkRaNXlHYl9uY0ppMWI5YjBYdG1MRWlTYmY3b0FkbS1F?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-브라질 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-08-18",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWlQ4dXdLdUFENVlPNWloS3VQNlQ5WUp2RnZfWlVLTUY0SGF5QnRFd1dfM05lZmYtNVlqSE9Pa2kxcXNRc3BxWllyQlZPLUt2NTZfUGVEbk5mX1l4VlFxb1A2bFhfdi1acC1jV252X3FzQTA4VWFMeWdQWmMxZlNUcHVJbUpzNy1Sa1E?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-카자흐스탄 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-09-16",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWk1FZ2hPOFNHMnNmZ01MN2g5TkJMdkUwWjJfLV9XNUh5cmZCcnN0QWJLc2NVeHBuR1hublBvaFdtbXhETi15cDYxeVVVd0dGWnJHWHlXQWw1dDdSa3Q1dWFWaHBBQmR3Q25FUE5tRldkNWhiR3BmMTQ3NVZvaHViV3JsLVlzbmJLb2h3?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-카자흐스탄 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-09-16",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZIQXh0dWpOYVRycnBnN2hWbTloVHlUQUxPZXdHQXk2SkpQaWNzcHJYdW1KMEUxMjQwUjBYSmVIY0x1OFZWRmxfRTg4Y0d0N3FVWTlWRklPTFExVXBsSzhfcUhTSjJ5aVhQb2VBQWRiT0JCcFFMTEsza0Y4UzlPYkl4T2x3Smp6YU1R?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-카자흐스탄 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-09-16",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pc3ItdFZLMUNydHB0a1A4YlhaRDVfR2RaOVowWVoxdDIyaHlrYVE4VTBtRjhWaHkwdGlPOERvb182M3BnNnN1bTB5Z0hKemUwV1pTQ0VqSlZjRWFlSWVhR2lxOWNJeVNKSHp3TUpB?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-10-30",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVFaOEw5MUpUQmtkU1BBLWlkSmdtanRNaE4xZEN1VGgwWktJRXhocnpXZ3ZEbzNaWk85ajFYTWdfZzFHZFFsYlNVRjBoVTFwMWozZzYxN0tza0tSVHRBbjRzRm5GbFA0TVBpLTkwcWJqcmFwaGpmRE92YXVwX0k1RGF2Ui1mc3J1c0J3?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-10-30",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjZFQ1otOGFkbVVjVVhTQmFhOUpKVGVfenRIM0Q4NC04X1pqSXFIMFVHUDBPRjMwYkhoaVpVVmpudU84ajJESVVoRHdtOVJYNjNTbjFmZjFOYkpMOXNiRHpXanVvSS1pZnktTlJQcEM3dVkwdjREMDFrZXVIMzBSZ2hqWHR2eld6OVJv?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-10-30",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFVNclFTTXlGMXNMN0dZUVFFdVlEd1k5REZOTERvVlo0aUNtQnlJSEl3b215TjlUcERaeE9mWld3UG81Unc4YWF6aUVSdHpVVHh3czBpMmM4UjJlM2ljWHV3TXo1REdPWkZTMFJhZm12MURETmFmLUEtM3FCVXBqdjJSWXNYcUZ0Y3kw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-10-31",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42dWFVWXVvYlAwNDY0UEM3MFc2aVc2akFEMDhnS3BxTE9EaVFDS3hEOFl1YXQ3OFJEdHpCMWdES0d3SXVKZS1yUGJNWTJ5SnRZX3ZLaUM2endIN1dnUWNCOE1HZTl6X2lYVTAwR053?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-튀르키예 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-11-04",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CeWZNbXhhaFFSeVFSenE0c0xMa09oOUEtdTU2S041Q3RhOG5rVXZGdW91bnJiamJKN3RXSHlsMXN5Q0QtZlVKT3A3YnFzcThsZmxzdFZVSl9oOC1pV0htYndlWUZSZUtPc0JwR21n?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-동티모르 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FVXZNeXdWUWxrbU94NlQ1OXpCeTJEVHE5dDNWc3A2dElZcE9DOU9zSmRPMzlNSGJlSVVuNzJKektFcUtrNzJWRF92U1BJNjMtamI0MEFoTUpkYVhSVVpLMjRXeEZhUmpMUmN3Q0xn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-페루 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcGowUWpHX3FGbEg5X1JOYVk4eC1NbnVtUGFKSmMzV0J6WnhON3lnWFhpeTJhbHp2bWViRm1oT0J1WXlXR2NUdzh0ZzFDLWkyZW40RldfbFZtalBOaGRsb0JZWUM2VWZZRWx1V0hHTzdoSkZkQ0tLQzI4U3VMVExJWmxmcnAyWUcwV2Fr?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한-페루 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNGJGUnpZZjlFeW1OTlFvYUVlMFhrX3Z2MVl1MFVHMG5kVGwzSUZzUkVHRGJYQ2xzUlQwSXNiNkwyc1BadlVlQlJIUDVNaHhuTFJrVHB0WkpBNG5NTVJIMEREVlRMal9NSVZzTy1R?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-08-01T20:49:07+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-08-03T21:41:20+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
-        },
-        {
-          "updatedAt": "2026-08-19T14:05:55+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 3
-        },
-        {
-          "updatedAt": "2026-09-16T15:37:10+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 4
-        },
-        {
-          "updatedAt": "2026-09-17T15:35:28+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 5
-        },
-        {
-          "updatedAt": "2026-09-19T04:08:08+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 6
-        },
-        {
-          "updatedAt": "2026-10-30T17:54:10+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 7
-        },
-        {
-          "updatedAt": "2026-10-31T00:47:24+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 8
-        },
-        {
-          "updatedAt": "2026-10-31T05:38:53+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 9
-        },
-        {
-          "updatedAt": "2026-11-01T02:52:50+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 10
-        },
-        {
-          "updatedAt": "2026-11-04T12:08:45+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 11
-        },
-        {
-          "updatedAt": "2026-11-09T10:53:35+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 12
-        },
-        {
-          "updatedAt": "2026-12-21T00:10:57+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 13
-        },
-        {
-          "updatedAt": "2026-12-21T10:57:17+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 14
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "5b63eba8d521ee5d8aa4874ca8a54e120f62a52c62e6075f248aa3aa5b762aea"
-    },
-    {
-      "id": "20261104-FR-85566ABC-2738",
-      "title": "한·튀르키예 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-04T09:15:40+09:00",
-      "publishedAt": "2026-11-04T09:15:40+09:00",
-      "firstCollectedAt": "2026-11-04T12:08:45+09:00",
-      "updatedAt": "2026-12-21T10:57:17+09:00",
-      "summary": "한·튀르키예 공동언론발표 - 사진 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한·튀르키예 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-11-04",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4M0dTbERPNXBDWGNSbFFIVkQtY3g5cXhYQTFhWUtsU2dKSWM5RmlzbHhjMmRTTHFpaXBDT2M3NDVJSHlGX1NYclh4czMtbmRaQ3JGNy1FTGJFaDZFZFhGNlVWVm9kcnhQeG5CaC1FVGpfRlRURWs2ekFR?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한·페루 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRXR4WFNCNi1iRWhsZFUtaUYxLXN3RXFnS1dQUnBKWS1zYWY1SVdyZWw1UDZ6ZHBYa3FfdmFQaV9McEp2ekdoQmt1Q1QwN3FWOHhmNloxOUtZaUtTaFB0bnlQbU5BVnBn?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한·페루 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yc1U5d2ZSenRTV19XaVh3QnFzUEU5eWN5Tmh0UFpYRXJaMzFkelk2cjJ5N01hRkpEWXNucjdpMVdwa3VyMHNjV2RYWktKazVnaE54ck43aXp3bjVvcHE0TnhVSVNUVHJRdFE?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-12-19T15:52:12+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-12-21T10:57:17+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "85566abc06db79add6b9e7320c87d46e5830dd0871cc316cad1812500123a386"
-    },
-    {
       "id": "20260909-FR-8E0DC2C2-1231",
       "title": "한·프랑스 정상회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
       "primaryCategory": "외교·대외관계",
@@ -355,7 +81,7 @@
       "occurredAt": "2026-09-09T19:24:19+09:00",
       "publishedAt": "2026-09-09T19:24:19+09:00",
       "firstCollectedAt": "2026-09-10T18:05:38+09:00",
-      "updatedAt": "2026-12-21T10:57:17+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
       "summary": "한·프랑스 정상회담 - 사진 | 멀티미디어 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -425,6 +151,13 @@
           "date": "2026-12-21",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3FjS2N4c0FmWlpPNm13LVVSWExYSENxUzctQTU3bWpxLXJmS3MxY3hBb05lZlhXLURMUWg0MkNwZGVtZXlicVNLUHV3X0hGcWE0aVZYMmxRWEZGR2t0VEFUalVtS3JUOEV0QWFaLXBXaWhKZ2JUQ3hfY0VrUURHZjdBdjlJd2c?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·미 정상회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRQ2liMUxEUk5JYnF0Rmd1UnR4bWhUSlZDRTc5ZUYxeU9wYVpRYUw2aUZpT0RDOFo5N0w0WDl4cjZENHFxNGRhU0FhcDFrNzlPUWpNT3djUjFrdS0zbXlVV1RnZy1PdjVC?oc=5",
+          "official": true
         }
       ],
       "revisionHistory": [
@@ -467,6 +200,11 @@
           "updatedAt": "2026-12-21T10:57:17+09:00",
           "reason": "새로운 관련 출처 추가",
           "previousSourceCount": 8
+        },
+        {
+          "updatedAt": "2026-12-21T17:42:54+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 9
         }
       ],
       "corrected": false,
@@ -474,46 +212,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "8e0dc2c29a5433cf6344e52910f4e92d5037734cc1722ecfde96218b7dbab501"
-    },
-    {
-      "id": "20261221-FR-6B9AAAF9-4208",
-      "title": "기자단 소통 행사 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T08:47:15+09:00",
-      "publishedAt": "2026-12-21T08:47:15+09:00",
-      "firstCollectedAt": "2026-12-21T10:57:17+09:00",
-      "updatedAt": "2026-12-21T10:57:17+09:00",
-      "summary": "기자단 소통 행사 - 사진 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "기자단 소통 행사 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSnZib0tzaEd6TUY5RExsRHVzeTRDZGNfeXVCRUdiR1p2cUJkaTF4dGQ3R2U2RC1XcXVHNEx2cTdIOEItMEtCcDBnQWtrOTc3R2IyTVFCTkh5N3o5X3NYSXh5ZVhYSTRx?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "6b9aaaf9a8c62caaf76046242d4f36db238e2bf202a6451c5b43326f0028e811"
     },
     {
       "id": "20261221-DP-A8083234-4206",
@@ -532,7 +230,7 @@
       "occurredAt": "2026-12-21T10:04:45+09:00",
       "publishedAt": "2026-12-21T10:04:45+09:00",
       "firstCollectedAt": "2026-12-21T10:57:16+09:00",
-      "updatedAt": "2026-12-21T10:57:16+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
       "summary": "지식재산처, 「특허료 등의 징수규칙」 개정·공포 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -546,281 +244,27 @@
           "date": "2026-12-21",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTy1EcjE3UjBQalZCV2tzTW5lLVBGbDRXa0hDc2ZrWXFhaHdmclF1cW9YY3JwTGNQRUxtd3UxTnIzaDUydXhoSGR6LWIwNTRpbkFjSHhkS0VJcFoxZ3RqMV9yckRJdHZsR3pJQXJCaHNuNk1VMWkxZmJHZV8wSkdSbTlWenZKanZCRjJmZ0o1YzlGdw?oc=5",
           "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "a8083234b41aa1d509e878139954839b8fe1ce7e3a5ca33a47a8a5fed4a07485"
-    },
-    {
-      "id": "20261221-DP-FC4E116B-4207",
-      "title": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T09:36:16+09:00",
-      "publishedAt": "2026-12-21T09:36:16+09:00",
-      "firstCollectedAt": "2026-12-21T10:57:16+09:00",
-      "updatedAt": "2026-12-21T10:57:16+09:00",
-      "summary": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
+        },
         {
           "name": "대한민국 정책브리핑",
-          "title": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "title": "지식재산처, 「특허료 등의 징수규칙」 개정·공포 - 대한민국 정책브리핑",
           "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEFEb3JPbDYxLTUzU0ZRTTJrTDhHdk9pckhpM2xPalAyWDV2UzU4cUFlWXFLN1lpQ19BR0JCdHVMTnljOWh6T0pqbm94Y0JubjFUZ2NQMVJtQVFrYWdaMjdlZFIyTkctdWVncmF5alhON2YtUjdmMnhLbEJZUlpkUHRBbjRMZG5JaEE?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "fc4e116b437739e61b955a5d6b1b1bc60eaeb4ff9e051d771aa459d6a16935bd"
-    },
-    {
-      "id": "20261218-DP-A581173D-4204",
-      "title": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-18T14:08:48+09:00",
-      "publishedAt": "2026-12-18T14:08:48+09:00",
-      "firstCollectedAt": "2026-12-21T07:42:19+09:00",
-      "updatedAt": "2026-12-21T07:42:19+09:00",
-      "summary": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다 - 대한민국 정책브리핑",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkdYY2NReEYwZlhHOWVLai1malBNeElabTBWdjlQR1hBNnVFQ1hpYlNkYktaOGlhckZqOXo5dXdwOGMyamRhU3ZJbkNxOEZwcG5LU2FVNG00aUJTYnNTVmF1d016b2VKS2lUY0IwT3dPaGlYeFhPSXV6d2ZMcG93a3E2eHdRcVBtREVWV2JZTzN1UQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "a581173d0fd1fb4c355b58367c599231edfaf9f5867c7cc6d2d15885e4be4aa7"
-    },
-    {
-      "id": "20261218-DP-BC3BDEF3-4205",
-      "title": "김혜경 여사, 주페루대사관 주관 ’2026 한국어 말하기 대회‘ 관련 안귀령 부대변인 서면브리핑 - 대한민국 청와대",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "기타 국내 정치",
-      "countries": [],
-      "institutions": [
-        "대한민국 청와대"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-18T10:09:44+09:00",
-      "publishedAt": "2026-12-18T10:09:44+09:00",
-      "firstCollectedAt": "2026-12-21T07:42:19+09:00",
-      "updatedAt": "2026-12-21T07:42:19+09:00",
-      "summary": "김혜경 여사, 주페루대사관 주관 ’2026 한국어 말하기 대회‘ 관련 안귀령 부대변인 서면브리핑 대한민국 청와대",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 청와대",
-          "title": "김혜경 여사, 주페루대사관 주관 ’2026 한국어 말하기 대회‘ 관련 안귀령 부대변인 서면브리핑 - 대한민국 청와대",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43SW5UWnBSUF9iOVdDUjM5U0p5R0VqRmw2M1lhZ29HQkRVdloybFNqS3hFMWVmWkxnRGU3TzVNa2l2d1N0dmtkSW9TSGM2akdZZGZSOWVLd2E0UQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "bc3bdef3ca22688bf74f11b42d3d6eb8794ba535b5ce902fde3e61ebfdd9dd6a"
-    },
-    {
-      "id": "20261220-DP-6C9AF872-4203",
-      "title": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-20T12:00:00+09:00",
-      "publishedAt": "2026-12-20T12:00:00+09:00",
-      "firstCollectedAt": "2026-12-21T04:31:11+09:00",
-      "updatedAt": "2026-12-21T04:31:11+09:00",
-      "summary": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진 - 대한민국 정책브리핑",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTW5sZjhNWVhlMXJTTHV3ZlRVNWt5eXhsQzV5a3FYZkVNLV93dXlUQnpnUG4zU3BVUVc3N2R6aW9XTGFDRzFTODljY0dvOTR0dkIwdWFIX1RoNFozMUs4VWU2VGF1TDN1WkozVnNwY0lJZTlBMmFpYklBb1oyY0pNOU5yVTV1aVdkdW1udG1mWVJoQQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "6c9af87268d4403be01b3a6432bf3f6175d68b3956e8ea61e3a6355ec9b3f980"
-    },
-    {
-      "id": "20261218-DP-358D4FB7-4172",
-      "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-18T17:29:16+09:00",
-      "publishedAt": "2026-12-18T17:29:16+09:00",
-      "firstCollectedAt": "2026-12-18T21:27:43+09:00",
-      "updatedAt": "2026-12-21T00:10:57+09:00",
-      "summary": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LTHZDaEVGX1dZQXZxWkR0amF5WDllNzZMcDRXZi1RRlN6OTJLc281bG5BVGd1QUVNcGY2QzNsb3NYSEhhanpxYTA0X3VLdnRlWm1QU0JYOTJuTjU0V1QzZzBqLUhGbEsxWXQ1MQ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtDNUVvMXBHVk5KeVpmN2FjZ3ZaOXJTdk1XcGZ2NmFnS0I0T2NHSHpVb3ZudGloR3EzTzNYVk9Xams5dTFLU1QyczhQdGRUZ0RvWjg5aFJ0dFJmX3laZ0tJcy1jYmtXbjJxS1Y0UThuVFlPcE4yZ3dicUFPWGNsUTdEbXVYZGNfWUE?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3FaOGQ0OVh1YWVaTDBYd0JNWVdPbkVSdGlTUkp4a1VlVUJHQVJMN2VNeFMtZFpleDF1UkhBYlFXTzZEZHkwaTVuOGRUSEZBenBpcVh0a3VOYjJBNWRoMUREV1NoeWxGX0w1MmhZM1d2b0l3QXpiRFdHLXptamVzUFFtYWxqQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGdKUElnYzB3NmNlVXh6ZmFRcHB4N3UxUHhZQV9DdnVrMDhwMG9sdzF1elFwc01sNVRtY2hnaHpPSjFrMVVzbXRpUDB0QlB4Y2dDSTRiUnhwOTdTV1RwZ3hpTXNPTHltTkZ2UHVPaFVvUVBvSllwU3FYRVprVVNMaHFZMDBMbVdVQnBYVGQ3RGxhdw?oc=5",
           "official": true
         }
       ],
       "revisionHistory": [
         {
-          "updatedAt": "2026-12-19T10:08:47+09:00",
+          "updatedAt": "2026-12-21T17:42:54+09:00",
           "reason": "새로운 관련 출처 추가",
           "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-12-21T00:10:57+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
         }
       ],
       "corrected": false,
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "358d4fb72f49651ce2cc8c89cde3352e5dff61bc7adda4b312efdfa2dc8f2fef"
-    },
-    {
-      "id": "20261220-FR-6A066F35-4202",
-      "title": "한미동맹 과제 점검, 향후 발전방안 논의 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [
-        "미국"
-      ],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-20T19:28:59+09:00",
-      "publishedAt": "2026-12-20T19:28:59+09:00",
-      "firstCollectedAt": "2026-12-21T00:10:57+09:00",
-      "updatedAt": "2026-12-21T00:10:57+09:00",
-      "summary": "한미동맹 과제 점검, 향후 발전방안 논의 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한미동맹 과제 점검, 향후 발전방안 논의 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fd0VCVnQwZVlzVmRnVFk5ZGlDU0pEenFVaWM0eW96SXJRdEd1SUR2VlF3VVR5TFBBMmpMYXlZR0RyYTRMaFgzbldDazB5eHVMcjhKYmVBX0xzWjZtY0JPZWxFMHdZdWY0eVVramRR?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "6a066f355dbc0727160942c9011fb8e3653161772122a0d9e9cef0728d82b4e3"
+      "contentHash": "a8083234b41aa1d509e878139954839b8fe1ce7e3a5ca33a47a8a5fed4a07485"
     },
     {
       "id": "20261220-FR-C5B539E2-4201",
@@ -839,7 +283,7 @@
       "occurredAt": "2026-12-20T12:00:00+09:00",
       "publishedAt": "2026-12-20T12:00:00+09:00",
       "firstCollectedAt": "2026-12-20T17:40:43+09:00",
-      "updatedAt": "2026-12-20T17:40:43+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
       "summary": "(주)일룸의 대리점법 위반행위 제재 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -853,175 +297,27 @@
           "date": "2026-12-20",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3c0TVVCOUF2T0dMMjJhZjBSZkhUSFN1eUdfN0FXTlVQY0M4RWljT05TRDRSWXl4U1lWaWY0UXJZMFF6QWZOZkhodU8xZUFfUDFWaWdQZEMxNlJvdVg1TUpFREd1YzVkWGxrOXNLcGVNV1VQS0ZWMjVJcWNLM0RXeEJTRzRlYzI3Y2g0UWM2ZnlFUQ?oc=5",
           "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "c5b539e2430d780a0f07132a856f8173da2febb4598f70e5d43d5860ab4ef3ee"
-    },
-    {
-      "id": "20260801-DP-9A43D474-079",
-      "title": "주요판결 - 대한민국 법원",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "헌법·사법",
-      "countries": [],
-      "institutions": [
-        "대한민국 법원"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-08-01T23:23:03+09:00",
-      "publishedAt": "2026-08-01T23:23:03+09:00",
-      "firstCollectedAt": "2026-08-02T16:56:19+09:00",
-      "updatedAt": "2026-12-20T17:40:42+09:00",
-      "summary": "주요판결 - 대한민국 법원",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-08-01",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDU1THBPS2hwV18wVXRkNGlTTzZRSU1UdW81cnhva0NvMndsSEVicFJseVlQSWIxS0lHcmo1SHBWM0RDVlpuQWFHcUNfRGNNbkhxSGJrdHZvc29UT0VLZEJCcjVPTE1OOFRCeEUycUxVaUpKb3B4dGk1aHZPUWlvUW5XMk9HSzhfYVphM2wyU0hYeTVCeURXSTdsemM0MU5CTHpneFk1TEM?oc=5",
-          "official": true
         },
         {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-08-21",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5INGdvcWhkUU9ONnRwcnNYOWZic281QWt2b0M1TWFnM3hZem1QRG9RZmhCR2FtWkZTREFCbWprTDBVVXAweDZHY3AxNWFuUjlLZmVVQm1VWjZqdkJJaGRyTDdXT2UtakRwRS1ka1F0RWZBbWlyZ2QwQTlLc2FIVWs?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-08-22",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXl4V1lSaGIzLTd3Q0pSVHU3cThqamxEcWdoUG5IQXJFZ0s1UVJKOERxOFZTT0hsOWotbVNpQzMzbUFUTGF4SWxXSkNPSkVVRl9Nak9rd2hDWUItMlFUS09TYlFTUS1BYkFXTUhMRkFYRE5IdDZxcGdxWVEzeVp2X3JrSDFGbDlVUmdDSENCMTBfOWRaZ0M1eHluMk1WZmZVNW5xZTFHYw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-08-27",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcEY3bWxYalFlenEyTXFyWTlrcml2VjRwcGJPRVowaThnVnM2RGlHZ2JuMUxfRGdNQzVobnk0Qk1SdnYyd0ttYmhNLVVhUnk4dUZVOGVEOFZPZkRKZU1zUndyN201MnU2bzJpT3BEMnB0SkNkOTBrVk5xQkFMOW9rUTg1RjZTTWdNcDNuUFdsVldYU3QzMjctQWxnSk1Vb2NmSjFCZG8tbGI?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-09-10",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0t3Y2U1SHhZYXNKejRsSVROOFc3VG1aZGlPSDE2M2RRaF9BMDE4czRuSHp0QU56aXhkZWpBS21iR2ViYlNrZURPa0hJQU50dTQ4MnZDZlhmTk03ODZ5LXBrZkdjVW9hLWh0SU8zdnRjWWthN2JKal82dmw3NmcxN1lrSHB5cG5vLWtJNEg4NDFGaDcta016bzdFMTltY0JiMGxyTGdMV3I3ZUNCUWtKdlBFQkFlQ2RPZEtjdw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-09-10",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3h5VGR4Y0R4MER2M192UUxLTndnNnpwS1VKR0JSUkctcDZTalpsb0F1UFBZWDB0S09XYktaVDdJeE9JeU55MTBfcVIybTRoUXhOZVZVTG0xYmcxNy1ZODNuc1poSFdkRXBoNG0xTHozSUQzOTJ4WmtOMWt3U204ay1iMW9wRWIwMHEzazZsdzBnNUFIVDA0Z3FFMFJKQU1DcVZxZ040WGpyVjFTdXhVV2hzSXl5bHpma1BnTw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-09-28",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0pkN0VjTExuQXFKSTRPY3Q3bHloNEF0a1FiQ0JhRWRVamVPczRRN1d6cUlneVhnSk5ycFRPQjFDN0hxS00tY08tTnJtMjY5Y1YzUFRWQ3A3aGVIelBhMnhZWnV3T2tIdHdYRy02YXo1aUtDVWk4Q3MtRGY1R1FzWFN4LVFVemFRNEppX3hEb1NsUmxmUkV2RDZTX0RpT1lHaE5yMDJ2aw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-10-02",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1dEVGttcnFXWDRrQ2pTRFk5OHNlS003ampZcDAwcGpqWVJhbjVIX0NuazVKQ3lfRW5rWjVPcXVrTnlPYkZvZ0p1Y1RYUmVKZ3ZndURKT050MnhwdTB0SHlncUZOQ2E5TTNJTXdDUko4STVtN01YeWZmVUZ3bVRwOXFaMnJtV2JlSDJidFV0VnVqcF90V0ZLSlJzNS1yOGJSbVNTTXJ0ODE?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-10-08",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObzRNYXc3TDZwd0xrNFl4cXhUQkMxeXJVYlh4UTNGeGh2WWtDVUx2b3NUZmNZdGxIZ1VBS3BUMEpKTXRJRm9ZdTBsdVdTMTNiVHZZRDdHVExXREtvV3pDd0hLNlFmN3NDM2R3a20tQjJ5WUx4ODVRa3pTUnMxVEpTWFJmWE1oQ0hhaEY3enpuckprRWMzRW04TzBuQUduVUdLZzVURlM3aw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
-          "date": "2026-11-20",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGlDNGJ5QlNwSEpjZVV6SmwyOS1RQ011T1dxVjZMQWN4RXlTZngyajNGMTI1c3VVdXlYNlFFWF9fRTR0WS1BSlNUeEp6RXBBZUhHY3NESVJrT0owWnRUNmo5WGNQMnlpME9SMndRanpFSVh0SnNDZlhUS083UUZPQTNRdmdhLURCRExLbFpnZjNodzJ2d293cnREc204Tmo1SGFjdlN2VTMxRzVRZXMtbENCUm9rZV8tMU1nd1QtbHJfUQ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 법원",
-          "title": "주요판결 - 대한민국 법원",
+          "name": "대한민국 정책브리핑",
+          "title": "(주)일룸의 대리점법 위반행위 제재 - 대한민국 정책브리핑",
           "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGJKRTdydEN4OWxucVdsQmhnQmRweC1XTmpnY2tueC0wZW14dndZcGtVNlZ6bW9od3JreS1EWHZOdGppRGlWcXd3YWZEV3lMNm1HYkdLY0szUWY1QjdIem1yZTVaTlFCUjlFVjhvWExQTllCbk8yVWJxQmdDazhRRzFaNW00UzdtZVU5bXhKR0dJR3BTRUhFRmpaTjQxR0UtUm85TFlB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92a2phVjNPRlhtN1lRZGgyNjZkNXFUNndQQUxYeVhIeDNYYzc1NGpTMFdjQ2hucHk5TlNabFhUNXpoU1hyYlR3dXhySU1RREhIWkUyMmxQbTJJS3I0bGEteHgxclRpbHFPcG4tOEZnazFaVkJZ?oc=5",
           "official": true
         }
       ],
       "revisionHistory": [
         {
-          "updatedAt": "2026-08-22T02:15:33+09:00",
+          "updatedAt": "2026-12-21T17:42:54+09:00",
           "reason": "새로운 관련 출처 추가",
           "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-08-22T22:44:22+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
-        },
-        {
-          "updatedAt": "2026-08-28T09:57:56+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 3
-        },
-        {
-          "updatedAt": "2026-09-11T04:36:02+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 4
-        },
-        {
-          "updatedAt": "2026-09-11T06:49:54+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 5
-        },
-        {
-          "updatedAt": "2026-09-30T15:34:11+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 6
-        },
-        {
-          "updatedAt": "2026-10-02T20:16:42+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 7
-        },
-        {
-          "updatedAt": "2026-10-09T04:47:28+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 8
-        },
-        {
-          "updatedAt": "2026-11-21T07:35:07+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 9
-        },
-        {
-          "updatedAt": "2026-12-20T17:40:42+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 10
         }
       ],
       "corrected": false,
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
-      "contentHash": "9a43d4745f655805d5837f00b7461f386b80a9919d0f100fbb7cd2ca355cc95f"
+      "contentHash": "c5b539e2430d780a0f07132a856f8173da2febb4598f70e5d43d5860ab4ef3ee"
     },
     {
       "id": "20261220-DP-D05BA29E-4199",
@@ -1040,7 +336,7 @@
       "occurredAt": "2026-12-20T11:00:00+09:00",
       "publishedAt": "2026-12-20T11:00:00+09:00",
       "firstCollectedAt": "2026-12-20T17:40:42+09:00",
-      "updatedAt": "2026-12-20T17:40:42+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
       "summary": "소화물배송대행서비스사업자 인증제 시행 5년, 안전과 상생의 문화 확산 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -1054,9 +350,22 @@
           "date": "2026-12-20",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZEoyU3dvekVueDhDRWF6TmxQR1JsRlRTUnZBLXBFWXU2WEVHLU9SWV9lS2czY2J3U2dNNlAwWmhOVlJyY095MWlKUTBOQUd1NWQ5enlpQTJsaXVNTkx4RHVKRmRva0VoaW1aUzFDUTlpMmRjNU1rTTFOYmUyY20yb25Ca1R3Z0lJYS1aS1pqQUI4QQ?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "소화물배송대행서비스사업자 인증제 시행 5년, 안전과 상생의 문화 확산 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4NTEtMG1LSjdOME1jdHZLRnR6R0l1R1gxdkJ0MFdDVW1UVW1tdktyUFdGbXhUdTlhQmNkSjZzX09tLW10X1F4UGlMb2J5UHgxSWp5TWhsWDU1R3NhQjZCY1ZuUmJNQkJ4eG1IQS1UMXNlT3Fz?oc=5",
+          "official": true
         }
       ],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-21T17:42:54+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
       "corrected": false,
       "correctionReason": "",
       "relatedIssueIds": [],
@@ -1080,7 +389,7 @@
       "occurredAt": "2026-12-20T12:05:00+09:00",
       "publishedAt": "2026-12-20T12:05:00+09:00",
       "firstCollectedAt": "2026-12-20T17:40:42+09:00",
-      "updatedAt": "2026-12-20T17:40:42+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
       "summary": "\"병원 가지 않고 집에서 진료받는다\" 비대면진료 제도화, 12월 24일부터 본격 시행 대한민국 정책브리핑",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -1094,256 +403,27 @@
           "date": "2026-12-20",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXZvZGRWRFQtcVE3UTRIVFVmakZRM0R6TWt0V2RIYzFLTlR6dnlIaTlGejRzOHRSdWNXQ0FuSEgtejdkZjBzNGpvM2h4bTA2b25GcHZOaU9lZHI0eGRsc0NSbUh2N2FQU3BTQVRFd05pR2tSWS1oTDF6SlhRbHN5S3lUMm5PYW9KUlgtdWtzeGhpdw?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "\"병원 가지 않고 집에서 진료받는다\" 비대면진료 제도화, 12월 24일부터 본격 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2SThyRDRzWEVjSVRZakhFc0dtcDdwVlpqME4zSl9aZUF5bkt3TkRpeldHaWRUbzFmZHJvWm5SMTNzaEFDUmF3X0RWeDd6NzRmdDlxM2pVdURhalMwT096TnhGNEdzVGRJWndjY0tlc1FjOVB0?oc=5",
+          "official": true
         }
       ],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-21T17:42:54+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
       "corrected": false,
       "correctionReason": "",
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "a543c1d5efd8d697824b0f41d3689c2cb93d8682a742a68f2933069adc101653"
-    },
-    {
-      "id": "20261220-FR-FA022FAE-4196",
-      "title": "한·페루 협정·MOU 교환식 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-20T07:30:00+09:00",
-      "publishedAt": "2026-12-20T07:30:00+09:00",
-      "firstCollectedAt": "2026-12-20T08:22:48+09:00",
-      "updatedAt": "2026-12-20T08:22:48+09:00",
-      "summary": "한·페루 협정·MOU 교환식 - 사진 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한·페루 협정·MOU 교환식 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JVU9Fc0pUTE1zN2l3a0FKMTY1NkhteEtZUkdtOTBqQlU1OFlJb183bHU2YzFyTmJ2blRtd2lydnU4TTJMdmR3VlA3NXJUaXJvTEZ0Z3ViQU9ueWxESFN2aThiVHlYaFI1d0E?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "fa022faeeb998a2901871a950c047dd4d38b007f181fe7938f81f818855b1123"
-    },
-    {
-      "id": "20261220-FR-C88AA79A-4197",
-      "title": "한·페루 정상회담 확대회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "정상외교",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-20T07:38:21+09:00",
-      "publishedAt": "2026-12-20T07:38:21+09:00",
-      "firstCollectedAt": "2026-12-20T08:22:48+09:00",
-      "updatedAt": "2026-12-20T08:22:48+09:00",
-      "summary": "한·페루 정상회담 확대회담 - 사진 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "한·페루 정상회담 확대회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yemhja05YQTM2SmNnbEo2bHNTLTloeHVxbjFNemRpSkVpVm5TZUlUcG5lTVpUX2VCc24wYXE4U3ZSbkNCazJRcjlGM0VrWDBLUTFCYzFNdEV2dU0tM1VEWkpGZ2hjanNrMFE?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "c88aa79a8332e0e022000c1c4cc72bef7f185459919889ea125c7af9666b8fdf"
-    },
-    {
-      "id": "20261218-FR-6A6DD231-4198",
-      "title": "한·페루 정상회담 소인수회담 - 대한민국 청와대",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "정상외교",
-      "countries": [],
-      "institutions": [
-        "대한민국 청와대"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-18T14:25:50+09:00",
-      "publishedAt": "2026-12-18T14:25:50+09:00",
-      "firstCollectedAt": "2026-12-20T08:22:48+09:00",
-      "updatedAt": "2026-12-20T08:22:48+09:00",
-      "summary": "한·페루 정상회담 소인수회담 대한민국 청와대",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 청와대",
-          "title": "한·페루 정상회담 소인수회담 - 대한민국 청와대",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qcGZXSWxPa1M3WWVfU3JSeXo4Q0gxSTBRaklPbFVCUTB1dGVTb3gzNkF5YkdlLWJmc2lLeC1UWTFaaFNyZnVraEJpRXZDLVdhY1ducE8yVE1WRGVXS19zbTVaUQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "6a6dd2316b1442d53905bd67beb1c84fba5f874068041c2af29f0175eeeabd12"
-    },
-    {
-      "id": "20261219-DP-44910D45-4195",
-      "title": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" - 한국일보",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "대통령실",
-      "countries": [],
-      "institutions": [
-        "한국일보"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "발생",
-      "verificationLevel": "단일 신뢰 출처",
-      "occurredAt": "2026-12-19T11:17:00+09:00",
-      "publishedAt": "2026-12-19T11:17:00+09:00",
-      "firstCollectedAt": "2026-12-20T05:28:00+09:00",
-      "updatedAt": "2026-12-20T05:28:00+09:00",
-      "summary": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" 한국일보",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "한국일보",
-          "title": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" - 한국일보",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjLXNpUzFLX1gweUFvczQxQldJcGNoTVhaV0YzYnJreXRaR01WVjFVSk1iMUZfNk8tdUZTdENzbmxiek1JQ3p2YnR4WnZkLXBiNXFoM0RGb0l3MENjQVV4OTFFc0oyM3VFZ0hhRW5R0gFzQVVfeXFMTWFVaTdwU29kaENsa2RpRjZJUDdKVV9TUjJmc3l3ZHJWVzNnUk1CV3VHUDBqckd1a1dzWDhVOHlVOGRlcTNKZmFlOVZwSzBKYUNrVWk0aUtXNEZDVFRHdzZ4akIzUXJwcFVBTndEc3dfUEdKUQ?oc=5",
-          "official": false
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "44910d459760c1cd85ff95aaa031c267f83ae9ca7beb9e3c990373a3ea2c3ee5"
-    },
-    {
-      "id": "20261220-FR-EC1B0621-4194",
-      "title": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "국방·안보",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-20T01:58:46+09:00",
-      "publishedAt": "2026-12-20T01:58:46+09:00",
-      "firstCollectedAt": "2026-12-20T05:27:59+09:00",
-      "updatedAt": "2026-12-20T05:27:59+09:00",
-      "summary": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 - 대한민국 정책브리핑",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzBoTU92dXFrcTNkZXpiV0RPME9SMUtDNy1zT0RoQ19NSlcwUko3WERUVFhtWUdCUmtxREV1LVI4dTdkVlNtNzhhcmZnTmhDQ2RabEJfczRNTGx0RDN4dzhrVWFrcVFuQWl5RTVxXzBlNjZfSkd1bmxqeUw3ZFBHWW53eUR2dEtyX1dB?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "ec1b0621ba557d042a606eeb1cc5160f974abb99a2fef7e7724427a574aebc3d"
-    },
-    {
-      "id": "20261219-FR-26C25D60-4193",
-      "title": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" - 뉴시스",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "정상외교",
-      "countries": [
-        "미국"
-      ],
-      "institutions": [
-        "뉴시스"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "발생",
-      "verificationLevel": "단일 신뢰 출처",
-      "occurredAt": "2026-12-19T16:57:04+09:00",
-      "publishedAt": "2026-12-19T16:57:04+09:00",
-      "firstCollectedAt": "2026-12-20T02:31:23+09:00",
-      "updatedAt": "2026-12-20T02:31:23+09:00",
-      "summary": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" 뉴시스",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "뉴시스",
-          "title": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" - 뉴시스",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OcjZoZlh6eS1uQWxfRUtWWDU2UUUyYlRsQ0ZCTUVkRVc1M0d0ZVJfa1NtX0ZyYnFDYzJoRWI2aDVIa0NEbWFGbmxjdGZVVW5za0xqaHRIQkI0MGdaa1hzWtIBeEFVX3lxTFByVFJlcFhldFdnb3VxblJ6Q3R6UHBBWjlUblkwQXdnWGh0ZVl6d2hOODJSU1p4ZXBHMG53TzRCWFBoRlRBOWV5TzBCMDhPVUk4b2ZrWFhPbTdaNGlhLXFMTTlQMEZOWEVONXhYQ0I1cEQwM2FFMEh3SA?oc=5",
-          "official": false
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "26c25d601033a672cf8208dc50c0b238449acd0838694b61503ce293d19a47ba"
     },
     {
       "id": "20260810-DP-56AB35E4-225",
@@ -1362,7 +442,7 @@
       "occurredAt": "2026-08-10T14:37:13+09:00",
       "publishedAt": "2026-08-10T14:37:13+09:00",
       "firstCollectedAt": "2026-08-10T19:04:32+09:00",
-      "updatedAt": "2026-12-19T22:03:48+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
       "summary": "전국법원 주요판결 대한민국 법원",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -1880,6 +960,13 @@
           "date": "2026-12-19",
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNLUVXWS1MeEdycm5ZTjhpZkphU19QYll3SkFEbWxSMEk5RmNqRW1nRGZPX3ctTXlocFJ1NWd3czBrOThyUFNJYTZHbElPQ0JPUkg5ZHU1SUUySk83Wm1UcGFQM2VvWElEMFhyRTFNc21QUW9OSDZ3U2RQQjlPRmtBRXdGMk5BbUoyZ19NWDEzQUtscUgwUzlNckM3anVEcG1XYVdfVy1hNzJjdTgtNjl6V0VjeG1UWnFESUgzVnFmb0lmTWNITVlTWC15LUlRSHRWT25CX0NqYXdoUWt6OUxNejZ3QnhjMVBpUTZzTm51b3FHRlE5MTlvY0JLN1NvYkplcV9jTjZMVU1VSVlZMjFiZktUMGdZaUJXSy1YM1M4YTloeXR4VndhSkJiNW9yTVJvTkE?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "전국법원 주요판결 - 대한민국 법원",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZTJKU0I5RnVJT2JjMXFEdjI3ak5KZ3N1RXljOW9SRWgzbWdkRUhYMk1seDNJOWdGdkEtanFFOTE5cnR6bzE3QmdyTFRKZXUtbFUxSm1ST1BGQlk1NGp1ejFyZVBjUUZYd1A5cUJNMHFoTzBrNktDNFcyRGF1dmtqRTY5RUMtMmYzYmttYVdsTjlmaHE1bE15NmFaa2dIWXN0UHllSGgwNG10VVpwTmdYcTZ2emRJc2dKay05MXFWT1V4cFo3LXplQW9aRHduSVQzZVdIWnBCWlFOUXh2aVdmdzNLaFRrTklGM2E4c3ZtdV9vNnZVMmo2cFFqNmYwUEtUalZ1QkFUaExmSGJsV09EZG9XamQzVW5sZ3ZBQUZIZTZLcGlQb2pJSGZJby0tbG1OVXc?oc=5",
+          "official": true
         }
       ],
       "revisionHistory": [
@@ -2242,6 +1329,11 @@
           "updatedAt": "2026-12-19T22:03:48+09:00",
           "reason": "새로운 관련 출처 추가",
           "previousSourceCount": 72
+        },
+        {
+          "updatedAt": "2026-12-21T17:42:54+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 73
         }
       ],
       "corrected": false,
@@ -2249,6 +1341,1581 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "56ab35e46dfd89a5cfc56be3f41206d7410cc58c5e2938d30fd3193fccdad9df"
+    },
+    {
+      "id": "20261119-FR-FF76BAFD-3331",
+      "title": "한·중국 정상회담 - 대한민국 청와대",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [
+        "중국"
+      ],
+      "institutions": [
+        "대한민국 청와대"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-19T05:11:20+09:00",
+      "publishedAt": "2026-11-19T05:11:20+09:00",
+      "firstCollectedAt": "2026-11-21T01:00:22+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "한·중국 정상회담 대한민국 청와대",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 청와대",
+          "title": "한·중국 정상회담 - 대한민국 청와대",
+          "date": "2026-11-19",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aZ3pBZnp4Q2pGcHNsRmVFU2ZHY0Jtc3RvQWZwdk1FQUxrQjk1RnBrMHA0OVRhdXBYNHNJbm1ZSDU1cnNiQ2ljNldrN21WME05TzhjV1ZkX282UGdxblctVEdYaw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 청와대",
+          "title": "한·영국 정상회담 - 대한민국 청와대",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83Vm0yVGhTQWZFS1FRUUlYbWVWOVF4c1psWkRKM09ia0NQUWxGQk0xSlI3VVF1YzFLdmx4N3RyVVRSQ2x1S01jeHpfSldQbGVkRlpLT295QTU4MEk4Mkh1cnM1NA?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 청와대",
+          "title": "한·미 정상회담 - 대한민국 청와대",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80cEl0cF9NVTlQWWxwZ2ZrczNUaXh1T3NrSjluU3hLaWNibjdYWWZCWGxvRWFoM0VTLU9rTVFFek5aaTNiclFON3gxTUxnei16YUQzTVhDSklFN1k4b3BDOE1kRQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-17T08:12:42+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-12-21T17:42:54+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "ff76bafda5fe9c1383000cefdc8aeeeb514e1ade745dc830fbdd90201d8072c0"
+    },
+    {
+      "id": "20261221-DP-5246FCA3-4209",
+      "title": "실종수사 개선대책 시행 결과, 신속발견율 5.7%p 상승 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T14:11:35+09:00",
+      "publishedAt": "2026-12-21T14:11:35+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "실종수사 개선대책 시행 결과, 신속발견율 5.7%p 상승 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "실종수사 개선대책 시행 결과, 신속발견율 5.7%p 상승 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmJyZlhLSFZpWXJQRWI4TXM1WVJZOGxlRURrcVhEcncxQV9vaGhMeGg4eVdDdWxDbDlwek8tem15WGk4T2Q5LUVURHRxWHhCd2laMlExM181UFRBd0duOGJ1ZkViakZtSnBsVTFPcXZwUk85TVgzR3psYjZ2QlVUdEE2bklhdTV5enduM1BNVzFaZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5246fca3ec4066ba35e4aff036eaddea09ec10d422fe50206f7910e7eda96bbf"
+    },
+    {
+      "id": "20261221-DP-3A939008-4210",
+      "title": "농지 특별조치법 법사위 통과.. 관행적 위반 제재 한시적 중지, 임차농업인 보호 강화 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T16:27:02+09:00",
+      "publishedAt": "2026-12-21T16:27:02+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "농지 특별조치법 법사위 통과.. 관행적 위반 제재 한시적 중지, 임차농업인 보호 강화 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "농지 특별조치법 법사위 통과.. 관행적 위반 제재 한시적 중지, 임차농업인 보호 강화 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3BuYl82cUVYbzFvOU5oNmRNc2tzaEFDN2ZGRFlXVzBnZ2dPM00yOWVnSEd4Skd6aEhVNkprRWZQRUlKcy1Ga0xidzJ3bHZsdWxSenVyWjhRUGRZUGl3MHJtZHNBYVFDaU03VTFGa2tOeTJfQVNxQmtFSGVRaTBOU0tMOV9CTXJpeC1ydGtJSmx0QQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "3a9390082806d572f41d56ef506b7fc06e016813c3b06322b8fe2a6bd183c22a"
+    },
+    {
+      "id": "20261221-DP-6326B581-4211",
+      "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T15:45:22+09:00",
+      "publishedAt": "2026-12-21T15:45:22+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tekdJdXlVRFphTE10V1R4Um85NGtYQ1EwOWlDQ1hsV0oyWHc4NFJzckhIVG4wdWVLaHF6Y1Y2T0ZwZG14RDluNmNITjZFRFJHQ1ZleS1mWUNPaUcwLU54enBCd2tkdjRVUXJyNg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6326b5815bd6dd1c8a70aa6b29ab67dfba1a6161b01a27c64560e0e8078c614b"
+    },
+    {
+      "id": "20261221-DP-BC9E1B4B-4212",
+      "title": "\"기본적 삶의 보장으로 모두가 행복한 사회\" 국민이 제안한 미래비전 담아 기본사회 추진 전략 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T13:18:00+09:00",
+      "publishedAt": "2026-12-21T13:18:00+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "\"기본적 삶의 보장으로 모두가 행복한 사회\" 국민이 제안한 미래비전 담아 기본사회 추진 전략 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "\"기본적 삶의 보장으로 모두가 행복한 사회\" 국민이 제안한 미래비전 담아 기본사회 추진 전략 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemlwUkt0cHE5U2RVeFkxcGFhUVp1Wm5DYmFVaEYtel9IZ0h2OEhvNkN1dXFFOEFnVmNtbktEaE1zdkJ6ZHp3blJkV0RGSk1BZzYzYkZZVTlpUTg0SXQ3VFAtU3Q1Nmx6d2hEYkV6ZG90Q2l3NmZGUDBid3NNNGtWTnpfbDFOY0ZsMXI0dmdNRzF1dw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "bc9e1b4be8a41388b4df05e79f0b5430542d281d4997fc0cd7b17ac18530865e"
+    },
+    {
+      "id": "20261221-DP-9F23F52D-4213",
+      "title": "비상계엄에 따른 후속 조치에 관여한 행정안전부장관이 내란 중요임무종사자에 해당하는지 문제 된 사건[대법원 2026. 12. 14. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T13:49:31+09:00",
+      "publishedAt": "2026-12-21T13:49:31+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "비상계엄에 따른 후속 조치에 관여한 행정안전부장관이 내란 중요임무종사자에 해당하는지 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "비상계엄에 따른 후속 조치에 관여한 행정안전부장관이 내란 중요임무종사자에 해당하는지 문제 된 사건[대법원 2026. 12. 14. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkZqSGxPZXpaLXJxVldLWmljc2tuQ01WZjQ5NXY1TW92RmtuZk15M1JwOXZmdjF4Q3Jvd2pVazlrdG1Ec0lrTk1sU29nNWxqeUdCZG9XTlhGTXZYRzJ2U3JNUzdOS0FISzJSMW9oZ0UxYnZMYlJjLWZ3OG9OQ0FjUm0wNFEyR3hTbEZnNzdLejZCZ1BmS3VHVVRDN1VtWVJWMTFwX0plSXc4X0M4aDk1WFJlZjN2LU5udFVhMDRONA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "9f23f52d1f24c173786f2959f35f27c35a7e393b566e86b2a6244ce8666acf16"
+    },
+    {
+      "id": "20261221-DP-5F0A2A55-4214",
+      "title": "국민권익위, 민생 고충 해소 및 청렴 확산에 집중, 2027년 예산 1,759억 원 확정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T10:25:38+09:00",
+      "publishedAt": "2026-12-21T10:25:38+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "국민권익위, 민생 고충 해소 및 청렴 확산에 집중, 2027년 예산 1,759억 원 확정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국민권익위, 민생 고충 해소 및 청렴 확산에 집중, 2027년 예산 1,759억 원 확정 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaFFWYVdkWnpjZnR0eFdnNlVlR1U5TDYxSTVzaGRqcWhieFNTVTRsVlRNd3A2cExwaExUNTg5dE9hWERNLU1Mb3dZdThZTXkzMGNXODl6X3RtcXZOLW9hMENfZ1pQZDN2SnFyQU83cmFWY3NHeURjLVNFSnpYc0dWaDl6TDJ5WGxEUFJ0NWRKSENJWjAyU3R6dlV2cWhiLXNvbGZ2M0loN3ZiNHBZSjFHdF9ZNVc1bnQ5eWNGVXpoU1N5N3VmUk9wRk41a2ZSSXFmbnNLQXpTZ1EyZUxmbVRkUTR4elB3cUY4VFd6d0F1dw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5f0a2a55a0f2a96ddb7277a3bc8e790443afdea529bce8cc290004669ed97c02"
+    },
+    {
+      "id": "20261221-DP-D60ABE64-4215",
+      "title": "소년보호처분 집행기관 운영 실질화를 위한 협의체 제 2 차 협의 개최 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "기타 국내 정치",
+      "countries": [],
+      "institutions": [
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T17:35:21+09:00",
+      "publishedAt": "2026-12-21T17:35:21+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "소년보호처분 집행기관 운영 실질화를 위한 협의체 제 2 차 협의 개최 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "소년보호처분 집행기관 운영 실질화를 위한 협의체 제 2 차 협의 개최 - 대한민국 법원",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUEF2TUhwYWhObW5zd19yaDlCZ2tEY1djVmtfWGNIMkRRcmxueWhkUzhFdVpwd0c1UTRoY2diTEl1SnRnRmp3aWIydVU5VVlscG9VR2NKOVRpMFd4WTA5dlFyOGxIX0VEVWFiZ0U2LXQ2c1gwZ29TTUFMQndxMXFNYWRZcmRyd0g0WDRRV21pdWUzQWxpazl5ODJDclVybGlsZTZ1QmRSQm9ac2RHVmlwRko5dm9OWGw4bV93MnhQNnpfNHVQMkVacFhHVXhDN3czUnd0Q3ZmVUhUdERQblNkUC1iWUlYaC1JRDNlNkxuS2tFUHBJZ1VPR2hPRGd2dFJSWFhXWm85WXlEdjM5ZXlFQWpObEVIMFVzeFU1QzFlN2ptTFJPMHhkcjQ5dTZqUzlPVERFU3pZWWo?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d60abe6443eb3a95d4e07aa6cdd6fc02d541839ee80fd198dd59f0f623074563"
+    },
+    {
+      "id": "20261221-DP-95761347-4216",
+      "title": "더 촘촘한 도로망으로 지역과 지역을 잇습니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T11:31:59+09:00",
+      "publishedAt": "2026-12-21T11:31:59+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "더 촘촘한 도로망으로 지역과 지역을 잇습니다 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "더 촘촘한 도로망으로 지역과 지역을 잇습니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RHk4eTRXMTN1NncwallWbEZWaXR1bVNyX3MwNzVFR0x3eEo5QmNFRDFVOWxHZlVKYlZSZWR0X2pPZUxlVjg1aXRjUXd1UzRlZHkwZXV4bndlV0l3ZjY5Ui00MVR1d3ozRXJCcE93?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "9576134726ce3be756b8116a43a49362882291bf61c3469ee4dbaef79f44cb63"
+    },
+    {
+      "id": "20261221-DP-B8528F49-4217",
+      "title": "국방부, 내년 '선택적 모병제' 추진…'기술집약 부사관' 신설 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "국방부",
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T17:02:02+09:00",
+      "publishedAt": "2026-12-21T17:02:02+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "국방부, 내년 '선택적 모병제' 추진…'기술집약 부사관' 신설 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부, 내년 '선택적 모병제' 추진…'기술집약 부사관' 신설 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EYzhadHlCM2xkQW5xb3VlVTloUXV0MjdyN2JIMmZIWGIzaWQwNzFMZDlBbHh0SVJVdWZaN1hzeW84Q0Fkbm9CSS1IeW5saVpLanNxN0xIVGVNeTBNSVc4NjFzMEkweXJrbG82WA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b8528f49d0f6572f15c5b7585db0057fd447173466ba969ae34462207675fb42"
+    },
+    {
+      "id": "20261221-DP-388AA9F3-4218",
+      "title": "철봉에서 리본 풀었더니 1조 6,251억?! - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T14:29:30+09:00",
+      "publishedAt": "2026-12-21T14:29:30+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "철봉에서 리본 풀었더니 1조 6,251억?!",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "철봉에서 리본 풀었더니 1조 6,251억?! - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEN4N1Y5UExzZHZXZlRMMzZlNU5iOGNISTRTUnZncGlVLWlLNXM1QXRCUGotOVNZakR1MF9PaW9oT3FsTHczaE9PSGd2bE50Q3Z6VV9TbXJLZkFILVU4ZktYbEZGdUVpT2pCazdyeFEtNzNDdjlGT2xLWWV5ZEo0c00xcTI?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "388aa9f304604f35226c3a604bf80ba2b0ee9f85dc0e0a3b49ce9ca38ee3a7ff"
+    },
+    {
+      "id": "20261221-FR-F2F49677-4219",
+      "title": "한-페루 정상회담 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T10:57:41+09:00",
+      "publishedAt": "2026-12-21T10:57:41+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "한-페루 정상회담 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-페루 정상회담 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOEhNcE4yRW9kc3BJODU5OWtzQnhBa3dUNlhqM0k3RUE3cXNuRTNMMGdxM2c4elRPNUI2cVRxa1dSdjJPM2o4S2pkQkhDX21IZ2FVU3BHdTVvYXdTNEt0cVNoS1B1cFYxYjYzY09iSXdveVkwOExVVzBoWHlMMWtIRnExVzNXUXd4WG9F?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f2f49677a4e3f0eb7c1d58009a7abf0daf0c678d44802bee32f0e899e27d04f5"
+    },
+    {
+      "id": "20261221-FR-B58FA5BA-4220",
+      "title": "한국-일본 자원안보·공급망 협력 강화 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [
+        "일본"
+      ],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T11:31:59+09:00",
+      "publishedAt": "2026-12-21T11:31:59+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "한국-일본 자원안보·공급망 협력 강화 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한국-일본 자원안보·공급망 협력 강화 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib3RER1dhV2VlcURFY0NuNEpfdzkxcUUydGVna3VkT19nREF4YlRNNmMtQ1FLSTNRY3JrRlBXYzNoZzFQUFFUdFV0bkdKSndTdjdZNUR2amcwYTNtRnk5NFQwOEt2X3NKRXZabVdB?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b58fa5bae56ece28218c4137535006659c385bbbbd344118cf9bccc291865288"
+    },
+    {
+      "id": "20261221-FR-61FE076D-4221",
+      "title": "해약환급금 미지급 선불식 할부거래업자 제재 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국제제재",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T12:00:00+09:00",
+      "publishedAt": "2026-12-21T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-21T17:42:54+09:00",
+      "summary": "해약환급금 미지급 선불식 할부거래업자 제재 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "해약환급금 미지급 선불식 할부거래업자 제재 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOejhsTjJ2UnMxNWlUQkVsaXBhMGlGMHUyS1F4ZUl6SHk0ZmZWUTNYXzhTZzBxM2ZLWjN6T0pEN0ttZS1hejhtUjM5a3RDdDVuTFBzeUZuREhTSXdPaTFidHBldzJoZU92WWQtU0dTUWhwM0RhckZvaFZqWDlnVnJZVU8zUE1sLXkxcVVVRU1TVHR2RWVHVk1OZEN6TUhOX2FRNTBFV3pDOGJDelpZb3pDYmQxMEM2RDFNWF8yQlc2eU5aTnRxdEpUdFJiVkJ5V3ZWR3psVjBVV2NFNU04YU5Vc19OT216RlZHSzZDUEdhNA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "61fe076da9fd7f4bebbea9b430aebcb2ab8c89c817a4890e7fa02e985467e048"
+    },
+    {
+      "id": "20260731-FR-5B63EBA8-019",
+      "title": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-07-31T13:25:12+09:00",
+      "publishedAt": "2026-07-31T13:25:12+09:00",
+      "firstCollectedAt": "2026-07-31T16:19:10+09:00",
+      "updatedAt": "2026-12-21T10:57:17+09:00",
+      "summary": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-07-31",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZGNpZWhNM0dDaHE1N3hPY3NqMUtsNWZQS3JRQ3JTQlBSLUZFRDQza2lOWFVaRnQ1cUZCVU0ySmt3VDdWU3hRcUc5aWEyaUpVelJWdjVaZ3lTejc1b2N0RHFBclYtZ2pZUllXSkNJUkFXbGhhSGVxN3JndzFOWXhkbmpLMEZUYUJLd2tr?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-칠레 정상회담 결과, 국민께 보고드립니다 - 카드뉴스 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWThvV1NRRDU4anN1b096SE0wdVJ5Z2xNVG50MFM1NjBRSGdmLV9rZ1k4cmJNQkhwUjZZQUUzU2xkdDR3TThlS0EzQ1FiQVRoYVROcUUydEZoMUlGX3htQkhZUHdDZHlieGl2QlFwMUpJQ3JONTlTNEpVZUljZlJxcHo1ZmVVRERBbUZGRDc5YVJYdw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-아르헨티나 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-08-03",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMzk4QU81eUdXdWtqMkM1TWpObmlsYlExMWVKdFZoenI4SU5MalZleTdvX19manp3Snc4MkQ2TWdCTFlicTdCaGZOY3ZHdmpDdzFESUNuUUphRVZtUEVydWZuYW9WU3VDTFY5QkRaNXlHYl9uY0ppMWI5YjBYdG1MRWlTYmY3b0FkbS1F?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-브라질 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-08-18",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWlQ4dXdLdUFENVlPNWloS3VQNlQ5WUp2RnZfWlVLTUY0SGF5QnRFd1dfM05lZmYtNVlqSE9Pa2kxcXNRc3BxWllyQlZPLUt2NTZfUGVEbk5mX1l4VlFxb1A2bFhfdi1acC1jV252X3FzQTA4VWFMeWdQWmMxZlNUcHVJbUpzNy1Sa1E?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-카자흐스탄 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-09-16",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWk1FZ2hPOFNHMnNmZ01MN2g5TkJMdkUwWjJfLV9XNUh5cmZCcnN0QWJLc2NVeHBuR1hublBvaFdtbXhETi15cDYxeVVVd0dGWnJHWHlXQWw1dDdSa3Q1dWFWaHBBQmR3Q25FUE5tRldkNWhiR3BmMTQ3NVZvaHViV3JsLVlzbmJLb2h3?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-카자흐스탄 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-09-16",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZIQXh0dWpOYVRycnBnN2hWbTloVHlUQUxPZXdHQXk2SkpQaWNzcHJYdW1KMEUxMjQwUjBYSmVIY0x1OFZWRmxfRTg4Y0d0N3FVWTlWRklPTFExVXBsSzhfcUhTSjJ5aVhQb2VBQWRiT0JCcFFMTEsza0Y4UzlPYkl4T2x3Smp6YU1R?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-카자흐스탄 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-09-16",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pc3ItdFZLMUNydHB0a1A4YlhaRDVfR2RaOVowWVoxdDIyaHlrYVE4VTBtRjhWaHkwdGlPOERvb182M3BnNnN1bTB5Z0hKemUwV1pTQ0VqSlZjRWFlSWVhR2lxOWNJeVNKSHp3TUpB?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-10-30",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVFaOEw5MUpUQmtkU1BBLWlkSmdtanRNaE4xZEN1VGgwWktJRXhocnpXZ3ZEbzNaWk85ajFYTWdfZzFHZFFsYlNVRjBoVTFwMWozZzYxN0tza0tSVHRBbjRzRm5GbFA0TVBpLTkwcWJqcmFwaGpmRE92YXVwX0k1RGF2Ui1mc3J1c0J3?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-10-30",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjZFQ1otOGFkbVVjVVhTQmFhOUpKVGVfenRIM0Q4NC04X1pqSXFIMFVHUDBPRjMwYkhoaVpVVmpudU84ajJESVVoRHdtOVJYNjNTbjFmZjFOYkpMOXNiRHpXanVvSS1pZnktTlJQcEM3dVkwdjREMDFrZXVIMzBSZ2hqWHR2eld6OVJv?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-10-30",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFVNclFTTXlGMXNMN0dZUVFFdVlEd1k5REZOTERvVlo0aUNtQnlJSEl3b215TjlUcERaeE9mWld3UG81Unc4YWF6aUVSdHpVVHh3czBpMmM4UjJlM2ljWHV3TXo1REdPWkZTMFJhZm12MURETmFmLUEtM3FCVXBqdjJSWXNYcUZ0Y3kw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-독일 정상회담 결과, 국민께 보고드립니다 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-10-31",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42dWFVWXVvYlAwNDY0UEM3MFc2aVc2akFEMDhnS3BxTE9EaVFDS3hEOFl1YXQ3OFJEdHpCMWdES0d3SXVKZS1yUGJNWTJ5SnRZX3ZLaUM2endIN1dnUWNCOE1HZTl6X2lYVTAwR053?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-튀르키예 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-04",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CeWZNbXhhaFFSeVFSenE0c0xMa09oOUEtdTU2S041Q3RhOG5rVXZGdW91bnJiamJKN3RXSHlsMXN5Q0QtZlVKT3A3YnFzcThsZmxzdFZVSl9oOC1pV0htYndlWUZSZUtPc0JwR21n?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-동티모르 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FVXZNeXdWUWxrbU94NlQ1OXpCeTJEVHE5dDNWc3A2dElZcE9DOU9zSmRPMzlNSGJlSVVuNzJKektFcUtrNzJWRF92U1BJNjMtamI0MEFoTUpkYVhSVVpLMjRXeEZhUmpMUmN3Q0xn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-페루 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcGowUWpHX3FGbEg5X1JOYVk4eC1NbnVtUGFKSmMzV0J6WnhON3lnWFhpeTJhbHp2bWViRm1oT0J1WXlXR2NUdzh0ZzFDLWkyZW40RldfbFZtalBOaGRsb0JZWUM2VWZZRWx1V0hHTzdoSkZkQ0tLQzI4U3VMVExJWmxmcnAyWUcwV2Fr?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한-페루 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNGJGUnpZZjlFeW1OTlFvYUVlMFhrX3Z2MVl1MFVHMG5kVGwzSUZzUkVHRGJYQ2xzUlQwSXNiNkwyc1BadlVlQlJIUDVNaHhuTFJrVHB0WkpBNG5NTVJIMEREVlRMal9NSVZzTy1R?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-08-01T20:49:07+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-08-03T21:41:20+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        },
+        {
+          "updatedAt": "2026-08-19T14:05:55+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 3
+        },
+        {
+          "updatedAt": "2026-09-16T15:37:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 4
+        },
+        {
+          "updatedAt": "2026-09-17T15:35:28+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 5
+        },
+        {
+          "updatedAt": "2026-09-19T04:08:08+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 6
+        },
+        {
+          "updatedAt": "2026-10-30T17:54:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 7
+        },
+        {
+          "updatedAt": "2026-10-31T00:47:24+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 8
+        },
+        {
+          "updatedAt": "2026-10-31T05:38:53+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 9
+        },
+        {
+          "updatedAt": "2026-11-01T02:52:50+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 10
+        },
+        {
+          "updatedAt": "2026-11-04T12:08:45+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 11
+        },
+        {
+          "updatedAt": "2026-11-09T10:53:35+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 12
+        },
+        {
+          "updatedAt": "2026-12-21T00:10:57+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 13
+        },
+        {
+          "updatedAt": "2026-12-21T10:57:17+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 14
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5b63eba8d521ee5d8aa4874ca8a54e120f62a52c62e6075f248aa3aa5b762aea"
+    },
+    {
+      "id": "20261104-FR-85566ABC-2738",
+      "title": "한·튀르키예 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-04T09:15:40+09:00",
+      "publishedAt": "2026-11-04T09:15:40+09:00",
+      "firstCollectedAt": "2026-11-04T12:08:45+09:00",
+      "updatedAt": "2026-12-21T10:57:17+09:00",
+      "summary": "한·튀르키예 공동언론발표 - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·튀르키예 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-11-04",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4M0dTbERPNXBDWGNSbFFIVkQtY3g5cXhYQTFhWUtsU2dKSWM5RmlzbHhjMmRTTHFpaXBDT2M3NDVJSHlGX1NYclh4czMtbmRaQ3JGNy1FTGJFaDZFZFhGNlVWVm9kcnhQeG5CaC1FVGpfRlRURWs2ekFR?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·페루 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRXR4WFNCNi1iRWhsZFUtaUYxLXN3RXFnS1dQUnBKWS1zYWY1SVdyZWw1UDZ6ZHBYa3FfdmFQaV9McEp2ekdoQmt1Q1QwN3FWOHhmNloxOUtZaUtTaFB0bnlQbU5BVnBn?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·페루 공동언론발표 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yc1U5d2ZSenRTV19XaVh3QnFzUEU5eWN5Tmh0UFpYRXJaMzFkelk2cjJ5N01hRkpEWXNucjdpMVdwa3VyMHNjV2RYWktKazVnaE54ck43aXp3bjVvcHE0TnhVSVNUVHJRdFE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-19T15:52:12+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-12-21T10:57:17+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "85566abc06db79add6b9e7320c87d46e5830dd0871cc316cad1812500123a386"
+    },
+    {
+      "id": "20261221-FR-6B9AAAF9-4208",
+      "title": "기자단 소통 행사 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T08:47:15+09:00",
+      "publishedAt": "2026-12-21T08:47:15+09:00",
+      "firstCollectedAt": "2026-12-21T10:57:17+09:00",
+      "updatedAt": "2026-12-21T10:57:17+09:00",
+      "summary": "기자단 소통 행사 - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "기자단 소통 행사 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSnZib0tzaEd6TUY5RExsRHVzeTRDZGNfeXVCRUdiR1p2cUJkaTF4dGQ3R2U2RC1XcXVHNEx2cTdIOEItMEtCcDBnQWtrOTc3R2IyTVFCTkh5N3o5X3NYSXh5ZVhYSTRx?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6b9aaaf9a8c62caaf76046242d4f36db238e2bf202a6451c5b43326f0028e811"
+    },
+    {
+      "id": "20261221-DP-FC4E116B-4207",
+      "title": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T09:36:16+09:00",
+      "publishedAt": "2026-12-21T09:36:16+09:00",
+      "firstCollectedAt": "2026-12-21T10:57:16+09:00",
+      "updatedAt": "2026-12-21T10:57:16+09:00",
+      "summary": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEFEb3JPbDYxLTUzU0ZRTTJrTDhHdk9pckhpM2xPalAyWDV2UzU4cUFlWXFLN1lpQ19BR0JCdHVMTnljOWh6T0pqbm94Y0JubjFUZ2NQMVJtQVFrYWdaMjdlZFIyTkctdWVncmF5alhON2YtUjdmMnhLbEJZUlpkUHRBbjRMZG5JaEE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "fc4e116b437739e61b955a5d6b1b1bc60eaeb4ff9e051d771aa459d6a16935bd"
+    },
+    {
+      "id": "20261218-DP-A581173D-4204",
+      "title": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-18T14:08:48+09:00",
+      "publishedAt": "2026-12-18T14:08:48+09:00",
+      "firstCollectedAt": "2026-12-21T07:42:19+09:00",
+      "updatedAt": "2026-12-21T07:42:19+09:00",
+      "summary": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다 - 대한민국 정책브리핑",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkdYY2NReEYwZlhHOWVLai1malBNeElabTBWdjlQR1hBNnVFQ1hpYlNkYktaOGlhckZqOXo5dXdwOGMyamRhU3ZJbkNxOEZwcG5LU2FVNG00aUJTYnNTVmF1d016b2VKS2lUY0IwT3dPaGlYeFhPSXV6d2ZMcG93a3E2eHdRcVBtREVWV2JZTzN1UQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a581173d0fd1fb4c355b58367c599231edfaf9f5867c7cc6d2d15885e4be4aa7"
+    },
+    {
+      "id": "20261218-DP-BC3BDEF3-4205",
+      "title": "김혜경 여사, 주페루대사관 주관 ’2026 한국어 말하기 대회‘ 관련 안귀령 부대변인 서면브리핑 - 대한민국 청와대",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "기타 국내 정치",
+      "countries": [],
+      "institutions": [
+        "대한민국 청와대"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-18T10:09:44+09:00",
+      "publishedAt": "2026-12-18T10:09:44+09:00",
+      "firstCollectedAt": "2026-12-21T07:42:19+09:00",
+      "updatedAt": "2026-12-21T07:42:19+09:00",
+      "summary": "김혜경 여사, 주페루대사관 주관 ’2026 한국어 말하기 대회‘ 관련 안귀령 부대변인 서면브리핑 대한민국 청와대",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 청와대",
+          "title": "김혜경 여사, 주페루대사관 주관 ’2026 한국어 말하기 대회‘ 관련 안귀령 부대변인 서면브리핑 - 대한민국 청와대",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43SW5UWnBSUF9iOVdDUjM5U0p5R0VqRmw2M1lhZ29HQkRVdloybFNqS3hFMWVmWkxnRGU3TzVNa2l2d1N0dmtkSW9TSGM2akdZZGZSOWVLd2E0UQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "bc3bdef3ca22688bf74f11b42d3d6eb8794ba535b5ce902fde3e61ebfdd9dd6a"
+    },
+    {
+      "id": "20261220-DP-6C9AF872-4203",
+      "title": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-20T12:00:00+09:00",
+      "publishedAt": "2026-12-20T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-21T04:31:11+09:00",
+      "updatedAt": "2026-12-21T04:31:11+09:00",
+      "summary": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTW5sZjhNWVhlMXJTTHV3ZlRVNWt5eXhsQzV5a3FYZkVNLV93dXlUQnpnUG4zU3BVUVc3N2R6aW9XTGFDRzFTODljY0dvOTR0dkIwdWFIX1RoNFozMUs4VWU2VGF1TDN1WkozVnNwY0lJZTlBMmFpYklBb1oyY0pNOU5yVTV1aVdkdW1udG1mWVJoQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6c9af87268d4403be01b3a6432bf3f6175d68b3956e8ea61e3a6355ec9b3f980"
+    },
+    {
+      "id": "20261218-DP-358D4FB7-4172",
+      "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-18T17:29:16+09:00",
+      "publishedAt": "2026-12-18T17:29:16+09:00",
+      "firstCollectedAt": "2026-12-18T21:27:43+09:00",
+      "updatedAt": "2026-12-21T00:10:57+09:00",
+      "summary": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LTHZDaEVGX1dZQXZxWkR0amF5WDllNzZMcDRXZi1RRlN6OTJLc281bG5BVGd1QUVNcGY2QzNsb3NYSEhhanpxYTA0X3VLdnRlWm1QU0JYOTJuTjU0V1QzZzBqLUhGbEsxWXQ1MQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtDNUVvMXBHVk5KeVpmN2FjZ3ZaOXJTdk1XcGZ2NmFnS0I0T2NHSHpVb3ZudGloR3EzTzNYVk9Xams5dTFLU1QyczhQdGRUZ0RvWjg5aFJ0dFJmX3laZ0tJcy1jYmtXbjJxS1Y0UThuVFlPcE4yZ3dicUFPWGNsUTdEbXVYZGNfWUE?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "정부, 대미투자 1호 사업에 76억 달러 추가 송금 결정 - 대한민국 정책브리핑",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3FaOGQ0OVh1YWVaTDBYd0JNWVdPbkVSdGlTUkp4a1VlVUJHQVJMN2VNeFMtZFpleDF1UkhBYlFXTzZEZHkwaTVuOGRUSEZBenBpcVh0a3VOYjJBNWRoMUREV1NoeWxGX0w1MmhZM1d2b0l3QXpiRFdHLXptamVzUFFtYWxqQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-19T10:08:47+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-12-21T00:10:57+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "358d4fb72f49651ce2cc8c89cde3352e5dff61bc7adda4b312efdfa2dc8f2fef"
+    },
+    {
+      "id": "20261220-FR-6A066F35-4202",
+      "title": "한미동맹 과제 점검, 향후 발전방안 논의 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [
+        "미국"
+      ],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-20T19:28:59+09:00",
+      "publishedAt": "2026-12-20T19:28:59+09:00",
+      "firstCollectedAt": "2026-12-21T00:10:57+09:00",
+      "updatedAt": "2026-12-21T00:10:57+09:00",
+      "summary": "한미동맹 과제 점검, 향후 발전방안 논의 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한미동맹 과제 점검, 향후 발전방안 논의 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fd0VCVnQwZVlzVmRnVFk5ZGlDU0pEenFVaWM0eW96SXJRdEd1SUR2VlF3VVR5TFBBMmpMYXlZR0RyYTRMaFgzbldDazB5eHVMcjhKYmVBX0xzWjZtY0JPZWxFMHdZdWY0eVVramRR?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6a066f355dbc0727160942c9011fb8e3653161772122a0d9e9cef0728d82b4e3"
+    },
+    {
+      "id": "20260801-DP-9A43D474-079",
+      "title": "주요판결 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-08-01T23:23:03+09:00",
+      "publishedAt": "2026-08-01T23:23:03+09:00",
+      "firstCollectedAt": "2026-08-02T16:56:19+09:00",
+      "updatedAt": "2026-12-20T17:40:42+09:00",
+      "summary": "주요판결 - 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDU1THBPS2hwV18wVXRkNGlTTzZRSU1UdW81cnhva0NvMndsSEVicFJseVlQSWIxS0lHcmo1SHBWM0RDVlpuQWFHcUNfRGNNbkhxSGJrdHZvc29UT0VLZEJCcjVPTE1OOFRCeEUycUxVaUpKb3B4dGk1aHZPUWlvUW5XMk9HSzhfYVphM2wyU0hYeTVCeURXSTdsemM0MU5CTHpneFk1TEM?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-08-21",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5INGdvcWhkUU9ONnRwcnNYOWZic281QWt2b0M1TWFnM3hZem1QRG9RZmhCR2FtWkZTREFCbWprTDBVVXAweDZHY3AxNWFuUjlLZmVVQm1VWjZqdkJJaGRyTDdXT2UtakRwRS1ka1F0RWZBbWlyZ2QwQTlLc2FIVWs?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-08-22",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXl4V1lSaGIzLTd3Q0pSVHU3cThqamxEcWdoUG5IQXJFZ0s1UVJKOERxOFZTT0hsOWotbVNpQzMzbUFUTGF4SWxXSkNPSkVVRl9Nak9rd2hDWUItMlFUS09TYlFTUS1BYkFXTUhMRkFYRE5IdDZxcGdxWVEzeVp2X3JrSDFGbDlVUmdDSENCMTBfOWRaZ0M1eHluMk1WZmZVNW5xZTFHYw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-08-27",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcEY3bWxYalFlenEyTXFyWTlrcml2VjRwcGJPRVowaThnVnM2RGlHZ2JuMUxfRGdNQzVobnk0Qk1SdnYyd0ttYmhNLVVhUnk4dUZVOGVEOFZPZkRKZU1zUndyN201MnU2bzJpT3BEMnB0SkNkOTBrVk5xQkFMOW9rUTg1RjZTTWdNcDNuUFdsVldYU3QzMjctQWxnSk1Vb2NmSjFCZG8tbGI?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-09-10",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0t3Y2U1SHhZYXNKejRsSVROOFc3VG1aZGlPSDE2M2RRaF9BMDE4czRuSHp0QU56aXhkZWpBS21iR2ViYlNrZURPa0hJQU50dTQ4MnZDZlhmTk03ODZ5LXBrZkdjVW9hLWh0SU8zdnRjWWthN2JKal82dmw3NmcxN1lrSHB5cG5vLWtJNEg4NDFGaDcta016bzdFMTltY0JiMGxyTGdMV3I3ZUNCUWtKdlBFQkFlQ2RPZEtjdw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-09-10",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3h5VGR4Y0R4MER2M192UUxLTndnNnpwS1VKR0JSUkctcDZTalpsb0F1UFBZWDB0S09XYktaVDdJeE9JeU55MTBfcVIybTRoUXhOZVZVTG0xYmcxNy1ZODNuc1poSFdkRXBoNG0xTHozSUQzOTJ4WmtOMWt3U204ay1iMW9wRWIwMHEzazZsdzBnNUFIVDA0Z3FFMFJKQU1DcVZxZ040WGpyVjFTdXhVV2hzSXl5bHpma1BnTw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-09-28",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0pkN0VjTExuQXFKSTRPY3Q3bHloNEF0a1FiQ0JhRWRVamVPczRRN1d6cUlneVhnSk5ycFRPQjFDN0hxS00tY08tTnJtMjY5Y1YzUFRWQ3A3aGVIelBhMnhZWnV3T2tIdHdYRy02YXo1aUtDVWk4Q3MtRGY1R1FzWFN4LVFVemFRNEppX3hEb1NsUmxmUkV2RDZTX0RpT1lHaE5yMDJ2aw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-10-02",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1dEVGttcnFXWDRrQ2pTRFk5OHNlS003ampZcDAwcGpqWVJhbjVIX0NuazVKQ3lfRW5rWjVPcXVrTnlPYkZvZ0p1Y1RYUmVKZ3ZndURKT050MnhwdTB0SHlncUZOQ2E5TTNJTXdDUko4STVtN01YeWZmVUZ3bVRwOXFaMnJtV2JlSDJidFV0VnVqcF90V0ZLSlJzNS1yOGJSbVNTTXJ0ODE?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-10-08",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObzRNYXc3TDZwd0xrNFl4cXhUQkMxeXJVYlh4UTNGeGh2WWtDVUx2b3NUZmNZdGxIZ1VBS3BUMEpKTXRJRm9ZdTBsdVdTMTNiVHZZRDdHVExXREtvV3pDd0hLNlFmN3NDM2R3a20tQjJ5WUx4ODVRa3pTUnMxVEpTWFJmWE1oQ0hhaEY3enpuckprRWMzRW04TzBuQUduVUdLZzVURlM3aw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-11-20",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGlDNGJ5QlNwSEpjZVV6SmwyOS1RQ011T1dxVjZMQWN4RXlTZngyajNGMTI1c3VVdXlYNlFFWF9fRTR0WS1BSlNUeEp6RXBBZUhHY3NESVJrT0owWnRUNmo5WGNQMnlpME9SMndRanpFSVh0SnNDZlhUS083UUZPQTNRdmdhLURCRExLbFpnZjNodzJ2d293cnREc204Tmo1SGFjdlN2VTMxRzVRZXMtbENCUm9rZV8tMU1nd1QtbHJfUQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "주요판결 - 대한민국 법원",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGJKRTdydEN4OWxucVdsQmhnQmRweC1XTmpnY2tueC0wZW14dndZcGtVNlZ6bW9od3JreS1EWHZOdGppRGlWcXd3YWZEV3lMNm1HYkdLY0szUWY1QjdIem1yZTVaTlFCUjlFVjhvWExQTllCbk8yVWJxQmdDazhRRzFaNW00UzdtZVU5bXhKR0dJR3BTRUhFRmpaTjQxR0UtUm85TFlB?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-08-22T02:15:33+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-08-22T22:44:22+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        },
+        {
+          "updatedAt": "2026-08-28T09:57:56+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 3
+        },
+        {
+          "updatedAt": "2026-09-11T04:36:02+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 4
+        },
+        {
+          "updatedAt": "2026-09-11T06:49:54+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 5
+        },
+        {
+          "updatedAt": "2026-09-30T15:34:11+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 6
+        },
+        {
+          "updatedAt": "2026-10-02T20:16:42+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 7
+        },
+        {
+          "updatedAt": "2026-10-09T04:47:28+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 8
+        },
+        {
+          "updatedAt": "2026-11-21T07:35:07+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 9
+        },
+        {
+          "updatedAt": "2026-12-20T17:40:42+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 10
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "9a43d4745f655805d5837f00b7461f386b80a9919d0f100fbb7cd2ca355cc95f"
+    },
+    {
+      "id": "20261220-FR-FA022FAE-4196",
+      "title": "한·페루 협정·MOU 교환식 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-20T07:30:00+09:00",
+      "publishedAt": "2026-12-20T07:30:00+09:00",
+      "firstCollectedAt": "2026-12-20T08:22:48+09:00",
+      "updatedAt": "2026-12-20T08:22:48+09:00",
+      "summary": "한·페루 협정·MOU 교환식 - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·페루 협정·MOU 교환식 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JVU9Fc0pUTE1zN2l3a0FKMTY1NkhteEtZUkdtOTBqQlU1OFlJb183bHU2YzFyTmJ2blRtd2lydnU4TTJMdmR3VlA3NXJUaXJvTEZ0Z3ViQU9ueWxESFN2aThiVHlYaFI1d0E?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "fa022faeeb998a2901871a950c047dd4d38b007f181fe7938f81f818855b1123"
+    },
+    {
+      "id": "20261220-FR-C88AA79A-4197",
+      "title": "한·페루 정상회담 확대회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-20T07:38:21+09:00",
+      "publishedAt": "2026-12-20T07:38:21+09:00",
+      "firstCollectedAt": "2026-12-20T08:22:48+09:00",
+      "updatedAt": "2026-12-20T08:22:48+09:00",
+      "summary": "한·페루 정상회담 확대회담 - 사진 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "한·페루 정상회담 확대회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yemhja05YQTM2SmNnbEo2bHNTLTloeHVxbjFNemRpSkVpVm5TZUlUcG5lTVpUX2VCc24wYXE4U3ZSbkNCazJRcjlGM0VrWDBLUTFCYzFNdEV2dU0tM1VEWkpGZ2hjanNrMFE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c88aa79a8332e0e022000c1c4cc72bef7f185459919889ea125c7af9666b8fdf"
+    },
+    {
+      "id": "20261218-FR-6A6DD231-4198",
+      "title": "한·페루 정상회담 소인수회담 - 대한민국 청와대",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [],
+      "institutions": [
+        "대한민국 청와대"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-18T14:25:50+09:00",
+      "publishedAt": "2026-12-18T14:25:50+09:00",
+      "firstCollectedAt": "2026-12-20T08:22:48+09:00",
+      "updatedAt": "2026-12-20T08:22:48+09:00",
+      "summary": "한·페루 정상회담 소인수회담 대한민국 청와대",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 청와대",
+          "title": "한·페루 정상회담 소인수회담 - 대한민국 청와대",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qcGZXSWxPa1M3WWVfU3JSeXo4Q0gxSTBRaklPbFVCUTB1dGVTb3gzNkF5YkdlLWJmc2lLeC1UWTFaaFNyZnVraEJpRXZDLVdhY1ducE8yVE1WRGVXS19zbTVaUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6a6dd2316b1442d53905bd67beb1c84fba5f874068041c2af29f0175eeeabd12"
+    },
+    {
+      "id": "20261219-DP-44910D45-4195",
+      "title": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" - 한국일보",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "대통령실",
+      "countries": [],
+      "institutions": [
+        "한국일보"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-12-19T11:17:00+09:00",
+      "publishedAt": "2026-12-19T11:17:00+09:00",
+      "firstCollectedAt": "2026-12-20T05:28:00+09:00",
+      "updatedAt": "2026-12-20T05:28:00+09:00",
+      "summary": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" 한국일보",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "한국일보",
+          "title": "'조작기소 특검' 출범 앞 여야 공방... \"대통령 탈옥\" vs \"불공정 수사\" - 한국일보",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjLXNpUzFLX1gweUFvczQxQldJcGNoTVhaV0YzYnJreXRaR01WVjFVSk1iMUZfNk8tdUZTdENzbmxiek1JQ3p2YnR4WnZkLXBiNXFoM0RGb0l3MENjQVV4OTFFc0oyM3VFZ0hhRW5R0gFzQVVfeXFMTWFVaTdwU29kaENsa2RpRjZJUDdKVV9TUjJmc3l3ZHJWVzNnUk1CV3VHUDBqckd1a1dzWDhVOHlVOGRlcTNKZmFlOVZwSzBKYUNrVWk0aUtXNEZDVFRHdzZ4akIzUXJwcFVBTndEc3dfUEdKUQ?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "44910d459760c1cd85ff95aaa031c267f83ae9ca7beb9e3c990373a3ea2c3ee5"
+    },
+    {
+      "id": "20261220-FR-EC1B0621-4194",
+      "title": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-20T01:58:46+09:00",
+      "publishedAt": "2026-12-20T01:58:46+09:00",
+      "firstCollectedAt": "2026-12-20T05:27:59+09:00",
+      "updatedAt": "2026-12-20T05:27:59+09:00",
+      "summary": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "「경제안보외교센터–日 지경학연구소 2026 경제안보 공동 워크숍」 개최 - 대한민국 정책브리핑",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzBoTU92dXFrcTNkZXpiV0RPME9SMUtDNy1zT0RoQ19NSlcwUko3WERUVFhtWUdCUmtxREV1LVI4dTdkVlNtNzhhcmZnTmhDQ2RabEJfczRNTGx0RDN4dzhrVWFrcVFuQWl5RTVxXzBlNjZfSkd1bmxqeUw3ZFBHWW53eUR2dEtyX1dB?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "ec1b0621ba557d042a606eeb1cc5160f974abb99a2fef7e7724427a574aebc3d"
+    },
+    {
+      "id": "20261219-FR-26C25D60-4193",
+      "title": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" - 뉴시스",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "정상외교",
+      "countries": [
+        "미국"
+      ],
+      "institutions": [
+        "뉴시스"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-12-19T16:57:04+09:00",
+      "publishedAt": "2026-12-19T16:57:04+09:00",
+      "firstCollectedAt": "2026-12-20T02:31:23+09:00",
+      "updatedAt": "2026-12-20T02:31:23+09:00",
+      "summary": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" 뉴시스",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "한미 정상회담에 與 \"동맹의 내실 다진 정상외교\" 野 \"돈만 퍼준 참담한 외교 성적표\" - 뉴시스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OcjZoZlh6eS1uQWxfRUtWWDU2UUUyYlRsQ0ZCTUVkRVc1M0d0ZVJfa1NtX0ZyYnFDYzJoRWI2aDVIa0NEbWFGbmxjdGZVVW5za0xqaHRIQkI0MGdaa1hzWtIBeEFVX3lxTFByVFJlcFhldFdnb3VxblJ6Q3R6UHBBWjlUblkwQXdnWGh0ZVl6d2hOODJSU1p4ZXBHMG53TzRCWFBoRlRBOWV5TzBCMDhPVUk4b2ZrWFhPbTdaNGlhLXFMTTlQMEZOWEVONXhYQ0I1cEQwM2FFMEh3SA?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "26c25d601033a672cf8208dc50c0b238449acd0838694b61503ce293d19a47ba"
     },
     {
       "id": "20261110-FR-96FD4F4F-2973",
@@ -5942,61 +6609,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "df65039170de318a3a6613a72dc502aa08ae75723659a24d1852b8b9b48e5f67"
-    },
-    {
-      "id": "20261119-FR-FF76BAFD-3331",
-      "title": "한·중국 정상회담 - 대한민국 청와대",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "정상외교",
-      "countries": [
-        "중국"
-      ],
-      "institutions": [
-        "대한민국 청와대"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-19T05:11:20+09:00",
-      "publishedAt": "2026-11-19T05:11:20+09:00",
-      "firstCollectedAt": "2026-11-21T01:00:22+09:00",
-      "updatedAt": "2026-12-17T08:12:42+09:00",
-      "summary": "한·중국 정상회담 대한민국 청와대",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 청와대",
-          "title": "한·중국 정상회담 - 대한민국 청와대",
-          "date": "2026-11-19",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aZ3pBZnp4Q2pGcHNsRmVFU2ZHY0Jtc3RvQWZwdk1FQUxrQjk1RnBrMHA0OVRhdXBYNHNJbm1ZSDU1cnNiQ2ljNldrN21WME05TzhjV1ZkX282UGdxblctVEdYaw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 청와대",
-          "title": "한·영국 정상회담 - 대한민국 청와대",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83Vm0yVGhTQWZFS1FRUUlYbWVWOVF4c1psWkRKM09ia0NQUWxGQk0xSlI3VVF1YzFLdmx4N3RyVVRSQ2x1S01jeHpfSldQbGVkRlpLT295QTU4MEk4Mkh1cnM1NA?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-12-17T08:12:42+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "ff76bafda5fe9c1383000cefdc8aeeeb514e1ade745dc830fbdd90201d8072c0"
     },
     {
       "id": "20261217-FR-E62FEAF1-4129",
