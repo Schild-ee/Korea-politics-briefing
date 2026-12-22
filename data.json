@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-22T16:53:44+09:00",
-    "nextScheduledUpdate": "2026-12-22T17:23:44+09:00",
+    "lastSuccessfulUpdate": "2026-12-23T00:44:49+09:00",
+    "nextScheduledUpdate": "2026-12-23T01:14:49+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-22T16:53:40+09:00",
-      "finishedAt": "2026-12-22T16:53:44+09:00",
+      "startedAt": "2026-12-23T00:44:46+09:00",
+      "finishedAt": "2026-12-23T00:44:49+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 27,
-      "duplicates": 26,
-      "rejected": 170,
-      "rejectedByDate": 167,
+      "acceptedCandidates": 26,
+      "duplicates": 27,
+      "rejected": 171,
+      "rejectedByDate": 168,
       "rejectedByRelevance": 3,
       "rejectedAsCommentary": 0,
-      "newIssues": 3,
+      "newIssues": 1,
       "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -64,6 +64,99 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261221-DP-1B377705-4227",
+      "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T18:23:54+09:00",
+      "publishedAt": "2026-12-21T18:23:54+09:00",
+      "firstCollectedAt": "2026-12-22T03:49:32+09:00",
+      "updatedAt": "2026-12-23T00:44:47+09:00",
+      "summary": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1h4S19qTm1FVnIyU3ItNzZUaEU5VmZBUXlEcjl0eVdpcWtjR042Sk92THh6MTBCdDFXQnNjMXJMRXlDb3NWZmFxb0wyYnZpcXNGUmR6YldmV3NmOURyZGpYbjA1WUc1X1dBTDhPZkd0ZkNNNkxOTVV2UG9aaFRUc29lM3k3eDQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnFqZWdwdlR3cjVEV3lhbDktcFJrLXRlcGRWQTFrQmUxanZxQ1p3OHM4YWxYSWFNU195aUtpWjBpQ0NWWHFoWG5CM2ZWZk8wdkdCbG1BcC15U1dCdTd1ZmFYblpiTGtBbWJ5Y3Vvb3l0UUtRWFJqamlYOUEzc3dIN1JDd2w2RWU2VWc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-23T00:44:47+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "1b377705c481e5a4973e25d6189969d757c2229c07e30c93b916c76eb878ef8e"
+    },
+    {
+      "id": "20261221-FR-C15C262F-4232",
+      "title": "2026년 이민자체류실태 및 고용조사 결과 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T12:11:47+09:00",
+      "publishedAt": "2026-12-21T12:11:47+09:00",
+      "firstCollectedAt": "2026-12-23T00:44:47+09:00",
+      "updatedAt": "2026-12-23T00:44:47+09:00",
+      "summary": "2026년 이민자체류실태 및 고용조사 결과 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2026년 이민자체류실태 및 고용조사 결과 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0za2ZVeGt2UFRwekRXN0tKT2lJc2owRTJibGVEOVNqa0tXc3djOC1KSlY0eEFqMHN6UkNQTldfdmVBeTJHZlRWeHdrTmhORFhISDEzTVNLZ2d5R1I4VW1HMDFoZVBGN3ZCRldaWExMTkEzYmx4Zk04?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c15c262f73ac9f4715d94f5aee47db3d153ed6196c38e17f419acb4e00a61940"
+    },
     {
       "id": "20260810-DP-56AB35E4-225",
       "title": "전국법원 주요판결 - 대한민국 법원",
@@ -1205,46 +1298,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "61fe076da9fd7f4bebbea9b430aebcb2ab8c89c817a4890e7fa02e985467e048"
-    },
-    {
-      "id": "20261221-DP-1B377705-4227",
-      "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "외교·대외관계",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T18:23:54+09:00",
-      "publishedAt": "2026-12-21T18:23:54+09:00",
-      "firstCollectedAt": "2026-12-22T03:49:32+09:00",
-      "updatedAt": "2026-12-22T03:49:32+09:00",
-      "summary": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1h4S19qTm1FVnIyU3ItNzZUaEU5VmZBUXlEcjl0eVdpcWtjR042Sk92THh6MTBCdDFXQnNjMXJMRXlDb3NWZmFxb0wyYnZpcXNGUmR6YldmV3NmOURyZGpYbjA1WUc1X1dBTDhPZkd0ZkNNNkxOTVV2UG9aaFRUc29lM3k3eDQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "1b377705c481e5a4973e25d6189969d757c2229c07e30c93b916c76eb878ef8e"
     },
     {
       "id": "20261221-DP-BE4592B6-4222",
