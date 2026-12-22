@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-23T00:44:49+09:00",
-    "nextScheduledUpdate": "2026-12-23T01:14:49+09:00",
+    "lastSuccessfulUpdate": "2026-12-23T06:21:52+09:00",
+    "nextScheduledUpdate": "2026-12-23T06:51:52+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-23T00:44:46+09:00",
-      "finishedAt": "2026-12-23T00:44:49+09:00",
+      "startedAt": "2026-12-23T06:21:50+09:00",
+      "finishedAt": "2026-12-23T06:21:52+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 26,
+      "acceptedCandidates": 25,
       "duplicates": 27,
-      "rejected": 171,
-      "rejectedByDate": 168,
-      "rejectedByRelevance": 3,
+      "rejected": 172,
+      "rejectedByDate": 170,
+      "rejectedByRelevance": 2,
       "rejectedAsCommentary": 0,
-      "newIssues": 1,
+      "newIssues": 0,
       "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -64,6 +64,59 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261221-DP-6326B581-4211",
+      "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T15:45:22+09:00",
+      "publishedAt": "2026-12-21T15:45:22+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-23T06:21:51+09:00",
+      "summary": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tekdJdXlVRFphTE10V1R4Um85NGtYQ1EwOWlDQ1hsV0oyWHc4NFJzckhIVG4wdWVLaHF6Y1Y2T0ZwZG14RDluNmNITjZFRFJHQ1ZleS1mWUNPaUcwLU54enBCd2tkdjRVUXJyNg?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMk5VWTlNeE9pTUVMTFZjbXJERUljNERZSkI3d3NUOEpYS21mOVIzZWpVTVJXQS1JRUV4RVYzNDlhU1VQSjgtbkxoc3c2VktVMG14YmI2Z0hRU0xsWW40RG5MaFZ0ejlQUlE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-23T06:21:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6326b5815bd6dd1c8a70aa6b29ab67dfba1a6161b01a27c64560e0e8078c614b"
+    },
     {
       "id": "20261221-DP-1B377705-4227",
       "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
@@ -2006,46 +2059,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "3a9390082806d572f41d56ef506b7fc06e016813c3b06322b8fe2a6bd183c22a"
-    },
-    {
-      "id": "20261221-DP-6326B581-4211",
-      "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T15:45:22+09:00",
-      "publishedAt": "2026-12-21T15:45:22+09:00",
-      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
-      "updatedAt": "2026-12-21T17:42:54+09:00",
-      "summary": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tekdJdXlVRFphTE10V1R4Um85NGtYQ1EwOWlDQ1hsV0oyWHc4NFJzckhIVG4wdWVLaHF6Y1Y2T0ZwZG14RDluNmNITjZFRFJHQ1ZleS1mWUNPaUcwLU54enBCd2tkdjRVUXJyNg?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "6326b5815bd6dd1c8a70aa6b29ab67dfba1a6161b01a27c64560e0e8078c614b"
     },
     {
       "id": "20261221-DP-BC9E1B4B-4212",
