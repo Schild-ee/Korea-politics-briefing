@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-23T10:39:14+09:00",
-    "nextScheduledUpdate": "2026-12-23T11:09:14+09:00",
+    "lastSuccessfulUpdate": "2026-12-23T17:39:04+09:00",
+    "nextScheduledUpdate": "2026-12-23T18:09:04+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-23T10:39:10+09:00",
-      "finishedAt": "2026-12-23T10:39:14+09:00",
+      "startedAt": "2026-12-23T17:39:01+09:00",
+      "finishedAt": "2026-12-23T17:39:04+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 26,
-      "duplicates": 23,
-      "rejected": 173,
-      "rejectedByDate": 171,
+      "acceptedCandidates": 21,
+      "duplicates": 20,
+      "rejected": 176,
+      "rejectedByDate": 174,
       "rejectedByRelevance": 2,
       "rejectedAsCommentary": 0,
-      "newIssues": 3,
-      "updatedIssues": 1,
+      "newIssues": 2,
+      "updatedIssues": 2,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -65,6 +65,46 @@
   },
   "issues": [
     {
+      "id": "20261223-DP-D18FBAD9-4237",
+      "title": "정부, 2차 공공기관 이전 계획 발표…174곳 지방 이전 확정 - 전기신문",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "전기신문"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-12-23T10:42:05+09:00",
+      "publishedAt": "2026-12-23T10:42:05+09:00",
+      "firstCollectedAt": "2026-12-23T17:39:03+09:00",
+      "updatedAt": "2026-12-23T17:39:03+09:00",
+      "summary": "정부, 2차 공공기관 이전 계획 발표…174곳 지방 이전 확정 전기신문",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "전기신문",
+          "title": "정부, 2차 공공기관 이전 계획 발표…174곳 지방 이전 확정 - 전기신문",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GdXYycUc5czNmVlhJd1NyZ1h1MnEtZmRyNXZIX1VVUnJNbzJ1TWs5N1o4X3M2NWViLXIyYlF6QU9NTW9MUk9sWXNMLXNxSHVHbXpwS2V2Tzhla3FtV1RmQWwwWEF1MWRDWGhjbtIBcEFVX3lxTE9ieFhUdDZxcHZmc1Z5MFpVNldGSHJGZlNNeUFHVzNyUmxmdzF3OVliZDNKbUxFQzN3SXpzMktEWEhWT0Y3MFdGQndqMENaMzByOWRXSURUY3h5eWxiWDBaZ3hBTUc5cW81M2NUc091dHI?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d18fbad999bf50ad014b087e4539ded14664fda1afbf81fec6508163fee13a4f"
+    },
+    {
       "id": "20260810-DP-56AB35E4-225",
       "title": "전국법원 주요판결 - 대한민국 법원",
       "primaryCategory": "국내 정치",
@@ -81,7 +121,7 @@
       "occurredAt": "2026-08-10T14:37:13+09:00",
       "publishedAt": "2026-08-10T14:37:13+09:00",
       "firstCollectedAt": "2026-08-10T19:04:32+09:00",
-      "updatedAt": "2026-12-23T10:39:11+09:00",
+      "updatedAt": "2026-12-23T17:39:02+09:00",
       "summary": "전국법원 주요판결 대한민국 법원",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -620,6 +660,13 @@
           "date": "2026-12-23",
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNV3VuYkdNUDZMaVV5d09MTWsycVNQY2FEcE94LThydmJteEZpUUNxazBBbTlUazU4QTN6bko4bExUSjFFRnFHUDhVd0R0TXU2N2FYbG9QVnI3YzNCRUtvbWxEU2RZUDdrLTZZbzFaRXdDTXZvNXlnYUFjZTRYTVluZHVKZDdTZ0xyY3N1VWZlU0RqbGFLbFdBNWtnMTk2LTNYd0xpRmx0Rk1LdkdQNXk2U3VpUTYwVTRXZjhmMXNlNmZJcVN2MERmNEVyeDlBZ2l6QWY5ei1vaFExUGNwX0VoUW5JRlplYlRBejFadmxoNU5KelBzUmZJOE1FcVhFNktsRGE5c056akh5aEhlMDZKdE5tNWc4QjFPZVFnVEhFXzZEWnlBNnp5MldDVXVfaGotbGc?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "전국법원 주요판결 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPY0FsS192NlRHNDVEa0ZHX0xsSDhpdXIwM1BWU2NBY2M3a2NxdklXM0ZMdDlIVG9mSndzSnhnd3ZtQkxuUlNfNDBCMF82RWZJdkpvcTlDa210ME92aWgzRWhFdF8tdjNhTFZMVlV4X1FrSTJxMFBJNHcyZWM1aHRreWgzMzB0Z3lkaFMzRGhxcDBySTlVdEt6QXVsUk10eUZkNksxQW5GamxhRllhMUdGeXhNTFdSRHR0MTlIcjdaUlU5bGpaSXJIT3VWVkluWFY3Ti05S1NYOUhQTzNLam1ncEJaSGF2ZDhkUVJDc3BpdlgtcDJVNDB4YUxfNmhQcThHZ2xLQ0RGRnJQZTNhTGJPdDAtUmdjOHlYUFN5cDVSaW54dHF3RUphVGpQODhTUFE2d2c?oc=5",
+          "official": true
         }
       ],
       "revisionHistory": [
@@ -997,6 +1044,11 @@
           "updatedAt": "2026-12-23T10:39:11+09:00",
           "reason": "새로운 관련 출처 추가",
           "previousSourceCount": 75
+        },
+        {
+          "updatedAt": "2026-12-23T17:39:02+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 76
         }
       ],
       "corrected": false,
@@ -1004,6 +1056,99 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "56ab35e46dfd89a5cfc56be3f41206d7410cc58c5e2938d30fd3193fccdad9df"
+    },
+    {
+      "id": "20261221-FR-22C5520E-4231",
+      "title": "훈련기에서 군함까지! 대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T19:41:13+09:00",
+      "publishedAt": "2026-12-21T19:41:13+09:00",
+      "firstCollectedAt": "2026-12-22T16:53:41+09:00",
+      "updatedAt": "2026-12-23T17:39:02+09:00",
+      "summary": "대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "훈련기에서 군함까지! 대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFR4Z3RZcVJJWGxZUjFyUjVpenhCNUZhc1BBTjR5dTNLUXNOc09zUHhYbWRTdTg3R0E2ejNHb0cwMnRrNXBDNUxVaE5iZ25iYmhuRzI3V0NteGgyMXZhSklJMjVGc1NnLTgxQWUxT2prTTNvbDdGY2RTazUzQVJJajJoaThpZGl5WVE?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "훈련기에서 군함까지! 대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzVjNTMxUnRvOGtMVUFoV3lIQlFMb0RiT2FMd2RaaVh6UkR5ZGVCNXZxa0RBa3RwNU4wMjY2bjZDUzdoeklvOC1OOTBYbk9tb0R3SzRUdTl4bFZFcmFVdENucGJFLWxaME1xU3lHRmlQUTBIWERmc3ctTHp4dkJRU0lvdmlLT0h4Wm5VTw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-23T17:39:02+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "22c5520eedf00400813cf0a5b58816ccabd37dc928059bce6ed5cc39d8bd8cb6"
+    },
+    {
+      "id": "20261223-FR-75FEF092-4236",
+      "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "재외국민",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T13:30:00+09:00",
+      "publishedAt": "2026-12-23T13:30:00+09:00",
+      "firstCollectedAt": "2026-12-23T17:39:02+09:00",
+      "updatedAt": "2026-12-23T17:39:02+09:00",
+      "summary": "'재외국민 119응급의료상담서비스' 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2pjV2hoN3hKYzFtZGNrNi10dzJQUjM0cjFaVlgweEc2VUNaQXVCcThuM2FoZlE4cmV0UWVJNHEtMUdCODBRUXFHSGFpMTd4VFNJZ3pqQWhXaUdZMGo0ajBXMkFNM1dQR3R3MUlNSFVfeWdScWVGSE1IVHduM3VodTN1eFUtQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "75fef0920d7a72708cbdfdd3df869ae33d52fedcc1cc69b0e083617075b99d38"
     },
     {
       "id": "20261223-DP-0099E09B-4233",
@@ -1350,46 +1495,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "28aca3558d6c4fbfdc381521ba951093f6ee9876cda5547025aefe4fed0bf213"
-    },
-    {
-      "id": "20261221-FR-22C5520E-4231",
-      "title": "훈련기에서 군함까지! 대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T19:41:13+09:00",
-      "publishedAt": "2026-12-21T19:41:13+09:00",
-      "firstCollectedAt": "2026-12-22T16:53:41+09:00",
-      "updatedAt": "2026-12-22T16:53:41+09:00",
-      "summary": "대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "훈련기에서 군함까지! 대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFR4Z3RZcVJJWGxZUjFyUjVpenhCNUZhc1BBTjR5dTNLUXNOc09zUHhYbWRTdTg3R0E2ejNHb0cwMnRrNXBDNUxVaE5iZ25iYmhuRzI3V0NteGgyMXZhSklJMjVGc1NnLTgxQWUxT2prTTNvbDdGY2RTazUzQVJJajJoaThpZGl5WVE?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "22c5520eedf00400813cf0a5b58816ccabd37dc928059bce6ed5cc39d8bd8cb6"
     },
     {
       "id": "20261221-DP-524F739A-4228",
