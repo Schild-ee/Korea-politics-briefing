@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-23T06:21:52+09:00",
-    "nextScheduledUpdate": "2026-12-23T06:51:52+09:00",
+    "lastSuccessfulUpdate": "2026-12-23T10:39:14+09:00",
+    "nextScheduledUpdate": "2026-12-23T11:09:14+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-23T06:21:50+09:00",
-      "finishedAt": "2026-12-23T06:21:52+09:00",
+      "startedAt": "2026-12-23T10:39:10+09:00",
+      "finishedAt": "2026-12-23T10:39:14+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 25,
-      "duplicates": 27,
-      "rejected": 172,
-      "rejectedByDate": 170,
+      "acceptedCandidates": 26,
+      "duplicates": 23,
+      "rejected": 173,
+      "rejectedByDate": 171,
       "rejectedByRelevance": 2,
       "rejectedAsCommentary": 0,
-      "newIssues": 0,
+      "newIssues": 3,
       "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -65,152 +65,6 @@
   },
   "issues": [
     {
-      "id": "20261221-DP-6326B581-4211",
-      "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T15:45:22+09:00",
-      "publishedAt": "2026-12-21T15:45:22+09:00",
-      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
-      "updatedAt": "2026-12-23T06:21:51+09:00",
-      "summary": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tekdJdXlVRFphTE10V1R4Um85NGtYQ1EwOWlDQ1hsV0oyWHc4NFJzckhIVG4wdWVLaHF6Y1Y2T0ZwZG14RDluNmNITjZFRFJHQ1ZleS1mWUNPaUcwLU54enBCd2tkdjRVUXJyNg?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
-          "date": "2026-12-22",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMk5VWTlNeE9pTUVMTFZjbXJERUljNERZSkI3d3NUOEpYS21mOVIzZWpVTVJXQS1JRUV4RVYzNDlhU1VQSjgtbkxoc3c2VktVMG14YmI2Z0hRU0xsWW40RG5MaFZ0ejlQUlE?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-12-23T06:21:51+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "6326b5815bd6dd1c8a70aa6b29ab67dfba1a6161b01a27c64560e0e8078c614b"
-    },
-    {
-      "id": "20261221-DP-1B377705-4227",
-      "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "외교·대외관계",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T18:23:54+09:00",
-      "publishedAt": "2026-12-21T18:23:54+09:00",
-      "firstCollectedAt": "2026-12-22T03:49:32+09:00",
-      "updatedAt": "2026-12-23T00:44:47+09:00",
-      "summary": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1h4S19qTm1FVnIyU3ItNzZUaEU5VmZBUXlEcjl0eVdpcWtjR042Sk92THh6MTBCdDFXQnNjMXJMRXlDb3NWZmFxb0wyYnZpcXNGUmR6YldmV3NmOURyZGpYbjA1WUc1X1dBTDhPZkd0ZkNNNkxOTVV2UG9aaFRUc29lM3k3eDQ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnFqZWdwdlR3cjVEV3lhbDktcFJrLXRlcGRWQTFrQmUxanZxQ1p3OHM4YWxYSWFNU195aUtpWjBpQ0NWWHFoWG5CM2ZWZk8wdkdCbG1BcC15U1dCdTd1ZmFYblpiTGtBbWJ5Y3Vvb3l0UUtRWFJqamlYOUEzc3dIN1JDd2w2RWU2VWc?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-12-23T00:44:47+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "1b377705c481e5a4973e25d6189969d757c2229c07e30c93b916c76eb878ef8e"
-    },
-    {
-      "id": "20261221-FR-C15C262F-4232",
-      "title": "2026년 이민자체류실태 및 고용조사 결과 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-21T12:11:47+09:00",
-      "publishedAt": "2026-12-21T12:11:47+09:00",
-      "firstCollectedAt": "2026-12-23T00:44:47+09:00",
-      "updatedAt": "2026-12-23T00:44:47+09:00",
-      "summary": "2026년 이민자체류실태 및 고용조사 결과 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "2026년 이민자체류실태 및 고용조사 결과 - 대한민국 정책브리핑",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0za2ZVeGt2UFRwekRXN0tKT2lJc2owRTJibGVEOVNqa0tXc3djOC1KSlY0eEFqMHN6UkNQTldfdmVBeTJHZlRWeHdrTmhORFhISDEzTVNLZ2d5R1I4VW1HMDFoZVBGN3ZCRldaWExMTkEzYmx4Zk04?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "c15c262f73ac9f4715d94f5aee47db3d153ed6196c38e17f419acb4e00a61940"
-    },
-    {
       "id": "20260810-DP-56AB35E4-225",
       "title": "전국법원 주요판결 - 대한민국 법원",
       "primaryCategory": "국내 정치",
@@ -227,7 +81,7 @@
       "occurredAt": "2026-08-10T14:37:13+09:00",
       "publishedAt": "2026-08-10T14:37:13+09:00",
       "firstCollectedAt": "2026-08-10T19:04:32+09:00",
-      "updatedAt": "2026-12-22T16:53:41+09:00",
+      "updatedAt": "2026-12-23T10:39:11+09:00",
       "summary": "전국법원 주요판결 대한민국 법원",
       "background": "",
       "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
@@ -759,6 +613,13 @@
           "date": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNWnFtdWxoVktXT2xFcENPT2dacF9yUFdoN0JZemplMzF0YjdKS3h2R0VqdW84NGg4aFJlRU83eEs1Zmp0OW1yUEpaYUVSblpmZk9lYjdEaTdWZ2JvVFdpMm1GeXdaRGcweUFSOEpDVExKTHVkbl9zb056dmRfdGF3RlhYakNjSG5tZ1Fld1pZWlVBcExIanRBenpUcEc3LUFzSy1selJoZGxXUzU0OUlrLTctOHRFekE2MDZoekdXVkFFVG9aN2luZUJrWTZyWmtSc092SXcyWmxNUDVTWUpTelhuczJ2RWpjdzI1SkJyQ3pvTFRkMjN3T2tvRVI0ZWdSaEZVejZ4NmJMZW9Yd3JVdmpVM0pldTZkN3VNNWIxM25BUENKQ3BvUnExY3ZiOXR3VUE?oc=5",
           "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "전국법원 주요판결 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNV3VuYkdNUDZMaVV5d09MTWsycVNQY2FEcE94LThydmJteEZpUUNxazBBbTlUazU4QTN6bko4bExUSjFFRnFHUDhVd0R0TXU2N2FYbG9QVnI3YzNCRUtvbWxEU2RZUDdrLTZZbzFaRXdDTXZvNXlnYUFjZTRYTVluZHVKZDdTZ0xyY3N1VWZlU0RqbGFLbFdBNWtnMTk2LTNYd0xpRmx0Rk1LdkdQNXk2U3VpUTYwVTRXZjhmMXNlNmZJcVN2MERmNEVyeDlBZ2l6QWY5ei1vaFExUGNwX0VoUW5JRlplYlRBejFadmxoNU5KelBzUmZJOE1FcVhFNktsRGE5c056akh5aEhlMDZKdE5tNWc4QjFPZVFnVEhFXzZEWnlBNnp5MldDVXVfaGotbGc?oc=5",
+          "official": true
         }
       ],
       "revisionHistory": [
@@ -1131,6 +992,11 @@
           "updatedAt": "2026-12-22T16:53:41+09:00",
           "reason": "새로운 관련 출처 추가",
           "previousSourceCount": 74
+        },
+        {
+          "updatedAt": "2026-12-23T10:39:11+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 75
         }
       ],
       "corrected": false,
@@ -1138,6 +1004,272 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "56ab35e46dfd89a5cfc56be3f41206d7410cc58c5e2938d30fd3193fccdad9df"
+    },
+    {
+      "id": "20261223-DP-0099E09B-4233",
+      "title": "“가족관계증명서”외국인도 이제 인터넷 열람·발급이 가능합니다. - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "기타 국내 정치",
+      "countries": [],
+      "institutions": [
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T10:10:48+09:00",
+      "publishedAt": "2026-12-23T10:10:48+09:00",
+      "firstCollectedAt": "2026-12-23T10:39:11+09:00",
+      "updatedAt": "2026-12-23T10:39:11+09:00",
+      "summary": "“가족관계증명서”외국인도 이제 인터넷 열람·발급이 가능합니다.",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "“가족관계증명서”외국인도 이제 인터넷 열람·발급이 가능합니다. - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPY0RzLW1SMjV5WEplNXY1TDl0WEpNU1VBbnRSeVprRU5BTkJLRnc5Tk1DQVl0UlFERk52ak9nbnR3YVFSNDlNLUp1XzhJSTVZdmpwSW5UUzZxVHV5SUZZX196d2ZKTmVLRERZSll0TDU2WU9US2Q5OEFHRW14dEJ4ZDc1bEROX3c2Q0xlUWxTbElpR1JxQ2VKYzU1UlhtV1U5SU1TSWpvRGNsQWxTYUpJZlhUMkZDYnVaT1BBMV9aVU9ud285TWtNV0JSaW5ibC1iVDJIVHRpQUtmdFo0RE5OR2VjZW9vQnpFRTV1RmNKamk4cG5XekNPRHBQM09HZk84YTlzUEJMUVRlYUhPV3BNRmFnWlR0NGxmMEhzZjBzdmlNYTNYOWdxRUhHOVdjMXU2TThGRU9QUFk?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0099e09b84c0f56a47f3766333b9c98beb645e107fef14b8f111fd9e695cbf03"
+    },
+    {
+      "id": "20261222-DP-F2A1212F-4234",
+      "title": "제54회 국무회의 결과 관련 김성완 대변인 서면 브리핑 - 대한민국 청와대",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 청와대"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-22T17:23:15+09:00",
+      "publishedAt": "2026-12-22T17:23:15+09:00",
+      "firstCollectedAt": "2026-12-23T10:39:11+09:00",
+      "updatedAt": "2026-12-23T10:39:11+09:00",
+      "summary": "제54회 국무회의 결과 관련 김성완 대변인 서면 브리핑 대한민국 청와대",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 청와대",
+          "title": "제54회 국무회의 결과 관련 김성완 대변인 서면 브리핑 - 대한민국 청와대",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tNG5WSmtVWmNTckJIUkxSTi1EYmdxYkxWQmhRd19VTkVuYXlNaTVwYVBsaEg5SmNmR1prdTBGVGtqSjVpX05xd1BCeTlnSEVKeW5Qb3E2TC1oZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f2a1212fa2524715e076239a8c9bc7c5ab8bdffe6598e8fc28692ffaf3b3c338"
+    },
+    {
+      "id": "20261221-DP-0D47E3AD-4235",
+      "title": "[Quest.5] 내년부터 싹 바뀝니다 (청년·출산 필수 시청) - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T17:27:57+09:00",
+      "publishedAt": "2026-12-21T17:27:57+09:00",
+      "firstCollectedAt": "2026-12-23T10:39:11+09:00",
+      "updatedAt": "2026-12-23T10:39:11+09:00",
+      "summary": "[Quest.5] 내년부터 싹 바뀝니다 (청년·출산 필수 시청) 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[Quest.5] 내년부터 싹 바뀝니다 (청년·출산 필수 시청) - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNU5xWGZOREVNUmhHMDBDS25YVFdqRWlyb1g3cVNCdG5qbWRVd0dTZC1PSVh0SWF1ek1yeENQV2VSLTdObDFTZUhkQ1FWSW0xUG4wU2d3LTFjSDBNOF8xN1NnSTJ0QjAyYWtsVnZoZzlocnF6VmxOeDRDYWJPbTd2TE02MGhjSFp3bENiOUoxdXFndXZqalZ5d0VaZGFabWFpZUE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0d47e3ad40a17c4a122fdae1b29f65fabc1f4ca790663c6dc97887ff84bb55d5"
+    },
+    {
+      "id": "20261221-DP-6326B581-4211",
+      "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T15:45:22+09:00",
+      "publishedAt": "2026-12-21T15:45:22+09:00",
+      "firstCollectedAt": "2026-12-21T17:42:54+09:00",
+      "updatedAt": "2026-12-23T06:21:51+09:00",
+      "summary": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tekdJdXlVRFphTE10V1R4Um85NGtYQ1EwOWlDQ1hsV0oyWHc4NFJzckhIVG4wdWVLaHF6Y1Y2T0ZwZG14RDluNmNITjZFRFJHQ1ZleS1mWUNPaUcwLU54enBCd2tkdjRVUXJyNg?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'병원 가지 않고 집에서'…비대면진료 24일부터 본격 시행 - 대한민국 정책브리핑",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMk5VWTlNeE9pTUVMTFZjbXJERUljNERZSkI3d3NUOEpYS21mOVIzZWpVTVJXQS1JRUV4RVYzNDlhU1VQSjgtbkxoc3c2VktVMG14YmI2Z0hRU0xsWW40RG5MaFZ0ejlQUlE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-23T06:21:51+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "6326b5815bd6dd1c8a70aa6b29ab67dfba1a6161b01a27c64560e0e8078c614b"
+    },
+    {
+      "id": "20261221-DP-1B377705-4227",
+      "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T18:23:54+09:00",
+      "publishedAt": "2026-12-21T18:23:54+09:00",
+      "firstCollectedAt": "2026-12-22T03:49:32+09:00",
+      "updatedAt": "2026-12-23T00:44:47+09:00",
+      "summary": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1h4S19qTm1FVnIyU3ItNzZUaEU5VmZBUXlEcjl0eVdpcWtjR042Sk92THh6MTBCdDFXQnNjMXJMRXlDb3NWZmFxb0wyYnZpcXNGUmR6YldmV3NmOURyZGpYbjA1WUc1X1dBTDhPZkd0ZkNNNkxOTVV2UG9aaFRUc29lM3k3eDQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "명의도용 차단부터 국민비서 알림 19종 확대까지! '2026 대한민국 정부혁신 박람회' - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnFqZWdwdlR3cjVEV3lhbDktcFJrLXRlcGRWQTFrQmUxanZxQ1p3OHM4YWxYSWFNU195aUtpWjBpQ0NWWHFoWG5CM2ZWZk8wdkdCbG1BcC15U1dCdTd1ZmFYblpiTGtBbWJ5Y3Vvb3l0UUtRWFJqamlYOUEzc3dIN1JDd2w2RWU2VWc?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-23T00:44:47+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "1b377705c481e5a4973e25d6189969d757c2229c07e30c93b916c76eb878ef8e"
+    },
+    {
+      "id": "20261221-FR-C15C262F-4232",
+      "title": "2026년 이민자체류실태 및 고용조사 결과 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T12:11:47+09:00",
+      "publishedAt": "2026-12-21T12:11:47+09:00",
+      "firstCollectedAt": "2026-12-23T00:44:47+09:00",
+      "updatedAt": "2026-12-23T00:44:47+09:00",
+      "summary": "2026년 이민자체류실태 및 고용조사 결과 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "2026년 이민자체류실태 및 고용조사 결과 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0za2ZVeGt2UFRwekRXN0tKT2lJc2owRTJibGVEOVNqa0tXc3djOC1KSlY0eEFqMHN6UkNQTldfdmVBeTJHZlRWeHdrTmhORFhISDEzTVNLZ2d5R1I4VW1HMDFoZVBGN3ZCRldaWExMTkEzYmx4Zk04?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "c15c262f73ac9f4715d94f5aee47db3d153ed6196c38e17f419acb4e00a61940"
     },
     {
       "id": "20261221-DP-F08B4908-4229",
