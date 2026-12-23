@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-23T17:39:04+09:00",
-    "nextScheduledUpdate": "2026-12-23T18:09:04+09:00",
+    "lastSuccessfulUpdate": "2026-12-24T01:28:05+09:00",
+    "nextScheduledUpdate": "2026-12-24T01:58:05+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-23T17:39:01+09:00",
-      "finishedAt": "2026-12-23T17:39:04+09:00",
+      "startedAt": "2026-12-24T01:27:58+09:00",
+      "finishedAt": "2026-12-24T01:28:05+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 21,
+      "acceptedCandidates": 29,
       "duplicates": 20,
-      "rejected": 176,
-      "rejectedByDate": 174,
-      "rejectedByRelevance": 2,
+      "rejected": 168,
+      "rejectedByDate": 165,
+      "rejectedByRelevance": 3,
       "rejectedAsCommentary": 0,
-      "newIssues": 2,
-      "updatedIssues": 2,
+      "newIssues": 9,
+      "updatedIssues": 3,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -64,6 +64,738 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261223-FR-75FEF092-4236",
+      "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "재외국민",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T13:30:00+09:00",
+      "publishedAt": "2026-12-23T13:30:00+09:00",
+      "firstCollectedAt": "2026-12-23T17:39:02+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "'재외국민 119응급의료상담서비스' 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2pjV2hoN3hKYzFtZGNrNi10dzJQUjM0cjFaVlgweEc2VUNaQXVCcThuM2FoZlE4cmV0UWVJNHEtMUdCODBRUXFHSGFpMTd4VFNJZ3pqQWhXaUdZMGo0ajBXMkFNM1dQR3R3MUlNSFVfeWdScWVGSE1IVHduM3VodTN1eFUtQQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGFWNzNDR1RGdndGUHFnaXJudVpsQlF3a0ItWml5ZFE4ZFZKNkVzLUEzMkg0U1BpS21HU2JmYU5jZFJNMkxqNE1JemtWMHZLWjdGNldmUzVkc0JwMndCMVBZa3N2WnRUMHBqN3NJaEJfUzFPdmRkVE85enVFcDNNYzZxTW13Q3dD?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-24T01:27:59+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "75fef0920d7a72708cbdfdd3df869ae33d52fedcc1cc69b0e083617075b99d38"
+    },
+    {
+      "id": "20260813-FR-192500B5-312",
+      "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "국방부",
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-08-13T19:50:57+09:00",
+      "publishedAt": "2026-08-13T19:50:57+09:00",
+      "firstCollectedAt": "2026-08-13T21:36:29+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "국방부 일일 정례 브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-08-13",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZXZTVFJUSkV2ejZUM0l3WkVxUi1YbWFPMmEyM3lYVWJOaDNxbXdEcjlDbk9Qa0ZJdTBtQUFDOElrVHJHWGVna1I4MFh4Z2RtakxMcVMzZmpCMGJYTURTb1ZhSXpmMDlIM1AxRWhjaWpMXzQwMEpF?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-08-25",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vcWlTcTMyalFzVlp5aEhnalRpeUk2dEZfRHFXMUxyNW1lTzAtdHpVOHplMmU3WERzMG8waXhEeUJyOGliZHdGQnZaMU9KVlM2ZUtoQzVFUF82UTRHdzhHRk5XNkMySmVlaHdVYjFvdUFoeXV2WlhF?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-03",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Ukc2LUtDU09uRDdDbFEtaWlPaWYxQzdPX18zTEV4NWQxbVFULU9HLVpvREJSQlluVExxUGtvekc0bG1wTk8xMWR0UDNaajhGQ0lJSVJnXzUyNkR5WlBieTMxWU9oWmh6dl8xemxDNTlnTXQzSXVB?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-07",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56aXlpOWMyNWRGclZFS1NIQjNCWHBqQ2RKczh6c3AxUHcyNmlQYjBLQnBDWDBUTWpLR0xXQnR3bHdxSTlMTWlVNVNMOTdSTmlZc3NwcFRjYVZDWXZsRU1GS3hxMTJsamNOdDByUEd6ZlMzU2NE?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-14",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjc0JERGlUZVl2WWVrLVU4T3h4N2tzVzd3NkVVR1lMQUsxUEVXRzRTWjZqdDZ2LTY3SFpoM1JPNDQzLXpvVkVFdkt5SE9QWGVSU3dCeTFTNFNMV2ZCa0w5dnBCbnJWd2l3Y0JwRnVTQlpiTkdiQ2lZ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-15",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tVjBwUXJfekhKUlNGdk9fc0RJemNKcnBUNjgwVU9sRXc2R0dVUFJDZ0x4QkNDS1JVS3E3WEx1ai1Ebm10bnZSRzFmaHVtYzFiYUZWR0FRbEFkekVpbUU3bTZuT2dyVkJmNk02NzRNNGc0dEVyS3Nr?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-09-22",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JQ2x4UUxRQWVpWERQQzNCbmRyMllwRk5FWGY0Tk15SFpydEpJX3V1V05SSTdGR0tFeUFxU29KX3R0Z195SExCMDJ6UnQxRGxXTjcxTERCVU5RRlo5c3NMdXM2ckpncXhOdE8xby1pYWRINGlicVpR?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-10-27",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVUJSNlZucElrOXpnR2FQaWZiUXI1SDJ3SVRIQTJtODJ5TnBWTXBSRHVMd0c3VVgtQmM3UmpSTlFTT0k2TTByX2tFRkQ4UjVlVEM4MTNSbTBvNXhjTUNUQ0pwZS1UbzA2ZTVOVHdiTGstcUdiV3Mw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-10-29",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xcjY2ZzJGTFlWWFVRTGUwX1lra1l6WkVRNnZWSWM0aWR6a3M4QS1UVHBtTmU4T1lIZmNXXzRyZHg5VFVQVE5jMkV4LXE4THRzTWpsYnNaejc5RzFDbHVPejZ0OGRfbEVLTFFPMDEySkszQndEUGFz?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-02",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41eXlKeVZSU1JVSG54a1ZiTVJFVi1KeGdQcXgtQTFPVjRSeE5FNFU4cFM3Rms4U2JBaGt5cXNySlBPNmFCSVJkOGZ1eDlZTnFrV09LdVQzNEZ3TDd1T1ZpYWU5SVE4SVpvTHh5cFo0Y0dUYm9BdXZN?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-03",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jOThqcDIwWkJDcmNiN1lCU2tRckJUOFhYcDl5WHd6X3JFakxuZkZGMWdMZFBDcjBPbWdpYWJPZlNTMUpzOHZJZ0F1OGV6R0pBVlJ4TWVMSmwwR0tRRFlzNWE3QWhxZlotbWJzdFRQU2xHa3N6X2hJ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yMndWUVBpUFNibmhuTmN6ZDBjcDZWeUNEeU9yanMxZ2VjVWp5VkZobnhBX0x0dkVGRkFyMExLbVRzUE1zQmRzUHliS0s5Y3UxNU9Ia2NtNWlOSUpEaFpDakRNaGF2aFZ4S3J4V0k4S2JlUXJpVjJj?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRWVOVEJBcHdnUFlRbG9oeHZyWUxnSm1nU25BRlhzaVZId1RxM1F5eEVkdXpyM0Vka25GZ2NaQnM4eGVaQWtFc1BCQTJJY2p4ZFZXVW5nRmY2WlJLbnMzZjgyU1FuTF9SalNVcU9DTlJMWVJIQUdR?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rRlFKMThnNDRSZHFZcWx2WjhfUFMtUUlYWTVfbTlNRFdXWm1MRWNHSnpWRHA5YnZLeUdfdFhfS2R6OF9VVDVreUdUejQ2aTEza19uRWFNblJ0bVFHeW1kZmlZUTMzZUxJYW1yWTZZQl9qVmFJNHgw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbGU3eENqeG9fdENRTFBHaEptZ3BjeXB3eER6UkpfdkMtbnNSZkhnLWdlYml4WE4yNW1QTVFESWtQZkVwMjZxdndQam96WUdOTWRMNDRiTXFZdEZvYU1DTkljNzRURTlPUkNUY29rZkxLNkZuMDE0?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mYkt1MndCS29HRHFyNjdvenN6UlJBMjExVnFMTkpjbm54Z2d6MWhQcVlVNDRtXzQ4M2x2WDZBVDB5WjFuX0NHdXEzUl9naHdSSm4yTjh5b0lQY18zbm50aVhUR3ZvcWN5M2lBLVNlblpfRkZ2ZXdZ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RMmZMc2Y0OGF0bi1vWHBxMURROWxhOV9OaHB0ZW90TmM0VGh6M25iVWRJVlMtaDNUaDVtVERLR2RfX082a1lwVzliTkFvVUpTWkRvZEQ0bUpVdVlLa2l6N2ZCbVpoVC11d2RCRl9BMm9FWk5FVTBz?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HOG9wV05JUG53elJ2RUdTcy1nQXlXZEFEalR6UU9yNWdfbkwyZkFGc1pSRktudTVHT0R6amN5Y2Z2UzRqeVhjZzlBdnRraVYzUnVoM1ZPMG9NeVVOd25QWmwzcHZkX0tINmNhakRHLXMzc3pZMjdn?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-08-26T02:59:41+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-09-04T04:23:45+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        },
+        {
+          "updatedAt": "2026-09-08T22:29:20+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 3
+        },
+        {
+          "updatedAt": "2026-09-14T15:54:42+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 4
+        },
+        {
+          "updatedAt": "2026-09-17T01:42:08+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 5
+        },
+        {
+          "updatedAt": "2026-09-23T18:52:36+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 6
+        },
+        {
+          "updatedAt": "2026-10-27T21:36:07+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 7
+        },
+        {
+          "updatedAt": "2026-10-29T14:32:35+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 8
+        },
+        {
+          "updatedAt": "2026-11-02T18:52:47+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 9
+        },
+        {
+          "updatedAt": "2026-11-03T11:34:35+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 10
+        },
+        {
+          "updatedAt": "2026-11-23T18:40:06+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 11
+        },
+        {
+          "updatedAt": "2026-11-26T21:11:56+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 12
+        },
+        {
+          "updatedAt": "2026-12-02T20:13:37+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 13
+        },
+        {
+          "updatedAt": "2026-12-04T17:31:23+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 14
+        },
+        {
+          "updatedAt": "2026-12-07T22:03:01+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 15
+        },
+        {
+          "updatedAt": "2026-12-17T19:25:10+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 16
+        },
+        {
+          "updatedAt": "2026-12-24T01:27:59+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 17
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "192500b5b439afd9e838b7e9a63ce1ab769d6be86f69d665f5fab8f81058711f"
+    },
+    {
+      "id": "20261123-DP-495FF9AE-3446",
+      "title": "내 삶을 지키는 정부, 국민안전+(플러스) 관련 김성완 대변인 브리핑 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-11-23T12:04:14+09:00",
+      "publishedAt": "2026-11-23T12:04:14+09:00",
+      "firstCollectedAt": "2026-11-25T19:21:07+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "내 삶을 지키는 정부, 국민안전+(플러스) 관련 김성완 대변인 브리핑 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "내 삶을 지키는 정부, 국민안전+(플러스) 관련 김성완 대변인 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16cnVYVndtUEpZdWJnazQ4Q2V1VFgtRTVDUUJNUENrLTk2dDRlTFY2QTVZMDkxZ1VGYWF2R1pKOWpCb0lIbVhqYkcxUFlPSDI2UGdDaGdVbmVQaE1CVk85NDN6U1lURE1ZN2t1TzBEYno?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "내 삶을 지키는 정부, 국민안전+(플러스) 프로젝트 관련 김성완 대변인 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DUUdFS0J2TC1fcmphVG1JWXRFNGJQbGdpX19ISUw3eWttUnZUSVBNc1hDdlFhMjB3V1FXUWczY01yOElHcE42bm94aDBtSW5vTjZMaVBDRzRxUjBFOWhKOFRWMkktR3FtNmY2OTMtRkw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "내 삶을 지키는 정부, 국민안전+(플러스) 프로젝트 관련 김성완 대변인 브리핑 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12Si1IVHV3S0hIVkV6REU4WTdIeW5IRGIycXpOVlAybUZZOWxBSkVpU0xOWDRablRpallCZktvZ1VjN2N0clFHTGxTaWxtclpFZVd6X0FIQzRVYTdTQWc0QW5jazhCT0luVTQ2VlcyQTU?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-16T14:11:09+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        },
+        {
+          "updatedAt": "2026-12-24T01:27:59+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 2
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "495ff9ae21a60931d928173c46611e110a74ecd0cfa83b25dcf8ba844e6261a6"
+    },
+    {
+      "id": "20261223-DP-9E463757-4238",
+      "title": "조합설립인가를 받지 못한 지역주택조합 추진위원회가 총회 의결 없이 예산으로 정한 사항 외에 조합원에게 부담이 될 계약을 체결한 경우 그 계약의 효력이 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "예산",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:21+09:00",
+      "publishedAt": "2026-12-23T19:59:21+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "조합설립인가를 받지 못한 지역주택조합 추진위원회가 총회 의결 없이 예산으로 정한 사항 외에 조합원에게 부담이 될 계약을 체결한 경우 그 계약의 효력이 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "조합설립인가를 받지 못한 지역주택조합 추진위원회가 총회 의결 없이 예산으로 정한 사항 외에 조합원에게 부담이 될 계약을 체결한 경우 그 계약의 효력이 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnFuV2ZIaVV3cXhDdkI2cUk4MjBGY2dsZ3dHQ2MtUzNEQUtGdGhoRDRRcHl6d0NoUEtKTVFEYUI2d1dCVGQ4Z3FzNi1BaC1HX0tVMTBpR0lBOExxdDRjbHdjdVhoZ2VvY1ZGWmFYd0poT2NBTkNkT3JrR0U2ejNJSUs2V0R5VEhfd1FNTG45bVF6TlVuVTJvZVpmR1FKaWFubl8wdlJFUVMyZnZjOFJ6T2xZQTRrX21tTElZSXhCbw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "9e463757ee0d90e5e0cee8040f5e02bb85a07caf6baf50dbfe5a8fa230416696"
+    },
+    {
+      "id": "20261223-DP-B5F40B2C-4239",
+      "title": "주식회사의 공동경영과 이익분배 등에 관한 동업계약을 피고들과 체결한 원고가 위 계약에서의 탈퇴 및 피고들과의 정산합의에 따라 자신이 보유한 주식에 관하여 지분가치 평가금 상당의 주식 매매대금 지급 등을 구하는 사건[대법원 2026. 12. 18. 선고 중요판결] - 판 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:26+09:00",
+      "publishedAt": "2026-12-23T19:59:26+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "주식회사의 공동경영과 이익분배 등에 관한 동업계약을 피고들과 체결한 원고가 위 계약에서의 탈퇴 및 피고들과의 정산합의에 따라 자신이 보유한 주식에 관하여 지분가치 평가금 상당의 주식 매매대금 지급 등을 구하는 사건[대법원 2026. 선고 중요판결] - 판 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "주식회사의 공동경영과 이익분배 등에 관한 동업계약을 피고들과 체결한 원고가 위 계약에서의 탈퇴 및 피고들과의 정산합의에 따라 자신이 보유한 주식에 관하여 지분가치 평가금 상당의 주식 매매대금 지급 등을 구하는 사건[대법원 2026. 12. 18. 선고 중요판결] - 판 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVV5eFBsODRBVlQxS24xdkNNR0Fuc3daUWVLQWFnUVlrNlhzNVNhVDJqYlhaeDVjZVZGZDFkMXNhd2FxUWx6MDJtUjBqdTlLaDZpdUU0WmdycWxxQUJyVldKZTh1NGpDbDdIcENrWFdJSVZvMGYzVkZ0OUhOYVFTVm5UMWVVT3pmaWxQb1pJeTJlbWN5cHNob09LZnpCX0NFUkQwdGlsd3JKNXJYaXdLdFFpNDJSeG9oN0hnOTlMMA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b5f40b2c95a93313750c1faacb998464f792818f0e8791edb74acaf79de997cf"
+    },
+    {
+      "id": "20261223-DP-A93FDCBE-4240",
+      "title": "주택재건축조합이 지방자치단체에 유상으로 공급한 주택이 ‘국가 등에 귀속을 조건으로 취득하는 부동산’에 해당하는지 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:22+09:00",
+      "publishedAt": "2026-12-23T19:59:22+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "주택재건축조합이 지방자치단체에 유상으로 공급한 주택이 ‘국가 등에 귀속을 조건으로 취득하는 부동산’에 해당하는지 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "주택재건축조합이 지방자치단체에 유상으로 공급한 주택이 ‘국가 등에 귀속을 조건으로 취득하는 부동산’에 해당하는지 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFM3SmJ2WjFNN1dtZ1IyeVlSelY0N0s3OVFpZUc2RnhQT3BGVEVfTHhRT3FiQk1UQ3NZSXVhRkhRZ0pEbVZHVmFKNGRaUElHN2NEbm1OTFhOa3dZamdERmltcVV4MUlNSXVZYUIxWTdMTkhYNnd3YmNOeENrTWZtS1hWV0Zob1E5RWJFdlR4S25FNEgya21RU2h4cHZPUUtrd1ZCQnhNN1lLUGVXZktoTjhwdUMxU1ZCaXhzNUVIcw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "a93fdcbe261f25612fb4073d8312ccfd4d6cc1b4ec9e2e9c7c9ed2f0d68e03f7"
+    },
+    {
+      "id": "20261223-DP-BB2E3A03-4241",
+      "title": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:25+09:00",
+      "publishedAt": "2026-12-23T19:59:25+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR1ljSklrVFQ3UFhzdlV1T25IN3RiajFWaHNhdHFDNEd6ZVpYRElTWlEwQUx4THN5UTdSdWp0VUZFV3B3cjVNYkFvQzF6NzgxUXNJQnJnekJHaWlwVFZsUFpCMjBocXVYMGlXaTdkTEoyUkVmSm52YkpQLVJsUDVvd0ZTRktMN0wxcllhYnJVQUxRMHIxWVNxdjRTWDRfbUQzeEZsX29QWi1objZWY3haTHRESXlEVnVnb3V2ak42SQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "bb2e3a03987e85d05d632fc86fb89dec2954ec9eda157f6c0b73db0fbe4cc915"
+    },
+    {
+      "id": "20261223-DP-5776D4FB-4242",
+      "title": "피고인이 휴대전화를 이용해 피해자(여, 12세)가 개설한 카카오톡 오픈채팅방에 접속하여 성매매 조건에 대해 질문하는 메시지를 전송하였으나, 성매매 조건의 합의에 이르지 않고 채팅방에서 퇴장한 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:21+09:00",
+      "publishedAt": "2026-12-23T19:59:21+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "피고인이 휴대전화를 이용해 피해자(여, 12세)가 개설한 카카오톡 오픈채팅방에 접속하여 성매매 조건에 대해 질문하는 메시지를 전송하였으나, 성매매 조건의 합의에 이르지 않고 채팅방에서 퇴장한 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "피고인이 휴대전화를 이용해 피해자(여, 12세)가 개설한 카카오톡 오픈채팅방에 접속하여 성매매 조건에 대해 질문하는 메시지를 전송하였으나, 성매매 조건의 합의에 이르지 않고 채팅방에서 퇴장한 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlhIcGFWOGNlRWNwZGJiT2RmcjlNa0I3Ylc0RjYxbkI0S0RSZTV1dy10ay1GeldWdk53R0RpV1FKcXAxUkw1SFZNbGlCN2ZPbHh3YXNVZE91QUo1dVhFZExYQTAzeVZMa2JUbE9FNnc2LTZuMF9mdXZYOFplbC02eWQ4MmY1MnNuZWxON0FCQWtPQlI0LWtfdWttWTg0TDVwTzlWVXZndnhxM1Jzbkd0bUlBS3BoUlNCbTFTck1BUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5776d4fbc530f47c474d10fe9bd266d5796291ec7c88d1a1f75b39d50f77ea86"
+    },
+    {
+      "id": "20261223-DP-B2D9864E-4243",
+      "title": "특정법인과의 거래를 통한 증여이익을 산정할 때 간접 주식보유비율도 반영하는지 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:29+09:00",
+      "publishedAt": "2026-12-23T19:59:29+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "특정법인과의 거래를 통한 증여이익을 산정할 때 간접 주식보유비율도 반영하는지 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "특정법인과의 거래를 통한 증여이익을 산정할 때 간접 주식보유비율도 반영하는지 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMkozaWE3N3JHSHpYY0ZZT3JENk1oR2h4RUxNTHVXUG9BckdJZmhINUJSbTFzb2hyVnEzM3pOWHhjbGt0UWNvTlpTUEE3QjJSeDF5Mk41TmkxT091cGlKeXRaay14bHo3MU9IS2M1UjIyY3Vxc29tNjJKSTdrdnJkUUIxTTUxS2wtZ2RGS1BGRDZSZmxkMUhvSkZQZXlIMUtIOVkwZU1VUzNZTHlLRmRFUFQ1ZVFhX2RyNjI1bFNvUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b2d9864e1d1622efaf2fc75017fac59e969bf6ff12ad1e3813e50405cf4f0815"
+    },
+    {
+      "id": "20261223-DP-0A772585-4244",
+      "title": "밀수출물품에 대한 추징액 산정 기준인 ‘국내도매가격’의 의미와 산출 방법이 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:22+09:00",
+      "publishedAt": "2026-12-23T19:59:22+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "밀수출물품에 대한 추징액 산정 기준인 ‘국내도매가격’의 의미와 산출 방법이 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "밀수출물품에 대한 추징액 산정 기준인 ‘국내도매가격’의 의미와 산출 방법이 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUlNDaTM0M0xERGxuWFBydEh6NGl1alFISlExcTVvelNjTzVLOU1OYTFac2Q3UXNiTzJweml3NFk3WXp6aXIwb1VpeDRSSjRocXdDS2ZkV0VIMGxnaGttUDNvVl9Ka2gxMlBkUUpBWTAteVBFc1k1azRWWnNEdHZTMWRiNUlhRkQwaUFaVUFNNGZDYnRuY1RVNVV2X2Y3akYtQ1Z5cFFrOWRMaHlGd1pCb2JvUEg2ZHl4QnN2NHV4QQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0a772585923e5a688f6f91810198829008fa4dc8653e128abfa225bac32eec43"
+    },
+    {
+      "id": "20261223-DP-45D4A08E-4245",
+      "title": "상속인이 상속세 및 증여세법 제19조 제3항 단서에 따라 배우자상속재산분할기한까지 배우자의 상속재산을 분할할 수 없는 부득이한 사유를 신고한 것만으로 배우자 상속공제를 받을 수 있는지 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:27+09:00",
+      "publishedAt": "2026-12-23T19:59:27+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "상속인이 상속세 및 증여세법 제19조 제3항 단서에 따라 배우자상속재산분할기한까지 배우자의 상속재산을 분할할 수 없는 부득이한 사유를 신고한 것만으로 배우자 상속공제를 받을 수 있는지 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "상속인이 상속세 및 증여세법 제19조 제3항 단서에 따라 배우자상속재산분할기한까지 배우자의 상속재산을 분할할 수 없는 부득이한 사유를 신고한 것만으로 배우자 상속공제를 받을 수 있는지 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVW5BRk9RLVlBQ2YxZktyTU91SDYtXy1VSWE2SHJtZWxqNjY4UDhPXzBObm85OF92SVM1bnNKMnFHM0NMX0FnXzZaWGdXcjV1SzdBTERxVDZwNDd4Y1JZcDhqR1JaRlRiTy1Xam5vNUJuU3NncVBEUENybE04U0NjSG9iMC1WalRlVVZhMkRoVGlSMzdNY0FVQ3p4N1hnVllGbVZveVk3MHdLNVFpd2lrOE1QUDhkdHREb0dvR0xRaw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "45d4a08e89accc93fceb19643d046e4a650aeee62366bb77949ca30c2d35b0c7"
+    },
+    {
+      "id": "20261221-FR-F4E11285-4246",
+      "title": "페루 동포 간담회 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T11:31:59+09:00",
+      "publishedAt": "2026-12-21T11:31:59+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-24T01:27:59+09:00",
+      "summary": "페루 동포 간담회 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "페루 동포 간담회 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlUTFOT1R6dUdfdjFRWFdmSVF1aUY0blRVU1czSXBZMFQ2SXI1MGt6VkUteFU2OHppVWp6V1B1ZjFvZERVaXVNYS1VdkNiX1lORlNaTklqeFkxMTdTMldMcmpyMHA4NzQxM2gyS1Vn?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f4e112857bfea26c83d60aa1f725c49395c6fd187cb8634f3662176c7490bf06"
+    },
     {
       "id": "20261223-DP-D18FBAD9-4237",
       "title": "정부, 2차 공공기관 이전 계획 발표…174곳 지방 이전 확정 - 전기신문",
@@ -1109,46 +1841,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "22c5520eedf00400813cf0a5b58816ccabd37dc928059bce6ed5cc39d8bd8cb6"
-    },
-    {
-      "id": "20261223-FR-75FEF092-4236",
-      "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "재외국민",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-23T13:30:00+09:00",
-      "publishedAt": "2026-12-23T13:30:00+09:00",
-      "firstCollectedAt": "2026-12-23T17:39:02+09:00",
-      "updatedAt": "2026-12-23T17:39:02+09:00",
-      "summary": "'재외국민 119응급의료상담서비스' 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2pjV2hoN3hKYzFtZGNrNi10dzJQUjM0cjFaVlgweEc2VUNaQXVCcThuM2FoZlE4cmV0UWVJNHEtMUdCODBRUXFHSGFpMTd4VFNJZ3pqQWhXaUdZMGo0ajBXMkFNM1dQR3R3MUlNSFVfeWdScWVGSE1IVHduM3VodTN1eFUtQQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "75fef0920d7a72708cbdfdd3df869ae33d52fedcc1cc69b0e083617075b99d38"
     },
     {
       "id": "20261223-DP-0099E09B-4233",
@@ -6507,240 +7199,6 @@
       "contentHash": "d53dad6520afc488723f23cb51059eeeb112a20eb87da1aec9324f3ad17c5a58"
     },
     {
-      "id": "20260813-FR-192500B5-312",
-      "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "국방·안보",
-      "countries": [],
-      "institutions": [
-        "국방부",
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-08-13T19:50:57+09:00",
-      "publishedAt": "2026-08-13T19:50:57+09:00",
-      "firstCollectedAt": "2026-08-13T21:36:29+09:00",
-      "updatedAt": "2026-12-17T19:25:10+09:00",
-      "summary": "국방부 일일 정례 브리핑 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-08-13",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZXZTVFJUSkV2ejZUM0l3WkVxUi1YbWFPMmEyM3lYVWJOaDNxbXdEcjlDbk9Qa0ZJdTBtQUFDOElrVHJHWGVna1I4MFh4Z2RtakxMcVMzZmpCMGJYTURTb1ZhSXpmMDlIM1AxRWhjaWpMXzQwMEpF?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-08-25",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vcWlTcTMyalFzVlp5aEhnalRpeUk2dEZfRHFXMUxyNW1lTzAtdHpVOHplMmU3WERzMG8waXhEeUJyOGliZHdGQnZaMU9KVlM2ZUtoQzVFUF82UTRHdzhHRk5XNkMySmVlaHdVYjFvdUFoeXV2WlhF?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-03",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Ukc2LUtDU09uRDdDbFEtaWlPaWYxQzdPX18zTEV4NWQxbVFULU9HLVpvREJSQlluVExxUGtvekc0bG1wTk8xMWR0UDNaajhGQ0lJSVJnXzUyNkR5WlBieTMxWU9oWmh6dl8xemxDNTlnTXQzSXVB?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-07",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56aXlpOWMyNWRGclZFS1NIQjNCWHBqQ2RKczh6c3AxUHcyNmlQYjBLQnBDWDBUTWpLR0xXQnR3bHdxSTlMTWlVNVNMOTdSTmlZc3NwcFRjYVZDWXZsRU1GS3hxMTJsamNOdDByUEd6ZlMzU2NE?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-14",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjc0JERGlUZVl2WWVrLVU4T3h4N2tzVzd3NkVVR1lMQUsxUEVXRzRTWjZqdDZ2LTY3SFpoM1JPNDQzLXpvVkVFdkt5SE9QWGVSU3dCeTFTNFNMV2ZCa0w5dnBCbnJWd2l3Y0JwRnVTQlpiTkdiQ2lZ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-15",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tVjBwUXJfekhKUlNGdk9fc0RJemNKcnBUNjgwVU9sRXc2R0dVUFJDZ0x4QkNDS1JVS3E3WEx1ai1Ebm10bnZSRzFmaHVtYzFiYUZWR0FRbEFkekVpbUU3bTZuT2dyVkJmNk02NzRNNGc0dEVyS3Nr?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-09-22",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JQ2x4UUxRQWVpWERQQzNCbmRyMllwRk5FWGY0Tk15SFpydEpJX3V1V05SSTdGR0tFeUFxU29KX3R0Z195SExCMDJ6UnQxRGxXTjcxTERCVU5RRlo5c3NMdXM2ckpncXhOdE8xby1pYWRINGlicVpR?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-10-27",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVUJSNlZucElrOXpnR2FQaWZiUXI1SDJ3SVRIQTJtODJ5TnBWTXBSRHVMd0c3VVgtQmM3UmpSTlFTT0k2TTByX2tFRkQ4UjVlVEM4MTNSbTBvNXhjTUNUQ0pwZS1UbzA2ZTVOVHdiTGstcUdiV3Mw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-10-29",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xcjY2ZzJGTFlWWFVRTGUwX1lra1l6WkVRNnZWSWM0aWR6a3M4QS1UVHBtTmU4T1lIZmNXXzRyZHg5VFVQVE5jMkV4LXE4THRzTWpsYnNaejc5RzFDbHVPejZ0OGRfbEVLTFFPMDEySkszQndEUGFz?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-02",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41eXlKeVZSU1JVSG54a1ZiTVJFVi1KeGdQcXgtQTFPVjRSeE5FNFU4cFM3Rms4U2JBaGt5cXNySlBPNmFCSVJkOGZ1eDlZTnFrV09LdVQzNEZ3TDd1T1ZpYWU5SVE4SVpvTHh5cFo0Y0dUYm9BdXZN?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-03",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jOThqcDIwWkJDcmNiN1lCU2tRckJUOFhYcDl5WHd6X3JFakxuZkZGMWdMZFBDcjBPbWdpYWJPZlNTMUpzOHZJZ0F1OGV6R0pBVlJ4TWVMSmwwR0tRRFlzNWE3QWhxZlotbWJzdFRQU2xHa3N6X2hJ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yMndWUVBpUFNibmhuTmN6ZDBjcDZWeUNEeU9yanMxZ2VjVWp5VkZobnhBX0x0dkVGRkFyMExLbVRzUE1zQmRzUHliS0s5Y3UxNU9Ia2NtNWlOSUpEaFpDakRNaGF2aFZ4S3J4V0k4S2JlUXJpVjJj?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRWVOVEJBcHdnUFlRbG9oeHZyWUxnSm1nU25BRlhzaVZId1RxM1F5eEVkdXpyM0Vka25GZ2NaQnM4eGVaQWtFc1BCQTJJY2p4ZFZXVW5nRmY2WlJLbnMzZjgyU1FuTF9SalNVcU9DTlJMWVJIQUdR?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rRlFKMThnNDRSZHFZcWx2WjhfUFMtUUlYWTVfbTlNRFdXWm1MRWNHSnpWRHA5YnZLeUdfdFhfS2R6OF9VVDVreUdUejQ2aTEza19uRWFNblJ0bVFHeW1kZmlZUTMzZUxJYW1yWTZZQl9qVmFJNHgw?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbGU3eENqeG9fdENRTFBHaEptZ3BjeXB3eER6UkpfdkMtbnNSZkhnLWdlYml4WE4yNW1QTVFESWtQZkVwMjZxdndQam96WUdOTWRMNDRiTXFZdEZvYU1DTkljNzRURTlPUkNUY29rZkxLNkZuMDE0?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mYkt1MndCS29HRHFyNjdvenN6UlJBMjExVnFMTkpjbm54Z2d6MWhQcVlVNDRtXzQ4M2x2WDZBVDB5WjFuX0NHdXEzUl9naHdSSm4yTjh5b0lQY18zbm50aVhUR3ZvcWN5M2lBLVNlblpfRkZ2ZXdZ?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "국방부 일일 정례 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RMmZMc2Y0OGF0bi1vWHBxMURROWxhOV9OaHB0ZW90TmM0VGh6M25iVWRJVlMtaDNUaDVtVERLR2RfX082a1lwVzliTkFvVUpTWkRvZEQ0bUpVdVlLa2l6N2ZCbVpoVC11d2RCRl9BMm9FWk5FVTBz?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-08-26T02:59:41+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        },
-        {
-          "updatedAt": "2026-09-04T04:23:45+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 2
-        },
-        {
-          "updatedAt": "2026-09-08T22:29:20+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 3
-        },
-        {
-          "updatedAt": "2026-09-14T15:54:42+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 4
-        },
-        {
-          "updatedAt": "2026-09-17T01:42:08+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 5
-        },
-        {
-          "updatedAt": "2026-09-23T18:52:36+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 6
-        },
-        {
-          "updatedAt": "2026-10-27T21:36:07+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 7
-        },
-        {
-          "updatedAt": "2026-10-29T14:32:35+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 8
-        },
-        {
-          "updatedAt": "2026-11-02T18:52:47+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 9
-        },
-        {
-          "updatedAt": "2026-11-03T11:34:35+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 10
-        },
-        {
-          "updatedAt": "2026-11-23T18:40:06+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 11
-        },
-        {
-          "updatedAt": "2026-11-26T21:11:56+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 12
-        },
-        {
-          "updatedAt": "2026-12-02T20:13:37+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 13
-        },
-        {
-          "updatedAt": "2026-12-04T17:31:23+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 14
-        },
-        {
-          "updatedAt": "2026-12-07T22:03:01+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 15
-        },
-        {
-          "updatedAt": "2026-12-17T19:25:10+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 16
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "192500b5b439afd9e838b7e9a63ce1ab769d6be86f69d665f5fab8f81058711f"
-    },
-    {
       "id": "20260924-DP-38C1F961-1587",
       "title": "문서뷰어 - 대한민국 정책브리핑",
       "primaryCategory": "국내 정치",
@@ -10193,59 +10651,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "55e3bd4ba0356b9bffeb07115362389b24c7888bed9596b68455d50fecd3ac78"
-    },
-    {
-      "id": "20261123-DP-495FF9AE-3446",
-      "title": "내 삶을 지키는 정부, 국민안전+(플러스) 관련 김성완 대변인 브리핑 - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "외교·대외관계",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-11-23T12:04:14+09:00",
-      "publishedAt": "2026-11-23T12:04:14+09:00",
-      "firstCollectedAt": "2026-11-25T19:21:07+09:00",
-      "updatedAt": "2026-12-16T14:11:09+09:00",
-      "summary": "내 삶을 지키는 정부, 국민안전+(플러스) 관련 김성완 대변인 브리핑 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "내 삶을 지키는 정부, 국민안전+(플러스) 관련 김성완 대변인 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16cnVYVndtUEpZdWJnazQ4Q2V1VFgtRTVDUUJNUENrLTk2dDRlTFY2QTVZMDkxZ1VGYWF2R1pKOWpCb0lIbVhqYkcxUFlPSDI2UGdDaGdVbmVQaE1CVk85NDN6U1lURE1ZN2t1TzBEYno?oc=5",
-          "official": true
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "내 삶을 지키는 정부, 국민안전+(플러스) 프로젝트 관련 김성완 대변인 브리핑 - 대한민국 정책브리핑",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DUUdFS0J2TC1fcmphVG1JWXRFNGJQbGdpX19ISUw3eWttUnZUSVBNc1hDdlFhMjB3V1FXUWczY01yOElHcE42bm94aDBtSW5vTjZMaVBDRzRxUjBFOWhKOFRWMkktR3FtNmY2OTMtRkw?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [
-        {
-          "updatedAt": "2026-12-16T14:11:09+09:00",
-          "reason": "새로운 관련 출처 추가",
-          "previousSourceCount": 1
-        }
-      ],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "495ff9ae21a60931d928173c46611e110a74ecd0cfa83b25dcf8ba844e6261a6"
     },
     {
       "id": "20261216-DP-E8F23E7E-4070",
