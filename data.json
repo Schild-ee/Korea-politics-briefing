@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-24T17:39:28+09:00",
-    "nextScheduledUpdate": "2026-12-24T18:09:28+09:00",
+    "lastSuccessfulUpdate": "2026-12-25T01:19:17+09:00",
+    "nextScheduledUpdate": "2026-12-25T01:49:17+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-24T17:39:25+09:00",
-      "finishedAt": "2026-12-24T17:39:28+09:00",
+      "startedAt": "2026-12-25T01:19:13+09:00",
+      "finishedAt": "2026-12-25T01:19:17+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 10,
-      "duplicates": 13,
-      "rejected": 185,
-      "rejectedByDate": 184,
+      "acceptedCandidates": 8,
+      "duplicates": 10,
+      "rejected": 187,
+      "rejectedByDate": 186,
       "rejectedByRelevance": 1,
       "rejectedAsCommentary": 0,
-      "newIssues": 0,
-      "updatedIssues": 2,
+      "newIssues": 2,
+      "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -64,6 +64,140 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261224-DP-F8C6001F-4251",
+      "title": "국민의힘 \"조희대 탄핵 취소 결의안 의결하면 국회 보이콧 철회\" - 한국일보",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "국회",
+      "countries": [],
+      "institutions": [
+        "대한민국 국회",
+        "한국일보"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "발생",
+      "verificationLevel": "단일 신뢰 출처",
+      "occurredAt": "2026-12-24T14:01:00+09:00",
+      "publishedAt": "2026-12-24T14:01:00+09:00",
+      "firstCollectedAt": "2026-12-25T01:19:15+09:00",
+      "updatedAt": "2026-12-25T01:19:15+09:00",
+      "summary": "국민의힘 \"조희대 탄핵 취소 결의안 의결하면 국회 보이콧 철회\" 한국일보",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "한국일보",
+          "title": "국민의힘 \"조희대 탄핵 취소 결의안 의결하면 국회 보이콧 철회\" - 한국일보",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15d2dwa3Fvb3MxWjhGdDJOLWRWcE5pbTFweDRUbHgzVnJBTl9tRG11aEpKUHY0aXdFYzU3YU0wREp2eTRWbW9BaDl5amVnbE5MdGNQWkZlbFpqaG5raUotQmVMUFN0NFlEejlCVWxR0gFzQVVfeXFMT2VLbVdwX1VybXRHVGpHNzRicGMzZEZPQ3BBZzR1VllXSTBPNFFTUWp1MGNNQ2tGbWhpT19NVVdCMGE3S3k2LWRyYU51c28zQnpZM0cwOGNkQ29Wcmlaelp5b3dnbmhVcVY0YnBra2tCLVdwWQ?oc=5",
+          "official": false
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f8c6001f00751003b6cdecb832089a8a8367291c2524b75874e4a7c330556cf5"
+    },
+    {
+      "id": "20260819-DP-FF78F4BF-430",
+      "title": "정책브리핑 상세보기 - 문화체육관광부 e-브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "문화체육관광부 e-브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-08-19T11:13:05+09:00",
+      "publishedAt": "2026-08-19T11:13:05+09:00",
+      "firstCollectedAt": "2026-08-19T12:14:45+09:00",
+      "updatedAt": "2026-12-25T01:19:14+09:00",
+      "summary": "정책브리핑 상세보기 문화체육관광부 e-브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "문화체육관광부 e-브리핑",
+          "title": "정책브리핑 상세보기 - 문화체육관광부 e-브리핑",
+          "date": "2026-08-19",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FMzhBRWVISWQtZUlFNm95a1dUbzdiVFBQckpmUEliTXJ6LTkxUVpIZng1bEV5S2k3X3FvRkZPS3lGcGxTZFFLT1NmUVdEQ28?oc=5",
+          "official": true
+        },
+        {
+          "name": "문화체육관광부 e-브리핑",
+          "title": "정책브리핑 상세보기 - 문화체육관광부 e-브리핑",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YTFFwSlJZV3ZuOXhJRnZaWjVLUElYRDVrRG9kcWdnTHRmSkZDWXZNZ0JJek1JZXNTOTQ0T3FnRng0RWdwZnFNejdYWFZiVjQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-25T01:19:14+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "ff78f4bfacc59dbc15c28dff4ccfd9b90e64caddb231744b56b1641a41cd64ca"
+    },
+    {
+      "id": "20261223-DP-9DF802F2-4250",
+      "title": "[2027년 재외동포청 예산] 역대 최대 규모 1542억 원 확정! - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "외교·대외관계",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T09:28:47+09:00",
+      "publishedAt": "2026-12-23T09:28:47+09:00",
+      "firstCollectedAt": "2026-12-25T01:19:14+09:00",
+      "updatedAt": "2026-12-25T01:19:14+09:00",
+      "summary": "[2027년 재외동포청 예산] 역대 최대 규모 1542억 원 확정! - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[2027년 재외동포청 예산] 역대 최대 규모 1542억 원 확정! - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFQTnVub0F6Ymp4U2hqWVc4ZHRFdkNJdUQxdVBxNzAxX3duVzZ2WW5sOEp1RDN4S2R3Y3B4TkxRY0VpbFJGcWV1bXlKcUliR3hiRTc3cjk3czFqdWhnVlR0VTd2UWM5ZkxsSTJ3MkthdUl6d0VNWXc0dHdHbUVMUXhtQWl5cncyWkE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "9df802f25c4d12f1ab3b22dbbfcbf52681f18ceebb5456c48e0b775c440e2dcd"
+    },
     {
       "id": "20260810-DP-56AB35E4-225",
       "title": "전국법원 주요판결 - 대한민국 법원",
@@ -169325,46 +169459,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "5fc77b7a48945447dadc2c48662ed63ac91c4f63ddf9f4272fb9056321849bde"
-    },
-    {
-      "id": "20260819-DP-FF78F4BF-430",
-      "title": "정책브리핑 상세보기 - 문화체육관광부 e-브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "문화체육관광부 e-브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-08-19T11:13:05+09:00",
-      "publishedAt": "2026-08-19T11:13:05+09:00",
-      "firstCollectedAt": "2026-08-19T12:14:45+09:00",
-      "updatedAt": "2026-08-19T12:14:45+09:00",
-      "summary": "정책브리핑 상세보기 문화체육관광부 e-브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "문화체육관광부 e-브리핑",
-          "title": "정책브리핑 상세보기 - 문화체육관광부 e-브리핑",
-          "date": "2026-08-19",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FMzhBRWVISWQtZUlFNm95a1dUbzdiVFBQckpmUEliTXJ6LTkxUVpIZng1bEV5S2k3X3FvRkZPS3lGcGxTZFFLT1NmUVdEQ28?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "ff78f4bfacc59dbc15c28dff4ccfd9b90e64caddb231744b56b1641a41cd64ca"
     },
     {
       "id": "20260819-DP-0F773D26-431",
