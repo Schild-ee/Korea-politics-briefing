@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-24T06:28:22+09:00",
-    "nextScheduledUpdate": "2026-12-24T06:58:22+09:00",
-    "collectionStatus": "정상·신규 없음",
-    "notice": "수집은 정상 완료됐으나 이번 실행에서는 신규 이슈가 없었습니다.",
+    "lastSuccessfulUpdate": "2026-12-24T10:45:32+09:00",
+    "nextScheduledUpdate": "2026-12-24T11:15:32+09:00",
+    "collectionStatus": "정상",
+    "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-24T06:28:20+09:00",
-      "finishedAt": "2026-12-24T06:28:22+09:00",
+      "startedAt": "2026-12-24T10:45:27+09:00",
+      "finishedAt": "2026-12-24T10:45:32+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 29,
-      "duplicates": 30,
-      "rejected": 170,
-      "rejectedByDate": 167,
+      "acceptedCandidates": 30,
+      "duplicates": 29,
+      "rejected": 168,
+      "rejectedByDate": 165,
       "rejectedByRelevance": 3,
       "rejectedAsCommentary": 0,
-      "newIssues": 0,
+      "newIssues": 3,
       "updatedIssues": 0,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -64,6 +64,126 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261221-DP-DF09AE6E-4247",
+      "title": "내년 집단기초연구에 4693억 투입…505개 과제 지원 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T17:24:51+09:00",
+      "publishedAt": "2026-12-21T17:24:51+09:00",
+      "firstCollectedAt": "2026-12-24T10:45:28+09:00",
+      "updatedAt": "2026-12-24T10:45:28+09:00",
+      "summary": "내년 집단기초연구에 4693억 투입…505개 과제 지원 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "내년 집단기초연구에 4693억 투입…505개 과제 지원 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsS2ZfUzJTT29aMGFta2NOSFNHY1RfSHB4em9YUUo2MzhOZjMwMndISTk0c00zVXZqOGxBSnBGUDI4UVVPZUpSVkJMa0UwaFhZTGpxRDI4cVZQNk1ubnhTQlppUHJJOTNBTTRNeg?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "df09ae6e9a12a7a2fe5971788d85a2c07541d2f76f0357d899f8a42bfd68a5c3"
+    },
+    {
+      "id": "20261221-DP-F3BD0EB3-4248",
+      "title": "[Quest.5] 내년부터 싹 바뀝니다 (청년·출산 필수 시청) - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T17:48:13+09:00",
+      "publishedAt": "2026-12-21T17:48:13+09:00",
+      "firstCollectedAt": "2026-12-24T10:45:28+09:00",
+      "updatedAt": "2026-12-24T10:45:28+09:00",
+      "summary": "[Quest.5] 내년부터 싹 바뀝니다 (청년·출산 필수 시청) - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "[Quest.5] 내년부터 싹 바뀝니다 (청년·출산 필수 시청) - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXk0UGNobDRLVnVPWFVYemxubGN5dEpDZ2ZFWWU2SHNMYjRmQlMxekJib3JmZ0ttWGp4d1llb3hWQ3kteFp0RE5UYlhhaUpDTFJhLWZMMTd2MHNhS0dZTUZ4NHYxcjFSYXRlMmJubVVDbGtpSl9hTFFSRGd0SmRKN05GV2duVF9jcVE?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f3bd0eb3d5e2cdf24b46657180f878e1bc55d754b009493cf2fb955ce2a07cdc"
+    },
+    {
+      "id": "20261221-FR-E5825A6C-4249",
+      "title": "사이버 위협으로부터 기업의 핵심기술을 지킨다 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-21T11:16:05+09:00",
+      "publishedAt": "2026-12-21T11:16:05+09:00",
+      "firstCollectedAt": "2026-12-24T10:45:28+09:00",
+      "updatedAt": "2026-12-24T10:45:28+09:00",
+      "summary": "사이버 위협으로부터 기업의 핵심기술을 지킨다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "사이버 위협으로부터 기업의 핵심기술을 지킨다 - 대한민국 정책브리핑",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2V6OGRtRFc5cVVRZ1RMWlpMLU8wZGQ1c2hiVGVVTTJyVWh1QXUzeWVSbnM1c0dvSkYxV2VkMGZEMFkyeUc0aEhKSHYzT0hFWHVWX1VJQ01fTUd6cGVtc0o2a0V4VGQtdThUQWhKRmZzUmtOdGRrV3R5WUxZTTJscTdWV3BEWTFVV0NVT1hhR004S0FS?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e5825a6cec80aac3600f3df24892af4d8b203eb6b62fc65922c43ced7c8e3784"
+    },
     {
       "id": "20261223-FR-75FEF092-4236",
       "title": "해외에서 몸이 이상할 땐? '재외국민 119응급의료상담서비스' - 대한민국 정책브리핑",
