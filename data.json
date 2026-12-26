@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-26T10:34:09+09:00",
-    "nextScheduledUpdate": "2026-12-26T11:04:09+09:00",
-    "collectionStatus": "정상·신규 없음",
-    "notice": "수집은 정상 완료됐으나 이번 실행에서는 신규 이슈가 없었습니다.",
+    "lastSuccessfulUpdate": "2026-12-26T16:45:34+09:00",
+    "nextScheduledUpdate": "2026-12-26T17:15:34+09:00",
+    "collectionStatus": "정상",
+    "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-26T10:34:06+09:00",
-      "finishedAt": "2026-12-26T10:34:09+09:00",
+      "startedAt": "2026-12-26T16:45:32+09:00",
+      "finishedAt": "2026-12-26T16:45:34+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 8,
-      "duplicates": 9,
-      "rejected": 191,
-      "rejectedByDate": 187,
-      "rejectedByRelevance": 4,
+      "acceptedCandidates": 6,
+      "duplicates": 6,
+      "rejected": 193,
+      "rejectedByDate": 191,
+      "rejectedByRelevance": 2,
       "rejectedAsCommentary": 0,
       "newIssues": 0,
-      "updatedIssues": 0,
+      "updatedIssues": 1,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -64,6 +64,60 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261223-DP-BB2E3A03-4241",
+      "title": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "헌법·사법",
+      "countries": [],
+      "institutions": [
+        "대법원",
+        "대한민국 법원"
+      ],
+      "people": [],
+      "importance": "핵심",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-23T19:59:25+09:00",
+      "publishedAt": "2026-12-23T19:59:25+09:00",
+      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
+      "updatedAt": "2026-12-26T16:45:33+09:00",
+      "summary": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 법원",
+          "title": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR1ljSklrVFQ3UFhzdlV1T25IN3RiajFWaHNhdHFDNEd6ZVpYRElTWlEwQUx4THN5UTdSdWp0VUZFV3B3cjVNYkFvQzF6NzgxUXNJQnJnekJHaWlwVFZsUFpCMjBocXVYMGlXaTdkTEoyUkVmSm52YkpQLVJsUDVvd0ZTRktMN0wxcllhYnJVQUxRMHIxWVNxdjRTWDRfbUQzeEZsX29QWi1objZWY3haTHRESXlEVnVnb3V2ak42SQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 법원",
+          "title": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOUVlxOUw3SWFpVGhFQ21tc2hIQWFhOXhtby1vcDctUFNvNktubEZXZ3JtRXZ4eW9WWUphNmJMeEdxUEoxVFF5MFpvZnF0NkhUZi1meTA1UldYMUNMTWFzcjRYMVhaeFZmblc1UEdaV2FBaWxLcTE0RFJyMExIMUZfM1ZJVVN2NTJMUmJTYnQ2QUwyRkFpVXJiT3VscDk3d0xvX3B3cVpxZ1R5VDlWMG4tb19KNmswa2J1T3FvcVAwclN1bWlrOVd1cFNDMC1XOGNya21QaVV2VGN1cVE5eFlpYjFqYXh5cHRISTN0bExIMVJmVV9fdjBiUHNDd3lDOXpDZFpLVDQ5VUY1NHVYbWJuTDN0QTBhVFdubjJpNkUybE82alA5VVF4ODBhVXlFRXJOMFU4ZFUzMjhzRVVJQjFxS3FYNA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-26T16:45:33+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "bb2e3a03987e85d05d632fc86fb89dec2954ec9eda157f6c0b73db0fbe4cc915"
+    },
     {
       "id": "20261225-FR-1CFD2880-4254",
       "title": "한일 외교장관 통화(12.25) 결과 - 대한민국 정책브리핑",
@@ -2153,47 +2207,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "a93fdcbe261f25612fb4073d8312ccfd4d6cc1b4ec9e2e9c7c9ed2f0d68e03f7"
-    },
-    {
-      "id": "20261223-DP-BB2E3A03-4241",
-      "title": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "헌법·사법",
-      "countries": [],
-      "institutions": [
-        "대법원",
-        "대한민국 법원"
-      ],
-      "people": [],
-      "importance": "핵심",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-23T19:59:25+09:00",
-      "publishedAt": "2026-12-23T19:59:25+09:00",
-      "firstCollectedAt": "2026-12-24T01:27:59+09:00",
-      "updatedAt": "2026-12-24T01:27:59+09:00",
-      "summary": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 선고 중요판결] - 판례속보 대한민국 법원",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 법원",
-          "title": "수입물품 구매대금에 과세가격에서 제외되어야 하는 재현권 사용대가가 포함되어 있는지가 문제 된 사건[대법원 2026. 12. 18. 선고 중요판결] - 판례속보 - 대한민국 법원",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR1ljSklrVFQ3UFhzdlV1T25IN3RiajFWaHNhdHFDNEd6ZVpYRElTWlEwQUx4THN5UTdSdWp0VUZFV3B3cjVNYkFvQzF6NzgxUXNJQnJnekJHaWlwVFZsUFpCMjBocXVYMGlXaTdkTEoyUkVmSm52YkpQLVJsUDVvd0ZTRktMN0wxcllhYnJVQUxRMHIxWVNxdjRTWDRfbUQzeEZsX29QWi1objZWY3haTHRESXlEVnVnb3V2ak42SQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "bb2e3a03987e85d05d632fc86fb89dec2954ec9eda157f6c0b73db0fbe4cc915"
     },
     {
       "id": "20261223-DP-5776D4FB-4242",
