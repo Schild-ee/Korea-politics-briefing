@@ -1,25 +1,25 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-27T11:25:01+09:00",
-    "nextScheduledUpdate": "2026-12-27T11:55:01+09:00",
-    "collectionStatus": "정상·신규 없음",
-    "notice": "수집은 정상 완료됐으나 이번 실행에서는 신규 이슈가 없었습니다.",
+    "lastSuccessfulUpdate": "2026-12-27T18:18:54+09:00",
+    "nextScheduledUpdate": "2026-12-27T18:48:54+09:00",
+    "collectionStatus": "정상",
+    "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-27T11:24:59+09:00",
-      "finishedAt": "2026-12-27T11:25:01+09:00",
+      "startedAt": "2026-12-27T18:18:46+09:00",
+      "finishedAt": "2026-12-27T18:18:54+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 12,
-      "duplicates": 14,
-      "rejected": 186,
-      "rejectedByDate": 182,
+      "acceptedCandidates": 13,
+      "duplicates": 7,
+      "rejected": 184,
+      "rejectedByDate": 180,
       "rejectedByRelevance": 3,
       "rejectedAsCommentary": 1,
-      "newIssues": 0,
+      "newIssues": 9,
       "updatedIssues": 0,
       "failedSourceCount": 0,
       "sourceResults": [
@@ -64,6 +64,366 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261227-DP-0B019BF9-4265",
+      "title": "내년(2027년)부터 종이팩 분리배출 시행, 국민 불편 줄이고 재활용은 늘린다 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-27T12:00:00+09:00",
+      "publishedAt": "2026-12-27T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "내년(2027년)부터 종이팩 분리배출 시행, 국민 불편 줄이고 재활용은 늘린다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "내년(2027년)부터 종이팩 분리배출 시행, 국민 불편 줄이고 재활용은 늘린다 - 대한민국 정책브리핑",
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVElRRlpiTlZqTXhSeE9nVnRBMnU1ajZJVnBhejVQT0xyZUpwNEJQbTh2OFItaFlTOGtyVmU2SFNGTFBkNDFYc19OemdVdWhSdmtJc2I2Mjh6Sl9mZmRkV2c1TDFCYzhyU2x6NG9aa0MzUUh6X213TFRJZkp2REtSQjBjV3Y2dl9vV0U5TlhiQTNCZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0b019bf9fa9084afc4ffbf3323fce89901ac1a4a5ee99dcae767056181a7a707"
+    },
+    {
+      "id": "20261227-DP-D54EFD2D-4266",
+      "title": "암 사망률 선진국 중 최저, 위·대장·폐암 등 주요 암 발생률 지역 격차 감소 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-27T12:05:00+09:00",
+      "publishedAt": "2026-12-27T12:05:00+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "암 사망률 선진국 중 최저, 위·대장·폐암 등 주요 암 발생률 지역 격차 감소 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "암 사망률 선진국 중 최저, 위·대장·폐암 등 주요 암 발생률 지역 격차 감소 - 대한민국 정책브리핑",
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUFaM1VWdnU2SFlkaFAzX01jU19KbWh6b2x4U0lZUmJiMjNWM0JzckNLeV9ocUJDOGo5WjhqWkh6VlNLZ1ZwcFJBS0pKWi1rVko3ek54YTdZd1dubEtyLTVUelVpU1VxS0o3cDBrQmxkYjlBdW5fOFozYW1kYTI5cU53QXpSV0p6a3ktcXJ0c2pIQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d54efd2d7438b5990282ffaa48d9e904ad15f0a53322732fca194f0bc30ffe48"
+    },
+    {
+      "id": "20261227-DP-0F0F86FD-4267",
+      "title": "화장품·음료병 포장, 설계 단계부터 환경 부담 줄인다 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-27T12:00:00+09:00",
+      "publishedAt": "2026-12-27T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "화장품·음료병 포장, 설계 단계부터 환경 부담 줄인다 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "화장품·음료병 포장, 설계 단계부터 환경 부담 줄인다 - 대한민국 정책브리핑",
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSG96TWJkSGRDd3RqYzdvUURVQzF1cmREcFQzdTFIWWM0LWMweUNjWG8xVUptQzBZYWhSQUhHV3JmMVNSS3cwSjBYWVRzdUluOF9jSWdGV2JiMUF3RU1xdVp4aVRsMVd0Ml9uUXd3SlM3VVRzbnZWWkoyQ01udmlkSEQ2OW83akdxUUFpVDhHYlJYdw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "0f0f86fd1866e0a86a61ec1cbef7f7b88cbb77ac92802d03a5b8361c9fa9acf4"
+    },
+    {
+      "id": "20261227-DP-F4F7E507-4268",
+      "title": "고효율에너지 기자재 품목 확대… 기기부문 고효율화로 에너지 절감 유도 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-27T12:00:00+09:00",
+      "publishedAt": "2026-12-27T12:00:00+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "고효율에너지 기자재 품목 확대… 기기부문 고효율화로 에너지 절감 유도 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "고효율에너지 기자재 품목 확대… 기기부문 고효율화로 에너지 절감 유도 - 대한민국 정책브리핑",
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZk9LVDh2T0Y5SDU1ZXJKRHpWQmpacFZOMVZiYUtacmptbW5pVHllaURXZEJPR19RVnh3ZmhvVWFXc3ExNFNKeHhDQUVmRjdlRmpQMmVGNjlVOU9GVnV6ZzhNYzg4T0FPeVNqeUF0MVpKbTAyS3ZKUmkxdGhYU28tVjZTcG5YOHM2SjFOOHNiSVBTQQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f4f7e50767be39a4e43bfcd7bfb4558ddbd9b1bad1302914e5cca7c06ad5dc40"
+    },
+    {
+      "id": "20261226-DP-B2E06F6D-4269",
+      "title": "익숙한 브랜드와 제품에 담긴 권리, '2026 상표·디자인권展' - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-26T22:01:32+09:00",
+      "publishedAt": "2026-12-26T22:01:32+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "익숙한 브랜드와 제품에 담긴 권리, '2026 상표·디자인권展' 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "익숙한 브랜드와 제품에 담긴 권리, '2026 상표·디자인권展' - 대한민국 정책브리핑",
+          "date": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbEd6dEp0S1U4MTRXNHZ1OVhzMVhlN1hTUHhBSWdGcTAtaC12SjExNHZMT0NjNkRybTRmMlBMcUxOWWpJdlRqUTlqUzMyZWVOaVctclZZV1VoSTJ0blNfMWkxWGFodVZhUm4wMUd1NDQ2OEdyTFhsZV9qY1lhOWV4cEh0NjU2UQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "b2e06f6d95dfe9f84b062b6a4fe5d3a227cab53e960bebc3cb5a339779a37f10"
+    },
+    {
+      "id": "20261226-DP-5960F6BC-4270",
+      "title": "'국민취업지원제도'와 함께라면 든든한 취업 준비가 가능해요! - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-26T22:01:29+09:00",
+      "publishedAt": "2026-12-26T22:01:29+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "'국민취업지원제도'와 함께라면 든든한 취업 준비가 가능해요!",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "'국민취업지원제도'와 함께라면 든든한 취업 준비가 가능해요! - 대한민국 정책브리핑",
+          "date": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFNHbW4zWmEtQTkzemxSRHRYOGtDWTBvdnIwMmU5TkwtMEN5d3drZEpjQ0Z5YTdPbkVOOVJwWjVwaFplVzhkMW5WVzhlcFlVenVxOXVKVmNvbW81bjk5dUhfcTV4dTMtSFdvMzBDejN5V09ZTFp2WkgwM0ZnXzNhUFhNc3UzUQ?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "5960f6bc716f498618d8d59655bb627d3c9dd01b9dfa2572b4b651f52c4b8b94"
+    },
+    {
+      "id": "20261227-FR-F36E2E1E-4271",
+      "title": "농촌특화지구, 주민이 직접 운영·관리한다…홍성군서 전국 첫 '주민협정' 인가 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-27T11:00:00+09:00",
+      "publishedAt": "2026-12-27T11:00:00+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "농촌특화지구, 주민이 직접 운영·관리한다…홍성군서 전국 첫 '주민협정' 인가 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "농촌특화지구, 주민이 직접 운영·관리한다…홍성군서 전국 첫 '주민협정' 인가 - 대한민국 정책브리핑",
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMVN0MDNrWnJab3dJTWJsS2NNOUdETTNuaWJBejdmUXYxbENWSndjc3NuTm1lMjVYTnRNdXVybEZrREQwZS1mX2NpcWkxemgzZnZ6anFfT2lfQmJ3Qy0wZ01USG5jd3ljanhUZFFFdTZKNHFEUVhpWGptYVVWWXI3YUdQN3RWYVBlZkV1S2RLemxiYzBDNVkwLVNTYldhbE5MdVFFRnJHOTZqN21lUWtsdktjdlJXOHIwZlNCa3ItN25vb0tJY0dpZjFNVFlzUUIyS2tYM05VZWpuVkoyUDdWMTdBSVBwLVlnNG1CdVJBM1M4ZnNSYnJTLUxMVkdFZVBoNUdSWjY1N1J5eEY4QW9nZFRB?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "f36e2e1ee7c99894520756f82e704eb48b91b54c0104e8bb5304f92e7e136e9b"
+    },
+    {
+      "id": "20261227-FR-12B2500C-4272",
+      "title": "경의중앙선, 출퇴근길 기다림 줄이고 이용은 더 편리하게 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-27T11:00:00+09:00",
+      "publishedAt": "2026-12-27T11:00:00+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "경의중앙선, 출퇴근길 기다림 줄이고 이용은 더 편리하게 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "경의중앙선, 출퇴근길 기다림 줄이고 이용은 더 편리하게 - 대한민국 정책브리핑",
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnVtcGJtTU4ySTl5UDVXN1F0bjRETGkwRUJ1c1BwTHplMG80bURKdnd4SzdxN1hleFdhODlOWnFxNW40WFZnNHM0NmxGVmdtVlRYWThKc0E5RWwybHVJUHh3S2d4bXdmZU1qb3JYaG50YVNUZUJKV2hERFBmNUhMV3BxM09Ja0lDMTRFaUw2Y3gwZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "12b2500c74eea9a80a39bb7e724c7650924600cb80662969b295f1e7575afa0a"
+    },
+    {
+      "id": "20261227-FR-D450685B-4273",
+      "title": "새로 제작한 세계지도·대한민국전도, 국내외 교육 현장으로 보급 확대 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-27T11:00:00+09:00",
+      "publishedAt": "2026-12-27T11:00:00+09:00",
+      "firstCollectedAt": "2026-12-27T18:18:47+09:00",
+      "updatedAt": "2026-12-27T18:18:47+09:00",
+      "summary": "새로 제작한 세계지도·대한민국전도, 국내외 교육 현장으로 보급 확대 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "새로 제작한 세계지도·대한민국전도, 국내외 교육 현장으로 보급 확대 - 대한민국 정책브리핑",
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWktObTluWXZFXzMxOVNqSS13UGc5cHVoR2k4YTlHYnBsOEQwVncyX1JOZERzdkp5dGdJa0JBSGZrbmhYUVBqcXItZV9FZ2NxYURXQjc1QUdnM3otUGVpNS1fR1JXQXJJcVY3VVlhV3VKS1VyMHlDZS1GSzBqLTdpZ25SeG1DZmYzS1NHRW5kOHNpSjln?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d450685ba0f750ef8875b65f0d3b36a785211f2a1f9ab36b381053d4eb2225f2"
+    },
     {
       "id": "20261224-DP-FB835D50-4262",
       "title": "서귀포 우박 피해 납세자, 국세 신고·납부기한 최대 2년 연장 - 대한민국 정책브리핑",
