@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSuccessfulUpdate": "2026-12-30T08:24:26+09:00",
-    "nextScheduledUpdate": "2026-12-30T08:54:26+09:00",
+    "lastSuccessfulUpdate": "2026-12-30T12:41:18+09:00",
+    "nextScheduledUpdate": "2026-12-30T13:11:18+09:00",
     "collectionStatus": "정상",
     "notice": "공식자료와 신뢰도 높은 보도를 기준으로 자동 갱신됩니다.",
     "lastDailyFinalizedAt": null,
     "sourceCount": 4,
     "failedSources": [],
     "lastRun": {
-      "startedAt": "2026-12-30T08:24:23+09:00",
-      "finishedAt": "2026-12-30T08:24:26+09:00",
+      "startedAt": "2026-12-30T12:41:12+09:00",
+      "finishedAt": "2026-12-30T12:41:18+09:00",
       "activeSources": 4,
       "fetchedCandidates": 200,
-      "acceptedCandidates": 60,
-      "duplicates": 58,
-      "rejected": 134,
-      "rejectedByDate": 127,
+      "acceptedCandidates": 59,
+      "duplicates": 57,
+      "rejected": 136,
+      "rejectedByDate": 128,
       "rejectedByRelevance": 7,
-      "rejectedAsCommentary": 0,
-      "newIssues": 0,
-      "updatedIssues": 8,
+      "rejectedAsCommentary": 1,
+      "newIssues": 5,
+      "updatedIssues": 2,
       "failedSourceCount": 0,
       "sourceResults": [
         {
@@ -64,6 +64,312 @@
     "monthlySummaries": {}
   },
   "issues": [
+    {
+      "id": "20261229-FR-22F57108-4328",
+      "title": "안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-29T07:00:00+09:00",
+      "publishedAt": "2026-12-29T07:00:00+09:00",
+      "firstCollectedAt": "2026-12-29T11:17:14+09:00",
+      "updatedAt": "2026-12-30T12:41:13+09:00",
+      "summary": "안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 - 대한민국 정책브리핑",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUd4V2M1WHNfVlgtNFFNY1JubjFqU2FlMVY5NHh6d1E2dnBlaEZSV1g5WmpvZ0J3emx1bGdpbG54R3h3bXl5TGlHSHVYZzNMMi15dUNSNHJpZDN1bExLRmwzcHVsNDZXNGxRVWd3VkxSeEtUaDRrWG14dFF0TU9sWVdDVXNHbUExQjByRjdDLXE0dw?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 - 대한민국 정책브리핑",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRDFuTUVLMTR3TFpZUUFYSXRsWTFacFB3MW9mMlduWmsteGlwU3RMRHRWVUttUUUtWnNhMEtDLTNucTBIU2FoOC0yelBpYk55S2ZrUU54bnYxNDdDNXJJUGRHYmZJdXJPQVRBSy14cmRXcVYxNGlkaVBFdHVFR3ZfR2RKMWJYZG5kcW5v?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-30T12:41:13+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "22f57108ad6963a1dc9023795f3664dd398170c6d39afa1f5421d5c2c0320b10"
+    },
+    {
+      "id": "20261228-DP-D3925D96-4301",
+      "title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다. - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-28T22:59:32+09:00",
+      "publishedAt": "2026-12-28T22:59:32+09:00",
+      "firstCollectedAt": "2026-12-29T03:52:10+09:00",
+      "updatedAt": "2026-12-30T12:41:13+09:00",
+      "summary": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다.",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다. - 대한민국 정책브리핑",
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUY3p6dEY0VXp3eVhrbTRqM05qOV9oMUx5Z0VyekRYMVV5ZmdOUVVxT09tSXUyVGoyWTBoMVZzSU1vcVRLN19jeHFNalhQNEk2UkZGSERLeFF1U3Z0cE9HOC1laXFiZXliMThtMWxaRQ?oc=5",
+          "official": true
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다. - 대한민국 정책브리핑",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEdkdUhfZnZYU1ZKNEpzOTFIaUlsaGY4Vk8zWDVmRGVFSUc5SmIxWGR1YzBRVVpfOXhvOVp3My11TkpiRGRSel9xOFp5RzAyaVowM0pnMXZ3Y3hhUEJZMDNkb1NuNGRYZV9Ha3IxM01JZWEyc2F4eWFxc0RmODEtdy1BeExTcUVBWEpJUA?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [
+        {
+          "updatedAt": "2026-12-30T12:41:13+09:00",
+          "reason": "새로운 관련 출처 추가",
+          "previousSourceCount": 1
+        }
+      ],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d3925d96eea456c5dc91cdb5015f5f7049266cae2d46fc8dc5cd8398c3ce11d7"
+    },
+    {
+      "id": "20261230-DP-E65CE1BE-4372",
+      "title": "불법사이트 긴급·접속차단 제도 시행 이후 불법사이트 이용 경험 응답자 74.4%가 이용 중단 또는 감소 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "주요",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-30T08:24:35+09:00",
+      "publishedAt": "2026-12-30T08:24:35+09:00",
+      "firstCollectedAt": "2026-12-30T12:41:13+09:00",
+      "updatedAt": "2026-12-30T12:41:13+09:00",
+      "summary": "불법사이트 긴급·접속차단 제도 시행 이후 불법사이트 이용 경험 응답자 74.4%가 이용 중단 또는 감소 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "불법사이트 긴급·접속차단 제도 시행 이후 불법사이트 이용 경험 응답자 74.4%가 이용 중단 또는 감소 - 대한민국 정책브리핑",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFFkZmJVSGJhTGVlLUhscDRsTnNsQ1paLXllM21WbzBHSlFmYW1DMm9oUjYySDdTNW14bWFrZ1E4b2dMRE9HUXNKNnUycjlIbUNtbnRPODBjLUozc2JhZm14Y0xkcXZpZ0UzV1lqR0JxT1ZxcC1mNUR0ZWtKeUhLeEN4eWFtby1lRlVpY2c3ck9uZFlU?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "e65ce1be8f973201b6760acbe76e62e21f0632aea793b2cef7b779c8412e2916"
+    },
+    {
+      "id": "20261230-DP-D7B7D1D7-4373",
+      "title": "국민의 건강을 더 든든하게! 예방접종관리법 제정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "국내 정치",
+      "relatedCategory": "",
+      "subcategory": "정부·정책",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-30T11:31:47+09:00",
+      "publishedAt": "2026-12-30T11:31:47+09:00",
+      "firstCollectedAt": "2026-12-30T12:41:13+09:00",
+      "updatedAt": "2026-12-30T12:41:13+09:00",
+      "summary": "국민의 건강을 더 든든하게! 예방접종관리법 제정 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "국민의 건강을 더 든든하게! 예방접종관리법 제정 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNajI4VTNVTldWU1JjY0xiclFLT3NMSUpmS040RXVZSkhsSmliMThNOWNLLTkya2JjOG83OHdwbXJMT3ViQXZhczE3cGNpT2hta2F6RzdlY29nNGJRNjdMYTQ5dDJQTnY3c09Cc1B6YVEyYXBMQ2RnZlRwTDk0Ylo1WU9pS0pLZHNLX0w0?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "d7b7d1d74b2aa02423775a7e221064e580ec332d765d146086c8d05d0dbd4eeb"
+    },
+    {
+      "id": "20261229-FR-36173227-4374",
+      "title": "사이버 안보 관련 송기호 국가안보실 제3차장 브리핑 - 대한민국 청와대",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 청와대"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-29T18:14:57+09:00",
+      "publishedAt": "2026-12-29T18:14:57+09:00",
+      "firstCollectedAt": "2026-12-30T12:41:13+09:00",
+      "updatedAt": "2026-12-30T12:41:13+09:00",
+      "summary": "사이버 안보 관련 송기호 국가안보실 제3차장 브리핑 대한민국 청와대",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 청와대",
+          "title": "사이버 안보 관련 송기호 국가안보실 제3차장 브리핑 - 대한민국 청와대",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Dd3ZZS2o5RTBQRmo4MWE2QUhDRkJiVllvU0ZFNnZieWdpeDVHbW5BRVhOa3F2Zlp5TVN0MFlvMEJSSG5CZUducDhvVldfdm1OT2NQYzNOMUlzZw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "361732276514f250b23326106605bbd78f1f8b47f1b72deec0a0b9a0481f6935"
+    },
+    {
+      "id": "20261230-FR-8654E689-4375",
+      "title": "드론, 글로벌 국방·방산의 게임체인저…한국의 대응은 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "국방·안보",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-30T10:59:02+09:00",
+      "publishedAt": "2026-12-30T10:59:02+09:00",
+      "firstCollectedAt": "2026-12-30T12:41:13+09:00",
+      "updatedAt": "2026-12-30T12:41:13+09:00",
+      "summary": "드론, 글로벌 국방·방산의 게임체인저…한국의 대응은 - 오피니언 | 뉴스 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "드론, 글로벌 국방·방산의 게임체인저…한국의 대응은 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOURmckNjOGpacXgzc3JQb0FEcjJ5UjR5OW5YVmktcFFXOTJIQWYzeUpxYmljVnZMTDdWam9sYmVodGF4S0VpVEZmdGp6emdyZm5KMWxweDZqNy12RnhQTmdVc0I3TkZwamIzSEtpb0IwdkVHRWxoRUhBbE92RFBlTUpmVVc3SFdpR0R6U3Bubng2Zw?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "8654e689057b191580499a8596e5d40f3d15dfeb005d9f4443215f2669afbb64"
+    },
+    {
+      "id": "20261230-FR-AA7E974D-4376",
+      "title": "어느 베테랑의 은퇴식, 그 주인공은? - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+      "primaryCategory": "외교·대외관계",
+      "relatedCategory": "",
+      "subcategory": "기타 대외관계",
+      "countries": [],
+      "institutions": [
+        "대한민국 정책브리핑"
+      ],
+      "people": [],
+      "importance": "참고",
+      "status": "공식 발표 확인",
+      "verificationLevel": "공식 자료 확인",
+      "occurredAt": "2026-12-30T09:33:39+09:00",
+      "publishedAt": "2026-12-30T09:33:39+09:00",
+      "firstCollectedAt": "2026-12-30T12:41:13+09:00",
+      "updatedAt": "2026-12-30T12:41:13+09:00",
+      "summary": "어느 베테랑의 은퇴식, 그 주인공은? - 영상 | 멀티미디어 대한민국 정책브리핑",
+      "background": "",
+      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
+      "positions": [],
+      "unverifiedDetails": [],
+      "nextSchedule": "",
+      "sources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "어느 베테랑의 은퇴식, 그 주인공은? - 영상 | 멀티미디어 - 대한민국 정책브리핑",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLTRfTDdjNTZwV0JldU8ta19uUEF4UW1nU29tUzlEbjJCQnVFdXZKX1NSX21lM0lpaHJVNFVidlYyemx1ejhBVVd6OEtleHdHdzRrQUFKNGZaaHViekxmaVBsQ0RtaTcwVkNFZklWM04zZjZfSjNzX3laU1hRRmRqenI3cU5jWHl3d1E?oc=5",
+          "official": true
+        }
+      ],
+      "revisionHistory": [],
+      "corrected": false,
+      "correctionReason": "",
+      "relatedIssueIds": [],
+      "includedInDailyBrief": false,
+      "contentHash": "aa7e974d1e5009577c0e87c8190dfec85647d04b3df52835ffe318d9e68664b3"
+    },
     {
       "id": "20261229-DP-C016ED4A-4334",
       "title": "양극화 해소에 현장 목소리 반영…대통령 직속 '민생대전환위' 설치 - 대한민국 정책브리핑",
@@ -4319,46 +4625,6 @@
       "contentHash": "dcae918c024d2f8768a2c9c7e51cd23a78cf4b8390eac4407d26a2469d02395f"
     },
     {
-      "id": "20261229-FR-22F57108-4328",
-      "title": "안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 - 대한민국 정책브리핑",
-      "primaryCategory": "외교·대외관계",
-      "relatedCategory": "",
-      "subcategory": "기타 대외관계",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "참고",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-29T07:00:00+09:00",
-      "publishedAt": "2026-12-29T07:00:00+09:00",
-      "firstCollectedAt": "2026-12-29T11:17:14+09:00",
-      "updatedAt": "2026-12-29T11:17:14+09:00",
-      "summary": "안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 대한민국 정책브리핑",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 - 대한민국 정책브리핑",
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUd4V2M1WHNfVlgtNFFNY1JubjFqU2FlMVY5NHh6d1E2dnBlaEZSV1g5WmpvZ0J3emx1bGdpbG54R3h3bXl5TGlHSHVYZzNMMi15dUNSNHJpZDN1bExLRmwzcHVsNDZXNGxRVWd3VkxSeEtUaDRrWG14dFF0TU9sWVdDVXNHbUExQjByRjdDLXE0dw?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "22f57108ad6963a1dc9023795f3664dd398170c6d39afa1f5421d5c2c0320b10"
-    },
-    {
       "id": "20261229-FR-619CB62A-4329",
       "title": "해썹인증원, UAE 할랄인증기관으로 인정 - 대한민국 정책브리핑",
       "primaryCategory": "외교·대외관계",
@@ -4850,46 +5116,6 @@
       "relatedIssueIds": [],
       "includedInDailyBrief": false,
       "contentHash": "e81529b57f7829b777ebade173424ccf086a73f5a8a15cdd35bb55e607f1a0ba"
-    },
-    {
-      "id": "20261228-DP-D3925D96-4301",
-      "title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다. - 대한민국 정책브리핑",
-      "primaryCategory": "국내 정치",
-      "relatedCategory": "",
-      "subcategory": "정부·정책",
-      "countries": [],
-      "institutions": [
-        "대한민국 정책브리핑"
-      ],
-      "people": [],
-      "importance": "주요",
-      "status": "공식 발표 확인",
-      "verificationLevel": "공식 자료 확인",
-      "occurredAt": "2026-12-28T22:59:32+09:00",
-      "publishedAt": "2026-12-28T22:59:32+09:00",
-      "firstCollectedAt": "2026-12-29T03:52:10+09:00",
-      "updatedAt": "2026-12-29T03:52:10+09:00",
-      "summary": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다.",
-      "background": "",
-      "significance": "공식 발표 또는 신뢰도 높은 보도의 핵심 조치와 후속 절차를 기준으로 지속 확인이 필요한 사안이다.",
-      "positions": [],
-      "unverifiedDetails": [],
-      "nextSchedule": "",
-      "sources": [
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다. - 대한민국 정책브리핑",
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUY3p6dEY0VXp3eVhrbTRqM05qOV9oMUx5Z0VyekRYMVV5ZmdOUVVxT09tSXUyVGoyWTBoMVZzSU1vcVRLN19jeHFNalhQNEk2UkZGSERLeFF1U3Z0cE9HOC1laXFiZXliMThtMWxaRQ?oc=5",
-          "official": true
-        }
-      ],
-      "revisionHistory": [],
-      "corrected": false,
-      "correctionReason": "",
-      "relatedIssueIds": [],
-      "includedInDailyBrief": false,
-      "contentHash": "d3925d96eea456c5dc91cdb5015f5f7049266cae2d46fc8dc5cd8398c3ce11d7"
     },
     {
       "id": "20261228-DP-7D11B1FD-4302",
